@@ -1,0 +1,119 @@
+=======================================================
+						set data type
+				=======================================================
+Index
+--------------------------------------------------------------------------------
+=>What is Purpose of set
+=>Notation of set
+=>Memeory Management of set
+			+Ve Index
+			-Ve Index
+=>Operations on Set
+		a) Indexing
+		b) Slicing
+=>Types of set Objects
+		a) Empty set
+		b) Non-Empty set
+=>Pre-Defined Functions in set--Most Imp
+=>Programming Examples
+=>Problem Statement solving by Set Functions with Ven Diagrams
+=>Problem Statement solving by Bitwise Operators with Ven Diagrams (Paypall)
+=>Programming Examples.
+=>Inner OR Nested set
+=>Pre-Defined Functions on set 
+=>Combinations of set with list and tuple
+=>Programming Examples.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Properties of set
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Here 'set' is one of the Pre-Defined Class and treated as Set Category Data Type.
+=>The purpose of set data type is that "To store Multiple Values either of Same Type OR Different Type OR Both the Types 
+     in single Object  with Unique Values ".
+=>The Symbolic Notation for Storing set data is Curly Braces {}. In Otherwords, To store the Values  in set, the Values must 
+    written within Curly Braces and Values separated by Comma.
+				Syntax:  varname={Val1,Val2,....,Val-n}
+=>An object of set Never Maintains Insertion Order (UnOrdered) bcoz set elements displays Any one of the Possibility.
+=>On the Object of set, we can't Perform Indexing and Slicing Operations.
+=>An object of  set belongs to Both IMMUTABLE and MUTABLE 
+=>>with the help of set class, we can create two types of set Objects. They are
+				1. Empty Set
+				2. Non-Empty Set
+------------------------------------
+1. Empty Set
+------------------------------------
+=>An Empty Set is one, which does not contain any Elements and whose length is 0
+=>Syntax:    varname=set()
+------------------------------------
+2. Non-Empty set
+------------------------------------
+=>A Non-Empty set is one, which contains elements and whose length is >0
+=>Syntax-1:   varname={Val1.,Val2,....,Val-n}
+=>Syntax-2:   varname={ [Val1,Val2,....,Val-n] }
+=>Syntax-3:   varname={ (Val1,Val2,....,Val-n) }
+=>Syntax-4:   varname={ str }
+=>Syntax-5:   varname={ [Non-Iterable-Object]  }
+=>Syntax-6:   varname={ (Non-Iterable-Object,)  }
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Examples
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> s1={10,20,30,40,50,10,20,35}
+>>> print(s1,type(s1))-------------{50, 35, 20, 40, 10, 30} <class 'set'>
+>>> s2={100,"RS",34.56,True,2+3j}
+>>> print(s2,type(s2))----------------{True, 34.56, 100, 'RS', (2+3j)} <class 'set'>
+>>> s1={"Rossum","Travis","Hunter","James"}
+>>> print(s1,type(s1))--------{'James', 'Travis', 'Rossum', 'Hunter'} <class 'set'>
+-------------------------------------
+>>> s1={"Rossum","Travis","Hunter","James"}
+>>> print(s1,type(s1))-----{'James', 'Travis', 'Rossum', 'Hunter'} <class 'set'>
+>>> s1[0]--------------------TypeError: 'set' object is not subscriptable
+>>> s1[0:3]-----------------TypeError: 'set' object is not subscriptable
+-----------------------------------------------
+>>> s1={"Rossum","Travis","Hunter","James"}
+>>> print(s1,type(s1),id(s1))---------------{'James', 'Travis', 'Rossum', 'Hunter'} <class 'set'> 2699084751008
+>>> s1[0]="Guido"-------------------TypeError: 'set' object does not support item assignment
+>>> s1.add("GUIDO")
+>>> print(s1,type(s1),id(s1))-------{'James', 'GUIDO', 'Travis', 'Rossum', 'Hunter'} <class 'set'> 2699084751008
+-----------------------------------------------
+>>> s1={10,"RS",34.56,45,78,"Python"}
+>>> print(s1)
+{34.56, 'RS', 'Python', 10, 45, 78}
+>>> s[0]=100----------------TypeError: 'str' object does not support item assignment
+>>> print(s1,id(s1))
+{34.56, 'RS', 'Python', 10, 45, 78} 2699084753696
+>>> s1.add("SJ")
+>>> print(s1,id(s1))
+{34.56, 'RS', 'Python', 10, 45, 78, 'SJ'} 2699084753696
+------------------------------------------
+>>> s=set()
+>>> print(s,type(s))---------set() <class 'set'>
+>>> len(s)---------------------0
+-----------------------------------------------
+>>> s="PYTHON"
+>>> print(s,type(s))
+PYTHON <class 'str'>
+>>> s1=set(s)
+>>> print(s1,type(s1))
+{'O', 'Y', 'T', 'N', 'H', 'P'} <class 'set'>
+>>> lst=[10,20,30,10,20,30,40,50]
+>>> print(lst,type(lst))
+[10, 20, 30, 10, 20, 30, 40, 50] <class 'list'>
+>>> s1=set(lst)
+>>> print(s1,type(s1))
+{40, 10, 50, 20, 30} <class 'set'>
+-------------------------------------------------------------
+>>> s="MISSISSIPPI"
+>>> print(s,type(s))
+MISSISSIPPI <class 'str'>
+>>> s1=set(s)
+>>> print(s1,type(s1))
+{'M', 'S', 'I', 'P'} <class 'set'>
+-------------------------------------------------------------
+>>> a=10
+>>> print(a,type(a))-------------------10 <class 'int'>
+>>> s1=set(a)---------------------------TypeError: 'int' object is not iterable
+>>> s1=set([a])
+>>> print(s1,type(s1))----------------{10} <class 'set'>
+>>> s2=set((a))-------------------------TypeError: 'int' object is not iterable
+>>> s2=set((a,))
+>>> print(s2,type(s2))-------------------{10} <class 'set'>
+===========================================x====================================================

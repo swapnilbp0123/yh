@@ -1,0 +1,437 @@
+===============================================================
+						Pre-Defined Functions in set--Most Imp
+				===============================================================
+=>We Know that On the Object of set, we can't Perform Indexing and Slicing Operations.
+=>On set Object, we can Perform Various Operations by using Pre-Defined functions of set class. They are
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+1. add()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Syntax:   SetObj.add(Value)
+=>This Function is used for adding the Value to the set object.
+----------------------------------
+Examples
+----------------------------------
+>>> s1={10,"RS",34.56}
+>>> print(s1,type(s1),id(s1))
+{'RS', 10, 34.56} <class 'set'> 2699117137920
+>>>
+>>> s1.add("Python")
+>>> print(s1,type(s1),id(s1))
+{'RS', 'Python', 10, 34.56} <class 'set'> 2699117137920
+>>> s1.add(True)
+>>> s1.add(2+3j)
+>>> print(s1,type(s1),id(s1))
+{True, 34.56, 'Python', 10, (2+3j), 'RS'} <class 'set'> 2699117137920
+---------------------------------
+>>> s1=set()
+>>> print(s1,type(s1),id(s1))
+set() <class 'set'> 2699117138592
+>>> s1.add(100)
+>>> s1.add(2.3)
+>>> s1.add(True)
+>>> print(s1,type(s1),id(s1))
+{True, 2.3, 100} <class 'set'> 2699117138592
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+2. remove()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax:    Setobj.remove(Value)
+=>This function is used for removing the Value from Set Object.
+=>If the Value does not exist set then we get KeyError.
+---------------------------
+Examples
+---------------------------
+>>> s1={10,"RS",34.56}
+>>> print(s1,type(s1),id(s1))
+{'RS', 10, 34.56} <class 'set'> 2699084753696
+>>> s1.remove(100)------------KeyError: 100
+>>> s1.remove(10)
+>>> print(s1,type(s1),id(s1))
+{'RS', 34.56} <class 'set'> 2699084753696
+>>> s1.remove("RS")
+>>> print(s1,type(s1),id(s1))
+{34.56} <class 'set'> 2699084753696
+------------------------
+>>> set().remove(100)-------------KeyError: 100
+>>> set().remove(100)-------------KeyError: 100
+>>> set("PROMPT ENGG").remove("K")----KeyError: 'K'
+>>> set("1234").remove(1)---------------------KeyError: 1
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+3. discard()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax:    Setobj.discard(Value)
+=>This function is used for removing the Value from Set Object.
+=>If the Value does not exist set then we get None as Result But Not KeyError.
+------------------------
+Examples
+------------------------
+>>> s1={10,"RS",34.56}
+>>> print(s1,type(s1),id(s1))
+{'RS', 10, 34.56} <class 'set'> 2699084753696
+>>> s1.discard(34.56)
+>>> print(s1,type(s1),id(s1))
+{'RS', 10} <class 'set'> 2699084753696
+>>> s1.discard(10)
+>>> print(s1,type(s1),id(s1))
+{'RS'} <class 'set'> 2699084753696
+>>> print(s1.discard(100))-------------------None
+>>> s1.remove(100)--------------------------KeyError: 100
+---------------------
+>>> print(set().discard(100))------------None
+>>> set().remove(100)--------------------KeyError: 100
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+4. pop()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax:   SetObj.pop()
+=>This Function is used for Removing arbitrary set element and return
+=>If we call this function on empty set then we get KeyError.
+----------------------------
+Examples
+----------------------------
+>>> s1={10,"RS",34.56,45,78,"Python"}
+>>> s1.pop()
+34.56
+>>> s1.pop()
+'RS'
+>>> s1.pop()
+'Python'
+>>>
+>>> set().pop()------------KeyError: 'pop from an empty set'
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+5. clear()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax:   SetObj.clear()
+=>This Function is used for Removing all the Values of set Object.
+=>If we call clear() on empty set object then we get None OR Space Result.
+----------------------------
+Examples
+----------------------------
+>>> s1={10,"RS",34.56,45,78,"Python"}
+>>> print(s1,type(s1))
+{34.56, 'Python', 10, 45, 78, 'RS'} <class 'set'>
+>>> len(s1)
+6
+>>> s1.clear()
+>>> print(s1,type(s1))
+set() <class 'set'>
+>>> len(s1)
+0
+>>> s1.clear()	----------Space as Result
+		OR
+>>> print(s1.clear())--------None
+>>> print(set().clear())
+None
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+6. copy()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Syntax: SetObj2=SetObj1.copy()
+=>This Function is used for Copying the content of One Set Object1 to another Set Object2.(Implements Shallow Copy).
+----------------------------
+Examples
+----------------------------
+>>> s1={10,"RS",34.56,45,78,"Python"}
+>>> print(s1,id(s1))
+{34.56, 'Python', 10, 45, 78, 'RS'} 1490225192000
+>>> s2=s1.copy() # Shallow copy.
+>>> print(s2,id(s2))
+{34.56, 'Python', 10, 45, 78, 'RS'} 1490225191776
+>>> s1.add("HYD")
+>>> s2.add(True)
+>>> print(s1,id(s1))
+{34.56, 'Python', 'HYD', 10, 45, 78, 'RS'} 1490225192000
+>>> print(s2,id(s2))
+{True, 34.56, 'Python', 10, 45, 78, 'RS'} 1490225191776
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+7. isdisjoint()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax:    SetObj1.isdisjoint(SetObj2)
+=>This Function returns True Provided There is No Common Element Present in Both Setobj1 and SetObj2.
+=>This Function returns False Provided There is at least One Common Element Present in Both Setobj1 and SetObj2.
+-----------------------------
+Examples
+-----------------------------
+>>> s1={10,20,30,40}
+>>> s2={40,25,35,45}
+>>> s3={15,55,18,19}
+>>> s1.isdisjoint(s3)
+True
+>>> s1.isdisjoint(s2)
+False
+>>> s2.isdisjoint(s3)
+True
+-------------------------------------
+>>> lst1=[10,20,30,40]
+>>> lst2=[10,35,45,65]
+>>> set(lst1).isdisjoint(set(lst2))
+False
+-------------------------------------
+>>> s="Apple"
+>>> set("aeiouAEIOU").isdisjoint(set(s))
+False
+>>> s="try"
+>>> set("aeiouAEIOU").isdisjoint(set(s))
+True
+-------------------------------------------
+>>> set().isdisjoint(set())------------True
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+8. issuperset()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax: SetObj1.issuperset(setobj2)
+=>This Function returns True provided SetObj1 Contains all the Elements of setobj2 Otherwise Returns False.
+----------------------
+Examples
+----------------------
+>>> s1={10,20,30,40}
+>>> s2={10,20}
+>>> s3={10,30,50,60}
+>>> s1.issuperset(s2)
+True
+>>> s1.issuperset(s3)
+False
+>>> s2.issuperset(s1)
+False
+>>> s2.issuperset(s3)
+False
+>>> set().issuperset(set())
+True
+>>> {10,20,30}.issuperset(set())
+True
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+9. issubset()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax: SetObj1.issubset(setobj2)
+=>This Function returns True provided All the Elements of SetObj1 Present in SetObj2 Otherwise Returns False.
+-------------------------
+Examples
+-------------------------
+>>> s1={10,20,30,40}
+>>> s2={10,20}
+>>> s3={10,30,50,60}
+>>> s2.issubset(s1)
+True
+>>> s2.issubset(s3)
+False
+>>> s1.issubset(s2)
+False
+>>> s1.issubset(s3)
+False
+>>> set().issubset(set())
+True
+>>> set().issubset({10,20,30})
+True
+>>> {10,20,30}.issubset(set())
+False
+>>>
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+10. union()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax:   Setobj3=setobj1.union(setobj2)
+=>Syntax:   Setobj-n=setobj1.union(setobj2,setobj3,.....)
+=>This Function Takes all unique Elements of SetObj1,Setobj2,..........Seobjn-1 and Placed those Qunique Values in Setobj-n.
+-------------------------
+Examples
+-------------------------
+>>> s1={10,20,30,40}
+>>> s2={30,40,50,60}
+>>> print(s1,type(s1))
+{40, 10, 20, 30} <class 'set'>
+>>> print(s2,type(s2))
+{40, 50, 60, 30} <class 'set'>
+>>> print(s3,type(s3))
+{25, 35, 15} <class 'set'>
+>>> s4=s1.union(s2)
+>>> print(s4,type(s4))
+{40, 10, 50, 20, 60, 30} <class 'set'>
+>>> s5=s1.union(s2,s3)
+>>> print(s5,type(s5))
+{35, 40, 10, 15, 50, 20, 25, 60, 30} <class 'set'>
+>>> set("PYTHON").union(set("LIRIL"))
+{'Y', 'O', 'N', 'L', 'H', 'T', 'I', 'R', 'P'}
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+11. intersection()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax:   Setobj3=setobj1.intersection(setobj2)
+=>Syntax:   Setobj-n=setobj1.intersection(setobj2,setobj3,.....)
+=>This Function Takes allCommon Elements of SetObj1,Setobj2,..........Seobjn-1 and Placed those Common Values in Setobj-n.
+------------------------------
+Examples
+------------------------------
+>>> s1={10,20,30,40}
+>>> s2={30,40,50,60}
+>>> s3={15,25,35}
+>>> print(s1,type(s1))
+{40, 10, 20, 30} <class 'set'>
+>>> print(s2,type(s2))
+{40, 50, 60, 30} <class 'set'>
+>>> print(s3,type(s3))
+{25, 35, 15} <class 'set'>
+>>> s4=s1.intersection(s2)
+>>> print(s4,type(s4))
+{40, 30} <class 'set'>
+>>> s4=s1.intersection(s3)
+>>> print(s4,type(s4))
+set() <class 'set'>
+>>> s5=s1.intersection(s2,s3)
+>>> print(s5,type(s5))
+set() <class 'set'>
+>>> {10,20,30}.intersection({10,15,25},{10,34,78,90})
+{10}
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+12. difference()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Syntax:    Setobj3=setobj1.difference(setobj2)
+Syntax:   Setobj-n=setobj1.difference(setobj2,setobj3,.....)
+=>This Function Removes the Common Elements from SetObj1 and SetObj2,SetObj3..setob-n-1 and Takes the remaining Elements from SetObj1 and Place Those Elements SetObj-n.
+---------------------------------
+Examples
+---------------------------------
+>>> s1={10,20,30,40}
+>>> s2={30,40,50,60}
+>>> s3={15,25,35}
+>>> s4=s1.difference(s2)
+>>> print(s4,type(s4))
+{10, 20} <class 'set'>
+>>> s5=s2.difference(s1)
+>>> print(s5,type(s5))
+{50, 60} <class 'set'>
+>>> s6=s1.difference(s2,s3)
+>>> print(s6,type(s6))
+{10, 20} <class 'set'>
+>>> s7=s2.difference(s1,s3)
+>>> print(s7,type(s7))
+{50, 60} <class 'set'>
+>>> s7=s2.difference(s2)
+>>> print(s7,type(s7))
+set() <class 'set'>
+------------------------------------
+>>> s1="Python"
+>>> s2="thon"
+>>> s1-s2-------------TypeError: unsupported operand type(s) for -: 'str' and 'str'
+>>> set(s1).difference(set(s2))-------------{'y', 'P'}
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+13. symmetric_difference()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax1: SetObj3=SetObj1.symmetric_difference(SetObj2)
+=>By Formula-1:  SetObj3=setObj1.union(Setobj2).difference( setObj1.intersection(Setobj2) )
+=>By Formula-2:  SetObj3=setobj1.difference(setobj2).union(setobj2.difference(setobj1))
+------------------------------
+Examples
+------------------------------
+>>> s1={10,20,30,40}
+>>> s2={30,40,50,60}
+>>> s3=s1.symmetric_difference(s2)
+>>> print(s3,type(s3))----------{10, 50, 20, 60} <class 'set'>
+------------------------------
+>>> s1={10,20,30,40}
+>>> s2={30,40,50,60}
+>>> s3={15,25,35}
+>>> s4=s1.symmetric_difference(s2)
+>>> s5=s4.symmetric_difference(s3)
+>>> print(s5,type(s5))
+{35, 10, 15, 50, 20, 25, 60} <class 'set'>
+--------Formula-1-------------------------------
+>>> s1={10,20,30,40}
+>>> s2={30,40,50,60}
+>>> s3=s1.union(s2).difference(s1.intersection(s2))
+>>> print(s3,type(s3))-----------{10, 50, 20, 60} <class 'set'>
+-------------Formula-2-------------------------
+>>> s1={10,20,30,40}
+>>> s2={30,40,50,60}
+>>> s3=s1.difference(s2).union(s2.difference(s1))
+>>> print(s3,type(s3))-----------{10, 20, 50, 60} <class 'set'>
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+14. update()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax: SetObj1.update(SetObj2)
+=>This Function is used for Merging the Values of SetObj2 with SetObj1.
+---------------------------------
+Examples
+---------------------------------
+>>> s1={10,20,30,40}
+>>> s2={50,60,70}
+>>> s1.update(s2)
+>>> print(s1,type(s1))----------------{50, 20, 70, 40, 10, 60, 30} <class 'set'>
+------------------------
+>>> s1={10,20,30,40}
+>>> s2={50,60,20,30}
+>>> s1.update(s2)
+>>> print(s1,type(s1))---------{40, 10, 50, 20, 60, 30} <class 'set'>
+-------------------------
+>>> s1={10,20,30,40}
+>>> s2={10,20,30,40}
+>>> s1.update(s2)
+>>> print(s1,type(s1))---------{40, 10, 20, 30} <class 'set'>
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+15. difference_update()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Syntax:   setobj1.difference_update(setobj2)
+=>This Function Removes the Common Elements from SetObj1 and SetObj2 and Takes the remaining Elements from SetObj1 and Place Those Elements  in SetObj-1 Itself.
+----------------------------
+Examples
+----------------------------
+>>> s1={10,20,30,40}
+>>> s2={30,40,50,60}
+>>>
+>>> s1.difference_update(s2)
+>>> print(s1)
+{20, 10}
+>>>
+>>> s1={10,20,30,40}
+>>> s2={30,40,50,60}
+>>> s2.difference_update(s1)
+>>> print(s2)
+{50, 60}
+>>> s1={10,20,30,40}
+>>> s2={30,40,10,20}
+>>> s1.difference_update(s2)
+>>> print(s1)
+set()
+>>>
+>>> s1={10,20,30,40}
+>>> s2={300,400,1,2}
+>>> s1.difference_update(s2)
+>>> print(s1)
+{40, 10, 20, 30}
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+16. intersection_update()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Syntax:   setobj1.intersection_update(setobj2)
+=>This Function Takes the Common Elements from SetObj1 and SetObj2 and  Place Those Common Elements  in SetObj-1 Itself.
+--------------------------
+Examples
+--------------------------
+>>> s1={10,20,30,40}
+>>> s2={100,200,30,40}
+>>>
+>>> s1.intersection_update(s2)
+>>> print(s1)
+{40, 30}
+>>> s1={10,20,30,40}
+>>> s2={100,200,300,400}
+>>> s1.intersection_update(s2)
+>>> print(s1)
+set()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+17. symmetic_difference_update()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Syntax:   setobj1.symmetic_difference_update(setobj2)
+=>This Function Removes the Common Elements from SetObj1 and SetObj2 and Takes the remaining Elements from Both SetObj1 and SetObj2 and Place Those Elements  in SetObj-1 Itself.
+------------------------------
+Examples
+-----------------------------
+>>> s1={10,20,30,40}
+>>> s2={50,60,30,40}
+>>> s1.symmetric_difference_update(s2)
+>>> print(s1)
+{10, 50, 20, 60}
+>>>
+>>> s1={10,20,30,40}
+>>> s2={50,60,3,4}
+>>> s1.symmetric_difference_update(s2)
+>>> print(s1)
+{3, 4, 40, 10, 50, 20, 60, 30}
+>>> s1={10,20,30,40}
+>>> s2={10,20,30,40}
+>>> s1.symmetric_difference_update(s2)
+>>> print(s1)
+set()
+-----------------------------------------------------------------x--------------------------------------------------------------------------------------------

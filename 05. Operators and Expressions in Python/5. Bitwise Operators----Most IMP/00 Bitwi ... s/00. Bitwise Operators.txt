@@ -1,0 +1,23 @@
+=====================================================
+						5. Bitwise Operators----Most IMP
+				=====================================================
+=>The Purpose of Bitwise Operators is that "To Perform Operations on Integer Data in the form of Bit by Bit".
+=>The Bitwise Operators are applicable Only Integer Data But not Floating Point Values bcoz Integer Data Gives Certanity 
+    where as floating point values does not give Certanity.
+=>The Execution Process of The Bitwise Operators is shown bellow.
+		Step-1: The Bitwise Operators Converts Integer Data Into Eqv. Binary Fromat. 
+		Step-2: The Bitwise Operators Performs Bitwise Operation on Binary Data and whose Result stored in Main 
+		              Memory in the form Binary Format only
+		Step-3: Since Python is High Level Lang, Bitwise Operations Result Displayed on the Moniter in Decimal Number 
+		              System.
+=>In Python Programming, we have 6 Types of Bitwise Operators. They are given the following Table
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+SLNO		SYMBOL				MEANING
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+1.			<<					Bitwise Left Shift Operator
+2.			>>					Bitwise Right Shift Operator
+3.			&					Bitwise AND Operator
+4.			|					Bitwise OR Operator
+5.			~(tilde)				Bitwise Complement Operator
+6.			^					Bitwise XOR Operator
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------

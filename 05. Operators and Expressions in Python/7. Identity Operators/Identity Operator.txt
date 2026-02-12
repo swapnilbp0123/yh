@@ -1,0 +1,258 @@
+====================================================================
+						Identity Operators---Applicable to Command Prompt
+			====================================================================
+=>The Purpose of Identity Operators is that "To Compare the Memory Address (Ref) of Two Objects".
+=>In Python Programming, we have 2 Types of Identity Operators. They are
+
+					1. is Operator
+					2. is not Operator
+------------------------------------------------------------------------------------------------------------------------------------------------------
+1. is Operator
+------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax:      Object1 is Object2
+=>Here 'is' Operator returns True Provided The Memory Addresses of  Object1 and Object2 are Same
+=>Here 'is' Operator returns False Provided The Memory Addresses of  Object1 and Object2 are Different.
+------------------------------------------------------------------------------------------------------------------------------------------------------
+2. is not Operator
+------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax:      Object1 is not Object2
+=>Here 'is not ' Operator returns True Provided The Memory Addresses of  Object1 and Object2 are Different.
+=>Here 'is not ' Operator returns False Provided The Memory Addresses of  Object1 and Object2 are Same.
+------------------------------------------------------------------------------------------------------------------------------------------------------
+NOTE1:In the Case of DEEP Copy, If we apply "is" Operartor in DEEP COPY Objects then It Returns True.
+NOTE2: In the Case of DEEP Copy, If we apply "is not " Operartor in DEEP COPY Objects then It Returns False.
+NOTE3:In the Case of SHALLOW Copy, If we apply "is" Operartor in SHALLOW COPY Objects then It Returns False.
+NOTE4: In the Case of SHALLOW Copy, If we apply "is not " Operartor in SHALLOW COPY Objects then It Returns True.
+------------------------
+Examples
+------------------------
+>>> lst1=[10,"RS"]
+>>> print(lst1,id(lst1))
+[10, 'RS'] 1992727596672
+>>>
+>>> lst2=lst1 # Deep Copy
+>>> print(lst2,id(lst2))
+[10, 'RS'] 1992727596672
+>>> lst1 is lst2
+True
+>>> lst1 is not lst2
+False
+>>>
+>>> lst3=lst1.copy()
+>>> print(lst3,id(lst3))
+[10, 'RS'] 1992727595136
+>>> lst3 is lst1
+False
+>>> lst3 is not lst1
+True
+------------------------------------------------------------------------------------------------------------------------------------------------------
+More Examples
+------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> a=None
+>>> print(a,id(a))
+None 140737041789424
+>>> b=None
+>>> print(b,id(b))
+None 140737041789424
+>>> a is b
+True
+>>> a is not b
+False
+--------------------------------
+>>> d1={10:"Apple",20:"Mango"}
+>>> print(d1,id(d1))
+{10: 'Apple', 20: 'Mango'} 1992727381824
+>>> d2={10:"Apple",20:"Mango"}
+>>> print(d2,id(d2))
+{10: 'Apple', 20: 'Mango'} 1992727381888
+>>> d1 is d2
+False
+>>> d1 is not d2
+True
+--------------------------------------------
+>>> s1={10,20,30}
+>>> s2={10,20,30}
+>>> print(s1,id(s1))
+{10, 20, 30} 1992727024736
+>>> print(s2,id(s2))
+{10, 20, 30} 1992727026080
+>>> s1 is s2
+False
+>>> s1 is not s2
+True
+>>> s1=frozenset({10,20,30})
+>>> s2=frozenset({10,20,30})
+>>> print(s1,id(s1))
+frozenset({10, 20, 30}) 1992727029440
+>>> print(s2,id(s2))
+frozenset({10, 20, 30}) 1992727029216
+>>> s1 is s2
+False
+>>> s1 is not s2
+True
+-----------------------------------------------------------
+>>> t1=(10,20,30)
+>>> t2=(10,20,30)
+>>> print(t1,id(t1))
+(10, 20, 30) 1992727603648
+>>> print(t2,id(t2))
+(10, 20, 30) 1992727611840
+>>> t1 is t2
+False
+>>> t1 is not t2
+True
+>>> L1=(10,20,30)
+>>> L2=(10,20,30)
+>>> print(L1,id(L1))
+(10, 20, 30) 1992727610944
+>>> print(L2,id(L2))
+(10, 20, 30) 1992727613568
+>>> L1 is L2
+False
+>>> L1 is not L2
+True
+-----------------------------------------
+NOTE: two range objects, bytes objects, bytearray Objects with same data then "is" operator returns False
+NOTE: two range objects, bytes objects, bytearray Objects with same data then "is not" operator returns True
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Most Imp--str data
+=>When we have Two Str Objects with Same Case + Same Order + Same Meaning"  and If apply 'is' Operator then it Returns True Otherwise False.
+------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> s1="PYTHON"
+>>> s2="PYTHON"
+>>> print(s1,id(s1))
+PYTHON 1992727482400
+>>> print(s2,id(s2))
+PYTHON 1992727482400
+>>> s1 is s2
+True
+>>> s1 is not s2
+False
+>>> "PYTHON" is "PYTHOn"
+<python-input-119>:1: SyntaxWarning: "is" with 'str' literal. Did you mean "=="?
+False
+>>> s1="PYTHON"
+>>> s2="PYTHOn"
+>>> s1 is s2
+False
+>>> s1 is not s2
+True
+>>> s1="WRONG"
+>>> s2="WRNOG"
+>>> print(s1,id(s1))
+WRONG 1992727482928
+>>> print(s2,id(s2))
+WRNOG 1992727482352
+>>> s1 is s2
+False
+>>> s1 is not s2
+True
+>>>
+>>> s1="THIS"
+>>> s2="THSI"
+>>> s1 is s2
+False
+>>> s1 is not s2
+True
+-------------------------------------------------------------
+>>> a=1.2
+>>> b=1.2
+>>> print(a,id(a))
+1.2 1992721282064
+>>> print(b,id(b))
+1.2 1992718463056
+>>> a is b
+False
+>>> a is not b
+True
+>>> a=2+3j
+>>> b=2+3j
+>>> print(a,id(a))
+(2+3j) 1992727270704
+>>> print(b,id(b))
+(2+3j) 1992727273072
+>>> a is b
+False
+>>> a is not b
+True
+>>>
+>>> a=True
+>>> b=True
+>>> print(a,id(a))
+True 140737041789360
+>>> print(b,id(b))
+True 140737041789360
+>>> a is b
+True
+>>> a is not b
+False
+-----------------------------------------------------------------------------------------------------------------------------------------------
+Most Imp: int Data
+=> When we store 0 to 256 values in any two int Objects and If we apply 'is' Operator on those object then It returns True bcoz of same address and 'is not' returns False bcoz Same address.
+=> When we store  More than 256 values in any two int Objects and If we apply 'is' Operator on those object then It returns False  bcoz of Different address and 'is not' returns true bcoz  Different address.
+=> When we store -5 to -1 values in any two int Objects and If we apply 'is' Operator on those object then It returns True bcoz of same address and 'is not' returns False bcoz  Same address.
+=> When we store  Less than -5 values in any two int Objects and If we apply 'is' Operator on those object then It returns False  bcoz of Different address and 'is not' returns true bcoz  Different address.
+-----------------------------------------------------------------------------------------------------------------------------------------------
+>>> a=10
+>>> b=10
+>>> print(a,id(a))
+10 140737042674888
+>>> print(b,id(b))
+10 140737042674888
+>>> a is b
+True
+>>> a is not b
+False
+>>> a=256
+>>> b=256
+>>> print(a,id(a))
+256 140737042682760
+>>> print(b,id(b))
+256 140737042682760
+>>> a is b
+True
+>>> a is not b
+False
+>>> a=257
+>>> b=257
+>>> print(a,id(a))
+257 1992727273680
+>>> print(b,id(b))
+257 1992727274320
+>>> a is b
+False
+>>> a is not b
+True
+-------------------------------------------------------
+>>> a=-1
+>>> b=-1
+>>> print(a,id(a))
+-1 140737042674536
+>>> print(b,id(b))
+-1 140737042674536
+>>> a is b
+True
+>>> a is not b
+False
+>>> a=-5
+>>> b=-5
+>>> print(a,id(a))
+-5 140737042674408
+>>> print(b,id(b))
+-5 140737042674408
+>>> a is b
+True
+>>> a is not b
+False
+>>> a=-6
+>>> b=-6
+>>> print(a,id(a))
+-6 1992727274800
+>>> print(b,id(b))
+-6 1992727274768
+>>> a is b
+False
+>>> a is not b
+True
+>>>
+

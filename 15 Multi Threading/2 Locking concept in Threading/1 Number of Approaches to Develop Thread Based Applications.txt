@@ -1,0 +1,23 @@
+=====================================================================
+                    Number of Approaches to Develop Thread Based Applications
+            =====================================================================
+=>To develop  Develop Thread Based Applications, we have Two Approaches. They are
+
+            1. By using Functional Programming
+            2. By using Object Oriented Programming
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+1. By using Functional Programming
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Step-1:  import 'threading' Module and Other Modules if Required.
+Step-2:  Define Function(s), where It Conatins Logic which is executed by Sub Threads (Thread Logic)
+Step-3:	Create  the Sub Thread(s)
+Step-4: Dispatch the Sub thread(s) to the Target Function.
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+2. By using Object Oriented Programming
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Step-1:  import 'threading' Module and Other Modules if Required.
+Step-2: Choose the Class Name
+Step-3: Define Method(s) in the Class.
+Step-4: 	Create Sub Thread(s)
+Step-5: Dispatch the Sub thread(s) to the Target Function.
+---------------------------------------------------------------------------------------------------------------------------------------------------------

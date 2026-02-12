@@ -1,0 +1,48 @@
+					=========================================================
+						Getting Started with PYTHON Programming Lang
+					=========================================================
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+Index
+------------------------------------------------------------------------------------------------------------------------------------------------
+=>Historical Development of Python Programming
+=>Versions of Python Used in MNC in IT
+=>Down Loading and Installing Python Software
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+						Historical Development of Python Programming
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>The Python Programming  Lang Concevied (Foundation stone Laid down )in the Year 1980 .
+=>The Python Programming  Lang Development  Started In the Year 1989 
+=>The Python Programming  Lang Officially Released in the Year 1991 Feb 20.
+=>The Python Programming  Lang Developed by 'GUIDO VAN ROSSUM' (Father OR Author of Python)
+=>The Python Programming  Lang  Developed at One Research Institute Called Centrum Wiskunde Informatic (CWI) in 
+    Nether Lands.
+=>The Python Programming  Lang Maintained and Managed by a Non-Commercial  Organization called "Python Software Foundation (PSF)"
+=>The Official web site of Python Software Foundation (PSF) is www.python.org
+=>ABC Programming Lang is Predecessor of Python Programming Lang.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+						Versions of Python Used in MNC in IT
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>The Python  Programming Having 3 Types of Versions
+		
+		1. Python 1.x, Here 1 Is called Major Version
+						and x represents 0 1  2 3 4 5 6 7..etc Called Minor Version
+				(This Version as on today is outdated)
+		2. Python 2.x Here 2 Is called Major Version
+						and x represents 0 1  2 3 4 5 6 7 Called Minor Version
+				(This Version as on today is outdated on 2020-01-01)
+		3. Python 3.x  (Current Version)
+				Here 3 Is Called Major Version
+				and X Represnets 0 1 2 3 4 5 6 7  8  9  10   11   12   13  14   15
+				Here 0,1 2 3 4 5 6 7 8 are called Minor Version (Old Version)--Not Supported
+				Here  9 10 11  12------are called Minor Version (Old Version Still Used in MNC--Secured)-- Supported
+				Here 13-----------------is Called Latest  Version (Bug Fix)--Python3.13.5
+				Here 14-----------------is Called Pre-View Version--Going to Released on 2025-10-01
+				Here 15-----------------is Called Future Version--Going to Released on 2026-10-01
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+						Down Loading and Installing Python Software
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Goto www.python.org
+=>Choose Down Loads----Click python 3.13.5
+=>Ensure that Python Software Downloaded and duble Click on downloaded File
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------

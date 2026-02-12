@@ -1,0 +1,95 @@
+			                ==========================
+						        File Opening Modes
+			                ==========================
+
+=> The purpose of file opening mode is that "To open a particular file with the specified mode".
+=> In otherwords, file opening modes makes us to understand in which mode we are opening the file.
+=> In python programming, we have 8 file opening modes, they are:
+
+            1.  r
+			2.  w
+			3.  a
+			4.  r+
+			5.  w+
+			6.  a+
+			7.  x
+			8.  x+
+
+------------------------------------------------------------------------------------------------------
+
+-------------
+    1.  r
+-------------
+
+=> This mode is used for opening the specified file name in read mode and we performd readd operations only.
+=> If we don't specify any file opening mode then by default PVM treated "r" mode as default file mode.
+=> If we open any file name in "r" mode and if that file name does not exist in secondary mempry then we get fileNotfoundError.
+
+------------------------------------------------------------------------------------------------------
+
+-------------
+    2.  w
+-------------
+
+=> This mode is used for creating new file and opens in write mode.
+=> If we choose new file and the mode is "w" then PVM creates new file and opened in write mode and we can perform write operations only.
+=> If we choose existing file and the mode is "w" then PVM opens existing file in write mode and existing data of file overlapped with new data.
+
+------------------------------------------------------------------------------------------------------
+
+-------------
+    3.  a
+-------------
+
+=> This mode is used for creating new file and opens in write mode.
+=> If we choose new file and the mode is "a" then PVM creates new file and opened in write mode and we can perform write operations only.
+=> If we choose existing file and the mode is "a" then PVM opens existing file in write mode and existing data of existing file appended with new data.
+
+------------------------------------------------------------------------------------------------------
+
+--------------
+    4.  r+
+--------------
+
+=> This mode is used for opening the specified file name in read mode and first we perform read operation and later we can also perform write operation.
+=> If we open any file in "r+" mode and if that file name does not exist in secondary memory then we get FileNotFoundError.
+
+------------------------------------------------------------------------------------------------------
+
+--------------
+    5.  w+
+--------------
+
+=> This mode is used for creating new file and opens in write mode.
+=> If we choose new file and the mode is "w+" then PVM creates new file and opened in write mode and first we can perform write operation and later we can perform read operation also.
+=> If we choose existing file and the mode is "w+" then PVM opens existing file in write mode and existing data of existing file overlaped with new data.
+
+------------------------------------------------------------------------------------------------------
+
+--------------
+    6.  a+
+--------------
+
+=> This mode is used for creating new file and opens in write mode.
+=> If we choose new file and the mode is "a+" then PVM creates new file and opened in write mode and  first we can perform write operations and later we can perform read operations also.
+=> If we choose existing file and the mode is "a+" then PVM opens existing file in write mode and existing data of existing file appended with new data.
+
+------------------------------------------------------------------------------------------------------
+
+-------------
+    7.  x
+-------------
+
+=> This mode is used for creating new file exclusively in write mode only once and we can perform write operations only.
+=> If we open existing file in "x" mode then we get FileExistError.
+
+------------------------------------------------------------------------------------------------------
+
+--------------
+    8.  x+
+--------------
+
+=> This mode is used for creating new file  exclusively in write mode only once and first we can perform write operations and later we can perform read operations also.
+=> If we open existing file in "x+" mode then we get FileExistError.
+
+------------------------------------------------------------------------------------------------------

@@ -1,0 +1,90 @@
+            =======================================================================
+                Number of approaches to develope the python application/Program
+            =======================================================================
+
+-----------------------
+    What is program
+-----------------------
+
+=> A program is a collection of optimized instruction meant for preforming certain operation / task.
+=> Optimized instruction are nothing but the program must takes less time complexity and less space complexity.
+=> The amount of time taken by the processor (CPU) for executing the program is called time complexity and for best program time complexity must be aways less.
+=> The amount of main memory space taken by program in main memory (RAM) for executing the program is called space complexity and for best programs space complexity must be always less.
+=> In python programming, all python program must be given some file name with an extension .py (Filename.py)
+
+---------------------------------------------------------------------------------------------------
+
+=> In real time, python application / programs can be developed in two ways, they are:
+
+                    1. Interactive approach
+                    2. Batch Mode approach 
+
+---------------------------------------------------------------------------------------------------
+
+-------------------------------
+    1. Interactive approach
+-------------------------------
+
+=> In interactive approach, the python programmer can issued or write one instruction at a time and get one output at a time.
+=> This approach is useful for testing one instruction at a time.
+=> This approach not recommended for re-using the code because this approach is not allowing the programmer to save the code and hence this approach is not recommended to use in real time projects.
+
+------------------------
+    Example software
+------------------------
+
+1. Python command prompt 
+2. Python IDLE Shell
+
+---------------------------------------------------------------------------------------------------
+
+--------------------
+    Example Code
+--------------------
+
+>>>a=10
+>>>b=20
+>>>c=a+b
+>>>print(a)------------10
+>>>print(b)------------20
+>>>print(c)-------------30
+
+=> Hense to develop big problem solving application we are recommended to batch mode approach not recommended to use interactive approach.
+
+------------------------------
+	2. Batch Mode approach
+------------------------------
+
+=> In batch mode approach, As a python program, we develop the set of optimized instructions saved on file name with an extension .py (Filename.py) and we re-use that code in other part of the project.
+=> Hence, every python program must be developed by using batch mode approach.
+
+-------------------------
+	Example softwares
+-------------------------
+
+1. Python IDLE Shell (Not recommended to use because less facilities)
+
+-----------------------------
+	Python real time IDES
+-----------------------------
+
+1. PyCharm
+2. Jupiter Note Book
+3. Spider
+4. Anaconda Navigator
+5. VS Code
+6. Google colab
+7. Sublime Text....etc
+
+---------------------------------------------------------------------------------------------------
+
+=> Note: To run the python program from windows command prompt, we have two tools, they are
+1. python
+2. py
+=> The above tools are present in C:\Users\darsh\AppData\Local\Programs\Python\Python313
+=> Syntax for running python program from windows command prompt 
+		E:\NIT\Python\Notes\02 Batch Mode>python Filename.py
+							OR
+		E:\NIT\Python\Notes\02 Batch Mode>py Filename.py
+
+---------------------------------------------------------------------------------------------------

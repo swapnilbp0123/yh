@@ -1,0 +1,122 @@
+=========================================================================
+				Problem Statement solving by Set Functions with Ven Diagrams
+						(  By using  Set Functions )
+			=========================================================================
+=>Consider the following 
+			Set of Cricket Players={"Virat","Rohit","Rossum"}
+			Set of Tennis Players={"Rossum","Travis","Hunter"}
+Answer the following Questionaire:
+		Q1. Find the Player names who are playing all the Games in Tournament.
+		Q2. Find the Player names who are playing Both Cricket and Tennis.
+		Q3. Find the Player names who are playing Only Cricket But Not tennis
+		Q4. Find the Player names who are playing Only tennis but Not cricket
+		Q5. Find the Player names who are playing eXclusively Cricket and tennis .
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Solutions
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Q1. Find the Player names who are playing all the Games in Tournament----union()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> cp={"Virat","Rohit","Rossum"}
+>>> tp={"Rossum","Travis","Hunter"}
+>>> print(cp,type(cp))-------------------------{'Virat', 'Rohit', 'Rossum'} <class 'set'>
+>>> print(tp,type(tp))--------------------------{'Travis', 'Hunter', 'Rossum'} <class 'set'>
+>>> allcptp=cp.union(tp)
+>>> print(allcptp,type(allcptp))------------{'Hunter', 'Rohit', 'Rossum', 'Travis', 'Virat'} <class 'set'>
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Q2. Find the Player names who are playing Both Cricket and Tennis-----intersection()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> cp={"Virat","Rohit","Rossum"}
+>>> tp={"Rossum","Travis","Hunter"}
+>>> print(cp,type(cp))-------------------------{'Virat', 'Rohit', 'Rossum'} <class 'set'>
+>>> print(tp,type(tp))--------------------------{'Travis', 'Hunter', 'Rossum'} <class 'set'>
+>>> bothcptp=cp.intersection(tp)
+>>> print(bothcptp,type(bothcptp))----------{'Rossum'} <class 'set'>
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Q3. Find the Player names who are playing Only Cricket But Not tennis--difference()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> cp={"Virat","Rohit","Rossum"}
+>>> tp={"Rossum","Travis","Hunter"}
+>>> print(cp,type(cp))-------------------------{'Virat', 'Rohit', 'Rossum'} <class 'set'>
+>>> print(tp,type(tp))--------------------------{'Travis', 'Hunter', 'Rossum'} <class 'set'>
+>>> onlycp=cp.difference(tp)
+>>> print(onlycp,type(onlycp))----------{'Rohit', 'Virat'} <class 'set'>
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Q4. Find the Player names who are playing Only tennis but Not cricket--difference()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> cp={"Virat","Rohit","Rossum"}
+>>> tp={"Rossum","Travis","Hunter"}
+>>> print(cp,type(cp))-------------------------{'Virat', 'Rohit', 'Rossum'} <class 'set'>
+>>> print(tp,type(tp))--------------------------{'Travis', 'Hunter', 'Rossum'} <class 'set'>
+>>> onlytp=tp.difference(cp)
+>>> print(onlytp,type(onlytp))-------------{'Travis', 'Hunter'} <class 'set'>
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Q5. Find the Player names who are playing eXclusively Cricket and tennis .----symmetric_difference()
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> cp={"Virat","Rohit","Rossum"}
+>>> tp={"Rossum","Travis","Hunter"}
+>>> print(cp,type(cp))-------------------------{'Virat', 'Rohit', 'Rossum'} <class 'set'>
+>>> print(tp,type(tp))--------------------------{'Travis', 'Hunter', 'Rossum'} <class 'set'>
+>>> exclcptp=cp.symmetric_difference(tp)
+>>> print(exclcptp,type(exclcptp))------------{'Rohit', 'Travis', 'Virat', 'Hunter'} <class 'set'>
+=================================================================================================
+				Problem Statement solving by Set Functions with Ven Diagrams
+						(  Don't  Use  Set Functions )
+						(We Must Use Bitwise Operators )
+=================================================================================================
+=>Consider the following 
+			Set of Cricket Players={"Virat","Rohit","Rossum"}
+			Set of Tennis Players={"Rossum","Travis","Hunter"}
+Answer the following Questionaire:
+		Q1. Find the Player names who are playing all the Games in Tournament.
+		Q2. Find the Player names who are playing Both Cricket and Tennis.
+		Q3. Find the Player names who are playing Only Cricket But Not tennis
+		Q4. Find the Player names who are playing Only tennis but Not cricket
+		Q5. Find the Player names who are playing eXclusively Cricket and tennis .
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Solutions
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Q1. Find the Player names who are playing all the Games in Tournament----Bitwise  OR ( | )
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> cp={"Virat","Rohit","Rossum"}
+>>> tp={"Rossum","Travis","Hunter"}
+>>> print(cp,type(cp))-------------------------{'Virat', 'Rohit', 'Rossum'} <class 'set'>
+>>> print(tp,type(tp))--------------------------{'Travis', 'Hunter', 'Rossum'} <class 'set'>
+>>> allcptp=cp|tp   # Bitwise  OR ( | )
+>>> print(allcptp,type(allcptp))------------{'Hunter', 'Rohit', 'Rossum', 'Travis', 'Virat'} <class 'set'>
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Q2. Find the Player names who are playing Both Cricket and Tennis-----Bitwise  AND ( & )
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> cp={"Virat","Rohit","Rossum"}
+>>> tp={"Rossum","Travis","Hunter"}
+>>> print(cp,type(cp))-------------------------{'Virat', 'Rohit', 'Rossum'} <class 'set'>
+>>> print(tp,type(tp))--------------------------{'Travis', 'Hunter', 'Rossum'} <class 'set'>
+>>> bothcptp=cp&tp # Bitwise  AND ( & )
+>>> print(bothcptp,type(bothcptp))----------{'Rossum'} <class 'set'>
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Q3. Find the Player names who are playing Only Cricket But Not tennis-- Arithmetic Minus( - )
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> cp={"Virat","Rohit","Rossum"}
+>>> tp={"Rossum","Travis","Hunter"}
+>>> print(cp,type(cp))-------------------------{'Virat', 'Rohit', 'Rossum'} <class 'set'>
+>>> print(tp,type(tp))--------------------------{'Travis', 'Hunter', 'Rossum'} <class 'set'>
+>>> onlycp=cp-tp  # Arithmetic Minus( - )
+>>> print(onlycp,type(onlycp))----------{'Rohit', 'Virat'} <class 'set'>
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Q4. Find the Player names who are playing Only tennis but Not cricket--Arithmetic Minus( - )
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> cp={"Virat","Rohit","Rossum"}
+>>> tp={"Rossum","Travis","Hunter"}
+>>> print(cp,type(cp))-------------------------{'Virat', 'Rohit', 'Rossum'} <class 'set'>
+>>> print(tp,type(tp))--------------------------{'Travis', 'Hunter', 'Rossum'} <class 'set'>
+>>> onlytp=tp-cp # Arithmetic Minus( - )
+>>> print(onlytp,type(onlytp))-------------{'Travis', 'Hunter'} <class 'set'>
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Q5. Find the Player names who are playing eXclusively Cricket and tennis .----Bitwise  XOR ( ^ )
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> cp={"Virat","Rohit","Rossum"}
+>>> tp={"Rossum","Travis","Hunter"}
+>>> print(cp,type(cp))-------------------------{'Virat', 'Rohit', 'Rossum'} <class 'set'>
+>>> print(tp,type(tp))--------------------------{'Travis', 'Hunter', 'Rossum'} <class 'set'>
+>>> exclcptp=cp^tp  # Bitwise  XOR ( ^ )
+>>> print(exclcptp,type(exclcptp))------------{'Rohit', 'Travis', 'Virat', 'Hunter'} <class 'set'>
+-------------------------------------------------------------------------------------------------------------------------------------------------------------

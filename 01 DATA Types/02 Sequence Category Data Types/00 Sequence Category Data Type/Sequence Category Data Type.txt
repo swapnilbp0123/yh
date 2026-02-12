@@ -1,0 +1,12 @@
+                ========================================
+                     Sequence Category Data Type
+                ========================================
+
+=> The Purpose of Sequence Category Data Type is that "To Store Sequence of values".
+=> We have 4 Data Types in Sequence Category. They are:
+
+                            i. str
+                            ii. bytes
+                            iii. bytearray
+                            iv. range
+-----------------------------------------------------------------------------------------------

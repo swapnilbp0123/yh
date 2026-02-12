@@ -1,0 +1,23 @@
+                            ====================================
+                                Types of Application in Files
+                            ====================================
+
+=> The purpose of file in any programming language is that "To maintain data persistency".
+=> The process of storing the data permenantly is called data persistency.
+=> In this context, we can develop two types applications, they are:
+        1.  Non-persistant Application 
+        2.  Persistant Application
+
+=> In non-persistent application development, we read the data from keyboard, stored in main memory(RAM) in the form of objects, processed and whose result displayed on monitor.
+
+Example: All our previous examples comes under non-persistant applications.
+
+=> We know that data stored in main memory(RAM) is tempporary.
+
+=> In persistent application development, we read the data from keyboard, stored in main memory(RAM) in the form of objects, processed and whose results stored permenantly.
+
+=> In industry we have two ways to store the data permenantly, they are:
+        1.  By using files
+        2.  By using RDBMS softwares (Oracle, MySQL, MongoDB, Db2, PostgreySQL, SQL Server, SQLITE# .....etc)
+
+------------------------------------------------------------------------------------------------------

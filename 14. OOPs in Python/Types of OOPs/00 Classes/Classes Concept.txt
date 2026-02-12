@@ -1,0 +1,16 @@
+===========================================================
+                            Classes
+                ===========================================================
+=>The purpose of Classes concept is that "To  Develop Programmer-Defined Data Type + To develop any time application"
+=>The Purpose of Developing Programmer-Defined Data Type is that "To store Customized Data and To perform 
+     Customized Operations".
+=>To  Develop Programmer-Defined Data Type by using classes concept, we use a Key word called 'class'.
+=>Programatically all the Class Names are treaed as  Programmer-Defined Data Type.
+=>Every Programs OOPs Must starts with  class . (without class, there is no program at all).
+---------------------------------------------------
+Definition of Class
+---------------------------------------------------
+=>A Class is a Collection of Data Members and Methods (Functions in OOPs are called Methods).
+=>When we define a Class, There is no memory space is created for Data Members and Methods But whose Memory Space is created when we create an Object w.r.t Class Name.
+=>What are all the Data Members and Methods Available in the Class, which are appearing as it is as a Part of Object with memory space. So that Programmers can store the Data in Data Members of Object and Performs Operations on the Data Members of Object by using Methods.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------

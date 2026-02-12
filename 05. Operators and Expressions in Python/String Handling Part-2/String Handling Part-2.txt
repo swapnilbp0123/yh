@@ -1,0 +1,38 @@
+=================================================================
+							String Handling Part-2
+				=================================================================
+=>We know On str Object, we can the following Operations
+			1. Indexing Operation: We get Single Value by Index from Str Obj.
+			2. Slicing Operation:	We get Sub String of Range of Vaues from str object
+=>We Know that Str Object is Immutable, bcoz we can't perform Item assignment.
+=>Along with Indexing and Slicing Operations, we can also Perform the following Operations by using the Pre-Defined Functions Present in str object.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+Pre-Defined functions in str Object
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+1. capitalize()
+2. title()
+3. count()
+4. swapcase()
+5. index()
+----------------------------
+6. lower()
+7. upper()
+8. isuppe()
+9. islower()
+-----------------------------
+10. isalpha()
+11. isdigit()
+12. isspace()
+13. isalnum()
+-----------------------------
+14. split() , split("delemiter")
+15. join()
+--------------------------------------
+16. lstrip()
+17. rstrip()
+18. strip()
+19. startswith()
+20. endswith()
+21. __contains__()
+22. replace()
+--------------------------------------------------------------------------------------------------------------------------------------------------------------

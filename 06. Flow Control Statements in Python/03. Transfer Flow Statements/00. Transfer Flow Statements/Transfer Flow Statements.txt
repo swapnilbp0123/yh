@@ -1,0 +1,10 @@
+==============================================================
+				III. Transfer Flow Statements
+			==============================================================
+=>The Purpose of Transfer Flow Statements is that "To Change the control of PVM from One part of the Progran to another Part of the Program."
+=>In Python Programming, we have 4 Transfer Flow Statements. They are
+
+					1. break
+					2. continue
+					3. pass
+					4. return.

@@ -1,0 +1,66 @@
+                        ================================
+                            Copy Techniques in Python
+                        ================================
+
+=> In python programming, we have two types of copy techniques, They are:
+                1. Shallow copy
+                2. Deep copy
+
+----------------------------------------------------------------------------------------------------------------------------
+
+------------------------
+    01. Shallow copy
+------------------------
+
+=> The properties of shallow copy are:
+        1. The initial content of two objects are same.
+        2. The memory addresses of both the objects are different.
+        3. The modifications are independent.
+           (Whatever the changes we do on one list object, those changes are not reflecting to other list object)
+
+=> To implement shallow copy, we use copy()
+=> Syntax: listobj2 = listobj1.copy()
+
+----------------
+    Examples
+----------------
+
+>>> lst=[11,"DB",66.84,False]
+>>> print(lst,type(lst),id(lst))--------------- [11, 'DB', 66.84, False] <class 'list'> 2345324463808
+>>> lst1=lst.copy()  # implements shallow copy
+>>> print(lst1,type(lst1),id(lst1))------------ [11, 'DB', 66.84, False] <class 'list'> 2345324464768
+>>> lst.append(9+8j)
+>>> print(lst,type(lst),id(lst))--------------- [11, 'DB', 66.84, False, (9+8j)] <class 'list'> 2345324463808
+>>> print(lst1,type(lst1),id(lst1))------------ [11, 'DB', 66.84, False] <class 'list'> 2345324464768
+
+----------------------------------------------------------------------------------------------------------------------------
+
+---------------------
+    02. Deep copy
+---------------------
+
+=> The properties of deep copy are :
+        1. The initial content of two object are same.
+        2. The memory addresses of both the objects are same.
+        3. The modifications are dependent.
+           (Whatever the changes we do on one list object, those changes are reflecting to other list object)
+
+=> To implement deep copy, we use assignment operator 'equals to' ( = ) only.
+=> Syntax: LisrObj2 = ListObj1
+
+----------------
+    Examples
+----------------
+
+>>> lst=[11,"DB",66.84,False]
+>>> print(lst,type(lst),id(lst))--------------- [11, 'DB', 66.84, False] <class 'list'> 2345324304320
+>>> lst1=lst
+>>> print(lst1,type(lst1),id(lst1))------------ [11, 'DB', 66.84, False] <class 'list'> 2345324304320
+>>> lst.append(9+8j)
+>>> print(lst,type(lst),id(lst))--------------- [11, 'DB', 66.84, False, (9+8j)] <class 'list'> 2345324304320
+>>> print(lst1,type(lst1),id(lst1))------------ [11, 'DB', 66.84, False, (9+8j)] <class 'list'> 2345324304320
+>>> lst.insert(2,True)
+>>> print(lst,type(lst),id(lst))--------------- [11, 'DB', True, 66.84, False, (9+8j)] <class 'list'> 2345324304320
+>>> print(lst1,type(lst1),id(lst1))------------ [11, 'DB', True, 66.84, False, (9+8j)] <class 'list'> 2345324304320
+
+----------------------------------------------------------------------------------------------------------------------------

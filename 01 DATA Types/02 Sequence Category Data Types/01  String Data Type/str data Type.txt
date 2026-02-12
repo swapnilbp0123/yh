@@ -1,0 +1,110 @@
+                        ======================================
+                                1. str
+                        ======================================
+Index:
+----------------
+=> What is str
+=> Purpose of str
+=> Notations of str
+=> Syntax for Storing String Data
+=> Memory Management of str Data
+                a. +ve Indexing
+                b. -ve Indexing
+=> Operations on str Data
+                a. Indexing Operations
+                b. slicing Operations
+=> Programming Examples
+---------------------------------------------------------------------------------------------
+------------------------------
+Properties of str
+------------------------------
+=> 'str' is one of the pre-defined class and treated as Sequence Data Type.
+=> The Purpose of 'str' data type is that "To Store String Data or Text Data or Numeric Data or Alphanumeric Data or Special Symbols Enclosed within Double Quotes or Single Quotes or Triple Double Quotes or Triple Single Quotes".
+------------------------------
+Definition of str
+------------------------------
+=> str is collection of Characters or Numeric or Alphanumeric or any type of data enclosed between Double Quotes or Single Quotes or Triple Double Quotes or Triple Single Quotes.
+------------------------------
+Types of str Data
+------------------------------
+=> In python programming, we have 2 types of 'str' data. They are
+                1. Single Line String Data
+                2. Multi Line Sring Data
+------------------------------
+1. Single Line String Data
+------------------------------
+=> Syntax1: varname= "Single Line Staring Data"
+                                or
+=> Syntax2: varname= 'Single Line String Data'
+=> With the help of Double Quotes("  ") and Single Quates('  ') we can store single line str data only but not possible to store multi line string data.
+------------------------------
+1. Multi Line String Data
+------------------------------
+=> Syntax1: varname= """ Multi line String Data """
+        or
+=> Syntax2: varname= ''' Multi Line String Data '''
+=> With the help of triple double Quotes("""   """) and Triple Single Quotes('''   ''')we can store single line str data and multi line str data.
+------------------------------
+Examples (Single line)
+------------------------------
+>>> s1= "Python"
+>>> print (s1,type(s1))--------------- Python <class 'str'>
+>>> s2= 'Python'
+>>> print (s2,type(s2))--------------- Python <class 'str'>
+>>> s3= "A"
+>>> print (s3,type(s3))--------------- A <class 'str'>
+>>> s4='A'
+>>> print (s4,type(s4))--------------- A <class 'str'>
+>>> s1="123456"
+>>> print (s1,type(s1))--------------- 123456 <class 'str'>
+>>> s1="123456_abcdef"
+>>> print (s1,type(s1))--------------- 123456_abcdef <class 'str'>
+>>> s2= "!@#$%^&*"
+>>> print (s2,type(s2))--------------- !@#$%^&* <class 'str'>
+>>> S1= "Python Programming"
+>>> print (s1,type(s1))--------------- 123456_abcdef <class 'str'>
+---------------------------------------------------------------------------------------------
+------------------------------
+Examples (Errors )
+------------------------------
+>>> s1= " Shakhlen Maniyar----------- SyntaxError: unterminated string literal (detected at line 1)
+>>> Address= 'Silicon Valley--------- SyntaxError: unterminated string literal (detected at line 1)
+---------------------------------------------------------------------------------------------
+------------------------------
+Examples (Multi line)
+------------------------------
+>>> s1= """Guido Van Rossum
+... FNO:3-4, Hill Side
+... NumPy Software Foundation
+... Netherlands-56 """
+>>> print(s1,type(s1))--------------- Guido Van Rossum
+                                      FNO:3-4, Hill Side
+                                      NumPy Software Foundation
+                                      Netherlands-56  <class 'str'>
+>>> s2='''Travis Oliphant
+... DNO:3-4, Hill Side,
+... NumPy Organisation
+... Netherlands-58'''
+>>> print(s2,type(s2))--------------- Travis Oliphant
+                                      DNO:3-4, Hill Side,
+                                      NumPy Organisation
+                                      Netherlands-58 <class 'str'>
+---------------------------------------------------------------------------------------------
+
+Multi Line Without Triple Double or Single Quotes: To Enter The String Of Multiple Lines Withou Triple Quates we have to use BACKSLASH + n (\n) (means: New Line) where we want to start New Line.
+------------------------------
+Examples (\n)
+------------------------------
+>>> s1= "Darshan Bachchhav\nRoom no. 212\nHappy Home Deluxe Hostel,\nShivBagh, Ameerpet"
+>>> print(s1,type(s1))--------------- Darshan Bachchhav
+                                      Room no. 212
+                                      Happy Home Deluxe Hostel,
+                                      ShivBagh, Ameerpet <class 'str'>
+
+>>> s1= "Steve Phills\nHouse No.18100,\nNew Hampshire Ave.\nSilver Spring, Maryland\n20861"
+>>> print(s1,type(s1))--------------- Steve Phills
+                                      House No.18100,
+                                      New Hampshire Ave.
+                                      Silver Spring, Maryland
+                                      20861 <class 'str'>
+---------------------------------------------------------------------------------------------

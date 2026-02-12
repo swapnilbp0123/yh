@@ -1,0 +1,43 @@
+====================================================================
+                Syntax for Defining the Class in Python
+        ====================================================================
+=>To define the Class in Python, we use the following
+            
+                class   <clsname>:
+                    Class Level Data Members
+                    def  InstanceMethodName(self,List of formal Paarms if any):
+                        ---------------------------------------------------
+                        Block of Statements--Performs Specific Operations
+                        Specify Instance Data Members
+                        --------------------------------------------------
+                    @classmethod
+                    def  classlevelmethodname(cls,List of formal Paarms if any):
+                        ---------------------------------------------------
+                        Block of Statements---Performs Common Operations
+                        Specify Class Level Data Members
+                        --------------------------------------------------
+                    def  __init__(self,List of formal Paarms if any):
+                        ---------------------------------------------------
+                        Block of Statements--Initlizes the Object
+                        Specify Instance Data Members
+                        --------------------------------------------------
+                    def  __del__(self):
+                        ----------------------------------------------------
+                        Block of Statements--De-Allocation of memory space
+                        ----------------------------------------------------
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Hence Class Contains the Following
+
+            I. Types Data Members
+                1. Instance Data Members
+                2. Class Level Data Members
+            II. Types of Methods
+                1. Instance Methods
+                2. Class Level Methods
+            III. Types of Constructors
+                1. Default OR Parameter Less Constructor
+                2. Parameterized Constructor
+            IV. Destructor
+
+                

@@ -1,0 +1,51 @@
+                    ==========================================
+                                2. Float
+                    ==========================================
+
+=> Here 'Float' is one of the Pre-Defined Class and Treated as fundamental Data type.
+=> The purpose of float data type is that "to store real constant values or floating point values"(Values with decimal places) such as Percentage of acadamic marks, CGPA, Percentile of JEE etc.
+=>By float data type, we can store Scientific Notation Data.
+=>The general notation of scientific notation data is as below:
+        varname = Mantisa e Exponent
+        Here Mantisa can be either int or float type and Exponent value can be only int type.
+        Letter 'e' represents the value 10
+=>The Eqv. Floating Point Values for scientific notatiopn data is given below.
+        Mantisa e exponent = Mantisa x 10 the power of exponent.
+=>The advantage of scientific notation data is that "to take less memory space for big floating values".
+---------------------------------------------------------------------------------------------
+--------------------------
+    Examples
+--------------------------
+>>> a= 1.2
+>>> print (a,type(a))----------------- 1.2 <class 'float'>
+>>> a= 1.2
+>>> b= 2.3
+>>> c= a+b
+>>> print(c,type(c))------------------ 3.5 <class 'float'>
+>>> a= 4e2
+>>> print (a,type(a))----------------- 400 <class  'float'> 
+>>> a= 10e-2
+>>> print (a,type(a))----------------- 0.1 <class 'float'>
+>>> a= 10e-3
+>>> print (a,type(a))----------------- 0.01 <class 'float'>
+--------------------------
+    Examples
+--------------------------
+>>> a= 0.0000000000000000000000000000000000000000000000000000025
+>>> print (a,type(a))----------------- 2.5e-49 <class 'float'>
+>>> a = 0.0000000000000000000000000000000000000000000000000000000000000000001
+>>> print (q,type(a))----------------- 1e-72 <class 'float'>
+--------------------------
+    Error Examples
+--------------------------
+>>> a= 1.2e1.3------------------------ SyntaxError : invalid syntax
+>>> a= 12e1.9------------------------- SyntaxError : invalid syntax
+>>> a= 0b11.0b1010-------------------- SyntaxError : invalid decimal literal
+>>> b= 0o17.0o12---------------------- SyntaxError : invalid decimal literal
+>>> c= 0xf.0xa------------------------ SyntaxError : invalid decimal literal
+>>> d= 0b1010.0xa--------------------- SyntaxError : invalid decimal literal
+---------------------------------------------------------------------------------------------
+
+Note: Python Programming does not contain 'double' data type because 'float' data type itself can Store all sizes of value.
+
+---------------------------------------------------------------------------------------------

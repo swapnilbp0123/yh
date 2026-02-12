@@ -1,0 +1,392 @@
+----------------------------------------------------------
+Question-1
+-----------------------------------------------------------
+What will be the output of the following code snippet?
+T = (1, 2, 3, 4, 5, 6, 7, 8)
+print(T[T.index(0xBEE-0o5752)], end = " ")
+print(T[T[T[6]-0b0011]-6])
+
+a) 4 8 
+b) 4 0 
+c) 5 IndexError 
+d) 4 1 
+ANS: (a)
+----------------------------------------------------------
+Question-2
+------------------------------------------------------
+What will be the output of the following code snippet?
+L = [1, 3, 5, 7, 9]
+print(L.pop(-3), end = '  ')
+print(L.remove(L[0]), end = '  ')
+print(L)
+ANS: (d)
+a) 5 None [1, 3, 7, 9] 
+b) 5 1 [3, 7, 9] 
+c) 5 1 [3, 7, 9] 
+d) 5 None [3, 7, 9] 
+----------------------------------------------------------
+Question-3
+----------------------------------------------------------
+What will be the output of the following code snippet?
+L1 = [x**2 for x in range(10)].pop()
+L1+= 19
+print(L1**0.5, end = " ")
+L1 = [x**2 for x in reversed(range(10))].pop()
+print(int(L1+16)**0.5)
+
+a) 10.0 4 
+b) 4.3588 4 
+c) 10.0 4.0 
+d) 10.0 0 
+
+Ans. (c) 
+----------------------------------------------------------
+Question-4
+---------------------------------------------------------
+How to compare two objects and check whether they have the same memory locations?
+a)Bitwise operators
+b)in operator
+c)** Operator
+d) is operator
+ANS: (d)
+----------------------------------------------------------
+Question-5
+-----------------------------------------------------------
+What will be the output of the following code snippet?
+time.time() returns ________
+a)the current time in milliseconds
+b)the current time in milliseconds since midnight
+c)the current time in milliseconds since midnight, January 1, 1970
+d) the current time in milliseconds since midnight, January 1, 1970 GMT 
+ANS: (d)
+----------------------------------------------------------
+Question-6
+----------------------------------------------------------
+What will be the output of the following code snippet?
+x = 123
+for i in x:
+    print(i)
+a) 1
+   2
+   3
+b) ValueError
+c) TypeError
+d) None
+ANS: (c)
+----------------------------------------------------------
+Question-7
+------------------------------------------------------
+What will be the output of the following code snippet?
+import threading
+class thread:
+    def __init__(self, thread_ID, thread_name):
+        threading.Thread.__init__(self)
+        self.thread_ID = thread_ID
+        self.thread_name = thread_name
+    def operation(self):
+        print(self.thread_name)
+
+#main program
+thread1 = threading.Thread(target=thread(100, "Python"[::-1]).operation())
+thread2 = threading.Thread(target=thread(101, "Prog").operation())
+thread3 = threading.Thread(target=thread(102, "Lang"[::][::-1]).operation())
+thread1.start()
+thread2.start()
+thread3.start()
+print("Exit")
+
+a) Python
+   Lang
+   Prog
+   Exit
+
+b) nohtyP
+   Prog
+   gnaL
+   Exit
+c) nohtyP
+   Prog
+   Lang
+   Exit
+d) nohtyP
+   gorP
+   gnaL
+   Exit
+ANS: (b)
+----------------------------------------------------------
+Question-8
+-----------------------------------------------------------------
+What will be the output of the following code snippet?
+def nareshIT(n):
+	  if (n % 15 == 0):
+		print("thrive", end = " ")
+	 elif((n % 3 != 0) and (n % 5 != 0)):
+		print("neither", end = " ")
+	elif (n % 3 == 0):
+		print("three", end = " ")
+	elif n % 5 == 0:
+		print("five", end =" ")
+#Function Calls
+nareshIT(35)
+nareshIT(56)
+nareshIT(15)
+nareshIT(39)
+
+a) five neither five neither
+b) five neither  three thrive
+c) three  three three three
+d) five neither thrive three
+ANS: (d)
+---------------------------------------------------------------------
+Question-9
+---------------------------------------------------------------------
+What will be the output of the following code snippet?
+
+	numbers = (4, 7, 19, 2, 89, 45, 72, 22)
+	sorted_numbers = sorted(numbers)
+	even = lambda a: a % 2 == 0
+	even_numbers = filter(even, sorted_numbers)
+	print(type(even_numbers))
+
+a) tuple
+b) list
+c) filter
+d) int
+ANS: (c)
+-------------------------------------------------------------------------
+Question-10
+-------------------------------------------------------------------------
+What will be the output of the following code snippet?
+s1 = {1, 2, 3, 4, 5}
+s2 = {2, 4, 6}
+print(s1 ^ s2)
+
+a) {1,2,3,4,5,6}
+b) {1,3,5,6}
+c) {3,5}
+d) {6}
+ANS( b)
+-------------------------------------------------------------------------------
+Question-11
+-------------------------------------------------------------------------------
+What will be the output of the following code snippet?
+def add(c, k):
+    c.test = c.test + 1
+    k = k + 1
+class A:
+    def __init__(self):
+        self.test = 0
+def main():
+    Count = A()
+    k = 0
+    for i in range(0, 25):
+        add(Count, k)
+    print("Count.test=", Count.test)
+    print("k =", k)
+#main program
+main()
+
+a) Exception is thrown
+    Count.test=25
+     k=25
+
+b) TypeError
+
+c) Count.test=0
+    k=0
+
+d) Count.test= 25
+     k = 0
+
+ANS: (d)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Question-12
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+What will be the output of the following code snippet?
+import numpy as np
+a = np.array([1, 2, 3])
+b = np.array([4, 5, 6])
+c = np.outer(a, b)
+print(c)
+
+a) [[1 2 3]
+    [4 5 6]]
+b) [1 2 3]
+    [4 5 6]
+c) [4 5 6]
+    [1 2 3]
+d) [[ 4  5  6]
+      [ 8 10 12]
+      [12 15 18]]
+
+ANS: (d)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Question-13
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+What will be the output of the following code snippet?
+import pandas as pnd
+pnd.Series([1,2], index= ['N','I','T'])
+a) Syntax Error
+b) Index Error
+c) TypeError
+d) Value Error
+ANS: (d)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Question-14
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ which of the following is a correct syntax for crating panda's dataframe
+
+a) Pandas.DataFrame(object, index, dtype, copy)
+b) pandas.DataFrame( object, index, columns, dtype, copy)
+c) pandas.DataFrame(object, index, dtype, copy)
+d) pandas.DataFrame( object, index, rows, dtype, copy)
+Answer: (b) 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Question-15
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+What will be the output of the following code snippet?
+import numpy as np
+a =np.array({10,20,30,40})
+print(a.shape, a.ndim)
+a) (4,)  0
+b) 0, (4,)
+c) () 0
+d) TypeError
+Ans:  (c)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+		Fill in the Blanks
+Note: Write the Exact Output for all the following Questions
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Question-1 :
+-------------------
+word = "Python Programming"
+n = len(word)
+word1 = word.upper()
+word2 = word.lower()
+converted_word = ""
+for i in range(n):
+ if i % 2 == 0:
+   converted_word += word2[i]
+ else:
+   converted_word += word1[i]
+print(converted_word)  -----------------------------------------------------
+
+ANS:   pYtHoN PrOgRaMmInG
+ ---------------------------------------------------------------------------------------
+Question-2:
+-------------------
+a = [1, 2, 3, 4]
+b = [3, 4, 5, 6]
+c = [x for x in a if x not in b]
+print(c)					----------------------------- 
+ANS [ 1,2 ]
+-----------------------------------------------------------------------------------------
+Question-3 :
+-------------------
+What will be the output of the following code snippet
+count = 0
+while(True):
+   if count % 3 == 0:
+       print(count, end = " ")
+   if(count > 15):
+       break;
+   count += 1				-------------------------------
+   
+ ANS 0 3 6 9 12 15 
+---------------------------------------------------------------------------------------------
+Question-4 :
+-------------------
+import numpy as np
+a = np.array([1, 2, 3])
+b = np.array([4, 5, 6])
+c = np.hstack((a, b))
+print(c)------------------------------------------------- 
+ANS: [1,2,3,4,5,6]
+---------------------------------------------------------------------------------------------
+Question-5 :
+-------------------
+import pandas as pd
+data = [['PYTHON',21],['HTML',25],['C',22]]
+df = pd.DataFrame(data,columns=['Name','Age'])
+print (df) ______________________________
+	
+		ANS:
+				      Name        Age
+				0    PYTHON     21
+				1    HTML         25
+				2    C		22
+----------------------------------------------------------------------------------------------
+Question-6 :
+-------------------
+import pandas as pd
+S1=pd.Series([100,200,300,400,500],index=['A','B','C','D','E'])
+S2=pd.Series([1,2,3,4,5],index=['A','B','C','D','E'])
+print(S1*S2)----------------------------------------------------------------------------
+
+						ANS:				A     100
+											B     400
+											C     900
+											D    1600
+											E    2500
+											dtype: int64
+----------------------------------------------------------------------------------------------
+Question-7 :
+-------------------
+import pandas as pd
+import numpy as np
+s = pd.Series(np.arange(10,20,2))
+print (s.ndim,s.shape)------------------------ 1, (5,)
+----------------------------------------------------------------------------------------------
+Question-8 :
+-------------------
+s="PYTHON"
+print(s[2:-1][::-1]) --------------------------- 
+ANS:  OT
+---------------------------------------------------------------------------------------------
+Question-9 :
+-------------------
+str1="Information"
+print(str1[2:8][::2][::-2]) _______________________
+ANS:  af
+---------------------------------------------------------------------------------------------
+Question-10 :
+-------------------
+s1={10,20,30,40}
+s2={30,50,20,60}
+s3=s1.symmetric_difference_update(s2)
+print(s3,s1)  : 
+	ANS:          None  {40, 10, 50, 60}
+---------------------------------------------------------------------------------------------
+Question-11 :
+-------------------
+l1=["a1","b2","c3","a4"]
+d1=dict(l1)
+print(d1)     _______________________
+
+ANS:    {'a': '4', 'b': '2', 'c': '3'}
+----------------------------------------------------------------------------------------------
+Question-12 :
+-------------------
+s1={"Apple","Mango","NIT"}
+s2={"Apple","Mango","PYTHON","HYD"}
+s3=(s1|s2)-(s1&s2)
+print(s3)____________________________
+ANS:  {'NIT', 'PYTHON', 'HYD'}
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Question-13 :
+-----------------------------
+Write Syntax for iloc[] for getting the Data from Data Frame: _________________________________
+
+ANS: 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Question-14 :
+-----------------------------
+Write Syntax for loc[] for getting the Data from Data Frame: _________________________________
+ANS:
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Question-15 :
+-----------------------------
+a=12345.56
+print(round(a,-3): ____________________________
+ANS:  12000.0
+---------------------------------------------------------------------------------------------------------------------------------------------------------------

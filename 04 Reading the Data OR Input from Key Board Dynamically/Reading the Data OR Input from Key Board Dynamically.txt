@@ -1,0 +1,35 @@
+            =============================================================
+                Reading the data or input from key board dynamically
+                                       OR
+                            Input statement in python
+            =============================================================
+
+=> To read the data or input dynamically from keyboard, we have two pre-defined functions, they are
+
+					1. input()
+					2. input("Message")
+
+----------------------------------------------------------------------------------------------------------------------	
+
+------------------
+	1. input()
+------------------
+
+=> Syntax:	LHSvarname= input()
+=> This function is used for reading the any type of data from key board in the form of str and places in LHS varname.
+=> Here LHSvarname contain the data which is coming from key board in the form <class, str>
+=> To convert str type data into needed possible type we use type casting functions.
+
+----------------------------------------------------------------------------------------------------------------------
+
+---------------------------
+	2. input("Message")
+---------------------------
+
+=> Syntax:	LHSvarnam=input("Message")
+=> Here Message represents user prompting message and whose type is <class, str>
+=> This function used for reading any type of data from keyboard in the form of str and places it in LHS varname and it also gives user prompting message.
+=> Here LHSvarname contains the data which is coming from keyboard in the form <class, str>.
+=> To convert str type data into needed possible type we use type casting function.
+
+----------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,8 @@
+==================================================
+						Set Category Data Types
+				==================================================
+=>The purpose of Set Category Data Types is that "To store Multiple Values either of Same Type OR Different Type OR Both the Types in single Object  with Unique Values ".
+=>=>In Python Programming, we have 2 Data Types in set Category. They are
+					1. set (Mutable and Immutable)
+					2. frozenset (Immutable)
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------

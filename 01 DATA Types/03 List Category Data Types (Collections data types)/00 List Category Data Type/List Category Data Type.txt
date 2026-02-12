@@ -1,0 +1,11 @@
+                ====================================================
+                        3. List Category Data Types - Most Imp
+                ====================================================
+
+=> The purpose of list category data type is that "to store multiple values either of same type or different type or both type in a single object with unique or duplicates".
+
+=> In python programming, we have 2 data types in list category, they are:
+                1. list (Mutable)
+                2. tuple (Immutable)
+
+----------------------------------------------------------------------------------------------------------------------------------

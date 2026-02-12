@@ -1,0 +1,17 @@
+
+def menu():
+    print("="*50)
+    print("\t\tWelcome to Banking Information Project")
+    print("=" * 50)
+    print("\tPlease select an option:")
+    print("~" * 50)
+    print("\t\t1.Create an account.")
+    print("\t\t2.WithDraw Money.")
+    print("\t\t3.Deposit Money.")
+    print("\t\t4.Delete account.")
+    print("\t\t5.View Customer Details.")
+    print("\t\t6.All View Customer Details.")
+    print("\t\t7.Search Customer Details.")
+    print("\t\t8.Pin Update.")
+    print("\t\t9.Exit")
+    print("~"*50)

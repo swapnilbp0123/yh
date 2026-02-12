@@ -1,0 +1,121 @@
+========================================================
+						tuple data type
+				========================================================
+Index
+------------------------------------------------------------------------------------------------------------------------------------------------
+=>Purpose of tuple
+=>Notations of tuple
+=>Synatx for Storing the Data in tuple Object
+=>Memory Management of tuple
+		i) +Ve Index
+		ii) -VE Index
+=>Operations on Tuple
+		i) Indexing Operations
+		ii) Slicing Operations
+=>Types of Tuple objects
+		i) Empty Tuple
+		ii) Non-Empty tuple
+=>Pre-Defined Functions in Tuple--Most Imp
+=>Programming Examples
+=>Nested tuple OR Inner Tuple
+=>Pre-Defined Functions in Inner Tuple
+=>Combinations of tuple with List.
+			a) list in tuple
+			b) tuple in list
+=>Programming Examples
+------------------------------------------------------------------------------------------------------------------------------------------------
+Properties of Tuple
+------------------------------------------------------------------------------------------------------------------------------------------------
+=>Here 'tuple' is one of the Pre-Defined Class and treated as List Category Data Type.
+=>The Purpose of tuple data type is that "To store Multiple Values either of Same Type OR Different Type OR Both the Types in single Object with Unique OR Duplicates as CONSTANT VALUES"
+=>To store the Data in tuple, we use Braces (  ) and the Values Must be separated by Comma.
+		Syntax:   varname=(Val1,Val2,....Val-n)
+=>An Object of tuplet Maintains Insertion Order.
+=>On the Object of tuple, we can perform Both Indexing and Slicing Operations.
+=>An object of tuple belongs to IMMUTABLE bcoz tuple object does allows us to Perform Item Assignment.
+=>By using  tuple class, we can Create Two Types of tuple Objects. They are
+				1. Empty tuple
+				2. Non-Empty tuple
+--------------------------------------------------------
+1. Empty tuple
+--------------------------------------------------------
+=>An Empty  tuple is one, which does not contains any Elements and whose length is 0
+=>Syntax1:   varname=( )
+=>Syntax2:   varname=tuple()
+--------------------------------------------------------
+2. Non-Empty tuple
+--------------------------------------------------------
+=>A Non-Empty  tuple is one, which  contains any Elements and whose length is greater than 0
+=>Syntax-1:  tplobj=(Val1,Val2,.....,Val-n)
+=>Syntax-2:  tplobj=Val1,Val2,.....,Val-n
+=>Syntax-3:  tplobj=tuple(Iterable-Object) # Iterable Object is one which contains More than One Element
+=>Syntax-4:tplobj=tuple([Iterable-Object]) # Iterable Object is one which contains More than One Element
+=>Syntax-5:tplobj=tuple([Non-Iterable-Object]) # Non-Iterable Object is one which contains One Element Only
+=>Syntax-6:tplobj=tuple((Non-Iterable-Object,)) # Non-Iterable Object is one which contains One Element Only
+------------------------------------------------------------------------------------------------------------------------------------------------
+NOTE: The Functionality of tuple is exactly Similar to list. But an Object of List belongs to MUTABLE bcoz list object allows us perform Item assignment where as tuple object belongs to IMMUTABLE bcoz tuple object does not support Item assignment.
+------------------------------------------------------------------------------------------------------------------------------------------------
+Examples
+------------------------------------------------------------------------------------------------------------------------------------------------
+>>> tpl1=(10,20,30,10,20,40,50,60,70)
+>>> print(tpl1,type(tpl1))----------------(10, 20, 30, 10, 20, 40, 50, 60, 70) <class 'tuple'>
+>>> tpl2=(100,"RS",34.56,2+3j,True)
+>>> print(tpl2,type(tpl2))----------------(100, 'RS', 34.56, (2+3j), True) <class 'tuple'>
+>>> tpl2[0]----------------------------------100
+>>> tpl2[-1]--------------------------------True
+>>> tpl2[0:3]-------------------------------(100, 'RS', 34.56)
+>>> tpl2[::2]--------------------------------(100, 34.56, True)
+>>> tpl2[::-1]--------------------------------(True, (2+3j), 34.56, 'RS', 100)
+>>> tpl2[0]=1000-------------------------TypeError: 'tuple' object does not support item assignment
+--------------------------------------------------
+>>> t1=()
+>>> print(t1,type(t1))-------------------() <class 'tuple'>
+>>> len(t1)-------------------------------0
+----------------------OR---------------------
+>>> t2=tuple()
+>>> print(t2,type(t2))----------------() <class 'tuple'>
+>>> len(t2)------------------------------0
+----------------------------------------------------
+>>> tpl1=(10,20,30,10,20,40,50,60,70)
+>>> print(tpl1,type(tpl1))-----------------(10, 20, 30, 10, 20, 40, 50, 60, 70) <class 'tuple'>
+>>> len(tpl1)---------------------------------9
+-----------------------------------------------------
+>>> tpl=10,"TR","NL","Python",34.56
+>>> print(tpl,type(tpl))------------(10, 'TR', 'NL', 'Python', 34.56) <class 'tuple'>
+>>> len(tpl)-----------------5
+-----------------------------------------------------
+>>> tpl=10,"TR","NL","Python",34.56
+>>> print(tpl,type(tpl))----------------(10, 'TR', 'NL', 'Python', 34.56) <class 'tuple'>
+>>> lst=list(tpl)
+>>> print(lst,type(lst))-----------------[10, 'TR', 'NL', 'Python', 34.56] <class 'list'>
+>>> tpl1=tuple(lst)
+>>> print(tpl1,type(tpl1))-------------(10, 'TR', 'NL', 'Python', 34.56) <class 'tuple'>
+------------------------------------------------------------
+>>> s="PYTHON"
+>>> print(s,type(s))---------------PYTHON <class 'str'>
+>>> tpl=tuple(s)
+>>> print(tpl,type(tpl))-----------('P', 'Y', 'T', 'H', 'O', 'N') <class 'tuple'>
+----------------------------
+>>> s="PYTHON"
+>>> print(s,type(s))---------------PYTHON <class 'str'>
+>>> tpl=tuple([s])
+>>> print(tpl,type(tpl))---------('PYTHON',) <class 'tuple'>
+>>> x=("HYDERABAD")
+>>> print(x,type(x))--------------HYDERABAD <class 'str'>
+>>> x=("HYDERABAD",)
+>>> print(x,type(x))--------------('HYDERABAD',) <class 'tuple'>
+-----------------------------------
+>>> a=(10)
+>>> print(a,type(a))------------10 <class 'int'>
+>>> a=(10,)
+>>> print(a,type(a))------------(10,) <class 'tuple'>
+------------------------------------
+>>> a=12.34
+>>> print(a,type(a))-----------------12.34 <class 'float'>
+>>> t1=tuple(a)---------------------TypeError: 'float' object is not iterable
+>>> t1=tuple(a,)--------------------TypeError: 'float' object is not iterable
+>>> t1=tuple( (a,) )
+>>> print(t1,type(t1))------------(12.34,) <class 'tuple'>
+>>> t1=tuple([a])
+>>> print(t1,type(t1))------------(12.34,) <class 'tuple'>
+===============================================x=================================================

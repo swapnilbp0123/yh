@@ -1,0 +1,105 @@
+                            ========================================
+                                Working with CSV Files in Python
+                            ========================================
+
+=> CSV stands for comma separated values.
+=> A CSV file is one of thes simple file format used to store tabular data, such as a spreadsheet or database.
+=> A CSV file stores tabular data (numbers and text) in plain text.
+=> Each line of the CSV file is a data record. Each record consist of one or more fields, separated by commas.
+=> Python provides an in-built module called csv to work with CSV files.
+=> There are 2 classes provided by this module for writing the data to CSV file. They are:
+                1.  By using csv.writer class object
+                2.  By using csv.DictWriter class object
+=> There are 2 classes provided by this module for reading the data from CSV file, they are:
+                1.  By using csv.reader class object
+                2.  By using csv.DictReader class object
+
+------------------------------------------------------------------------------------------------------
+
+                            ------------------------------------
+                                Writing the Data to CSV File
+                            ------------------------------------
+
+------------------------------------------------------------------------------------------------------
+
+--------------------------------------------
+    1.  By using csv.writer class object
+--------------------------------------------
+
+=> The csv.writer class object is used to insert data to the CSV file.
+=> To create an object of "csv.writer" class object, we use write() and present in csv module.
+=> "csv.writer" class object provides two functions for writing to CSV file, they are:
+                i.  writerow()
+                ii. writerows()
+
+----------------------
+    i.  writerow()
+----------------------
+
+=> This method writes a single row at a time.
+=> Field row can be written using this method.
+=> Syntax:  csvwriterobj.writerow( Field Row / Data Row )
+
+-----------------------
+    ii. writerows()
+-----------------------
+
+=> This method is used to write multiple rows at a time.
+=> This can be used to write rows list.
+=> Syntax:  csviterobj.writerows( Data Row )
+=> Here data rows can be list, tuple, set, frozenset only.
+
+------------------------------------------------------------------------------------------------------
+
+------------------------------------------------
+    2.  By Using csv.DictWriter class object
+------------------------------------------------
+
+=> The "csv.DictWriter" class object is used to insert dict data to the CSV file.
+=> To create an object of "csv.DictWriter" class object, we use DictWriter() and present in csv mosule.
+=> "csv.DictWriter" class object provides two functions for writing to CSV.
+                i.  writeheader()
+                ii. writerows()
+
+-------------------------
+    i.  writeheader()
+-------------------------
+
+=> writeheader() method simply writes the first row of provided csv file using the pre-specified fieldnames.
+=> Syntax:  DictWriterObj.writeheader()
+
+-----------------------
+    i.  writerows()
+-----------------------
+
+=> writerows() method simply writes all the values of (key,value) from dict object in the form of separate rows [ NOTE: It writes only the values (not keys) ]
+=> Syntax:  DictWriterObj.writerows(dictobject)
+
+------------------------------------------------------------------------------------------------------
+
+                            ------------------------------------
+                                Reading the Data to CSV File
+                            ------------------------------------
+
+------------------------------------------------------------------------------------------------------
+
+=> There are various ways to read CSV file that uses either the CSV module or the pandas library.
+=> The csv module provides classes for reading information from CSV file.
+                i.  csv.reader
+                ii. csv.DictReader
+
+------------------------
+    i.  csv.reader()
+------------------------
+
+=> This function is used for creating an object of "csv.reader" class and it helps us to read the data records from csv file.
+=> Syntax:  csvreaderobj = csv.reader( filepointer )
+
+----------------------------
+    ii. csv.DictReader()
+----------------------------
+
+=> This function is used for creating an object of "csv.DictReader" class and it helps us to read the data from csv file where it contains dict data ( Key,Value ).
+=> Syntax:  csvdictreaderobj = csv.DictReader( filepointer )
+
+------------------------------------------------------------------------------------------------------

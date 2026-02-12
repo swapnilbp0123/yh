@@ -1,0 +1,18 @@
+#program for Demonstarting Instanment method with self
+#InstanceMethodEx1
+class Student:
+    def readstudvals(self):
+        print("Memory Address of Current object in method=",id(self))
+        print("Content of Current object=",self.__dict__)
+        print("Number of Values in Current object=",len(self.__dict__))
+
+#main program
+#Create two Objects
+s1=Student()
+s2=Student()
+print("Memory Address of S1 object--Main Program=",id(s1))
+s1.readstudvals()
+print("-----------------------------------------------")
+print("Memory Address of S2 object---Main Program=",id(s2))
+s2.readstudvals()
+print("-----------------------------------------------")

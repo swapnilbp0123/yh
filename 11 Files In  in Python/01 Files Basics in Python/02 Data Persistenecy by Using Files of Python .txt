@@ -1,0 +1,26 @@
+                    ==============================================
+                        Data Persistency Using Files of Python
+                    ==============================================
+                    
+---------------------------
+    Definition of File: 
+---------------------------
+
+=> A file is a collecion of records(flat file).
+=> Files resides in secondary memory(HDD).
+=> Technically, a file name is considered as a named location in secondary memory.
+=> The purpose of files is that "To get data persistancy".
+
+------------------------------------------------------------------------------------------------------
+
+=> All the object data of main memory becomes records in file of secondary memory and records of file of secondary memory becomes the objects in main memory.
+
+------------------------------------------------------------------------------------------------------
+
+-----------------------------
+    Definition of Stream:
+-----------------------------
+
+=> The flow of data between objects of main memory and files of secondary memory is called stream.
+
+------------------------------------------------------------------------------------------------------

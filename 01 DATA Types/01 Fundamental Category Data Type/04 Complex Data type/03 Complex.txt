@@ -1,0 +1,46 @@
+                    ==========================================
+                                4. complex
+                    ==========================================
+=> Here 'complex' is one of the predefined class name and trated as fundamental data type.
+=> The purpose of complex data type is that "to store complex value".
+=> The general Notation of complex value is given below
+                    a+bj OR a-bj
+                Here 'a' is called real part
+                and 'b' is called imaginary part
+            and letter 'j' represents sqrt(-1) or sqr(j)=-1
+=> Internally, the real part and imainary parts are trated as float type.
+=> To get real part and imaginary parts values from complex object, we have 2 pre-defined attributes,They are:
+            (a) real
+            (b) imag
+        Syntax: ComplexObj.real-------Gives real part of complex object
+                ComplexObj.imag-------Gives imaginary part of complex object
+---------------------------
+        Examples
+---------------------------
+>>> a= 2+3j
+>>> print(a,type(a))---------------- (2+3j) <class 'complex'>
+>>> b= 2.5+4.5j
+>>> print(b,type(b))---------------- (2.5+4.5j) <class 'complex'>
+>>> c= 2j
+>>> print (c,type(c))--------------- (2j) <class 'complex'>
+>>> c= 8.9j
+>>> print (c,type(c))--------------- (8.9j) <class 'complex'>
+---------------------------
+        Examples
+---------------------------
+>>> a= 2+3j
+>>> print(a.real)------------------- 2.0
+>>> print(a.imag)------------------- 3.0
+>>> b= 2.5-7.9j
+>>> print(b.real)------------------- 2.5
+>>> print(b.imag)------------------- -7.9
+>>> c= 4.5j
+>>> print(c.real)------------------- 0
+>>> print(c.imag)------------------- 4.5
+---------------------------
+      Error Examples
+---------------------------
+>>> a= 2+3.5j
+>>> print(a.imaginary)-------------- AttributeError 'complex' object has no attribute 'imaginary'.
+
+----------------------------------------------------------------------------------------------------

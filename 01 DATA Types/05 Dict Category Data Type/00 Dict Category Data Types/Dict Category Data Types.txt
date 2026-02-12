@@ -1,0 +1,147 @@
+============================================================
+					Dict Category Data Type (Collections data type)
+			============================================================
+=>The Data Type in Dict Category is 'dict'.
+=>Here 'dict' is one of the Pre-defined class
+=>The purpose of Dict Data type is that "To store (Key,value) "
+=>In (Key,Value), the Value of Key Represents Unique and Values of Value Represents May or May Not be Unique.
+=>To store (Key,value) in dict object, we use a Symbolic Notation Curly Braces { } and (Key,Value) separated by Comma.
+=>Syntax:   DictObj={Key1:Val1, Key2:Val2,....,Key-n:Val-n}
+			Here Key1,Key2,...Key-n Represents Values of Key
+				 Val1,Val2,....,Val-n Represents Values of Value.
+=>An Object of dict Maintains Insertion Order.
+=>On the Object of Dict, we can't Perform Indexing and Slicing Operations bcoz The Values of Key Itself acts as Indices.
+=>An Object of Dict Belongs  to MUTABLE bcoz we are updating the Value of Value by passing Value of Key and we can also Multiple (Key,Value).
+=>In (Key,value), The Values of Key are always IMMUTABLE and Values of Value are always MUTABLE.
+=>In Python Programming, we can create Two Types of Dict Objects. They are
+			a) Empty Dict
+			b) Non-Empty Dict
+-----------------------------
+a) Empty Dict
+-----------------------------
+=>An Empty Dict is one, which does not contain any Elements and whose length is 0
+=>Syntax:      dictobj={}
+				(OR)
+			dictobj=dict()
+-----------------------------
+b) Non-Empty Dict
+-----------------------------
+=>A Non-Empty Dict is one, which contains Elements and whose length is >0
+=>Syntax:      dictobj={Key1:Val1,Key2:Val2,........,Key-n:Val-n}
+********************************************************
+Syntax for adding (Key,value) to Empty / Non-Empty Dict Object
+********************************************************
+		DictObj[Key1]=Val1
+		DictObj[Key2]=Val2
+		--------------------------
+		DictObj[Key-n]=Val-n
+=>Here Key1,Key2,...Key-n Represents Values of Key
+    Here Val1,Val2,....,Val-n Represents Values of Value.
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Examples
+----------------------------------------------------------------------------------------------------------------------------------------------------
+>>> d1={1:"Python",2:"C",3:"C++",4:"Java"}
+>>> print(d1,type(d1))
+{1: 'Python', 2: 'C', 3: 'C++', 4: 'Java'} <class 'dict'>
+>>> d2={100:1.2,200:1.2,300:2.3,400:4.5}
+>>> print(d2,type(d2))
+{100: 1.2, 200: 1.2, 300: 2.3, 400: 4.5} <class 'dict'>
+-----------------------------------------
+>>> d1={1:"Python",2:"C",3:"C++",4:"Java"}
+>>> print(d1,type(d1))-----------------{1: 'Python', 2: 'C', 3: 'C++', 4: 'Java'} <class 'dict'>
+>>> d1[0]----------------------------------KeyError: 0
+>>> d1[1]--------------------'Python'
+>>> d1[4]--------------------'Java'
+>>> d1[3]--------------------'C++'
+>>> d1[2]---------------------'C'
+>>> d1[20]-------------------KeyError: 20
+--------------------------------------------------------
+>>> d2={100:1.2,200:1.2,300:2.3,400:4.5}
+>>> print(d2,type(d2),id(d2))
+{100: 1.2, 200: 1.2, 300: 2.3, 400: 4.5} <class 'dict'> 1397747530048
+>>> d2[100]
+1.2
+>>> d2[100]=d2[100]+1.2
+>>> print(d2,type(d2),id(d2))
+{100: 2.4, 200: 1.2, 300: 2.3, 400: 4.5} <class 'dict'> 1397747530048
+>>> d2[400]=15.2
+>>> print(d2,type(d2),id(d2))
+{100: 2.4, 200: 1.2, 300: 2.3, 400: 15.2} <class 'dict'> 1397747530048
+---------------------------------------------------
+>>> d3={10:1.2,10:2.3,10:3.4,10:4.5}
+>>> print(d3,type(d3))
+{10: 4.5} <class 'dict'>
+>>> len(d3)
+1
+>>> d4={10:1.2,20:2.3,10:10.23,20:20.23}
+>>> print(d4,type(d4))
+{10: 10.23, 20: 20.23} <class 'dict'>
+>>> len(d4)
+2
+------------------------------------------------------
+>>> d1={}
+>>> print(d1,type(d1))
+{} <class 'dict'>
+>>> d2=dict()
+>>> print(d2,type(d2))
+{} <class 'dict'>
+>>> len(d1)
+0
+>>> len(d2)
+0
+>>> d1={1:"Python",2:"C",3:"C++",4:"Java"}
+>>> print(d1,type(d1))
+{1: 'Python', 2: 'C', 3: 'C++', 4: 'Java'} <class 'dict'>
+>>> len(d1)
+4
+------------------------------------------------------------------
+>>> d1={}
+>>> print(d1,type(d1),id(d1))
+{} <class 'dict'> 1397747530048
+>>> len(d1)
+0
+>>> d1["Python"]="Rossum"	# Inserted Entry
+>>> d1["C"]="Ritche"			# Inserted Entry
+>>> d1["C++"]="Stup"		# Inserted Entry
+>>> d1["Java"]="JGosling"	# Inserted Entry
+>>> print(d1,type(d1),id(d1))
+{'Python': 'Rossum', 'C': 'Ritche', 'C++': 'Stup', 'Java': 'JGosling'} <class 'dict'> 1397747530048
+>>> len(d1)
+4
+>>> d1["Numpy"]="Travis"  # Inserted Entry
+>>> print(d1,type(d1),id(d1))
+{'Python': 'Rossum', 'C': 'Ritche', 'C++': 'Stup', 'Java': 'JGosling', 'Numpy': 'Travis'} <class 'dict'> 1397747530048
+>>> len(d1)
+5
+>>> d1["Python"]="GUIDO"  # Modified Entry
+>>> print(d1,type(d1),id(d1))
+{'Python': 'GUIDO', 'C': 'Ritche', 'C++': 'Stup', 'Java': 'JGosling', 'Numpy': 'Travis'} <class 'dict'> 1397747530048
+>>> len(d1)
+5
+----------------------------------------------------
+>>> d1={1:"Python",2:"C",3:"C++",4:"Java"}
+>>> print(d1)
+{1: 'Python', 2: 'C', 3: 'C++', 4: 'Java'}
+>>>
+>>> for x in enumerate(d1):
+...     print(x)
+...
+(0, 1)
+(1, 2)
+(2, 3)
+(3, 4)
+>>> for ind,key in enumerate(d1):
+...     print(ind,"-->",key)
+...
+0 --> 1
+1 --> 2
+2 --> 3
+3 --> 4
+>>> for ind,key in enumerate(d1):
+...     print(ind,"-->",key,"-->",d1[key])
+...
+0 --> 1 --> Python
+1 --> 2 --> C
+2 --> 3 --> C++
+3 --> 4 --> Java
+----------------------------------------------------------------------------------------------------------------------------------------------------

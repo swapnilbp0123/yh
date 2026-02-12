@@ -1,0 +1,534 @@
+            ================================================
+                Pre-Defined Functions in List - MOST IMP
+            ================================================
+
+----------------------------------------------------------------------------------------------------------------------------
+
+=> We know that on the object of list, we can perform the following operations:
+        => We can get single element by using indexing.
+        => We can get multiple elements by using slicing.
+        => We can update single element by using indexing.
+        => we can update multiple elements by using slicing.
+
+----------------------------------------------------------------------------------------------------------------------------
+
+=> Along with the above operations, we can perform the following operations by using pre-defined functions present in list object.
+
+        01. append()
+        02. insert()
+        03. remove()
+        04. pop(index)
+        05. pop()
+        06. clear()
+        07. pop()
+        08. clear()
+                del operator
+        09. index()
+                enumerate()
+        10. count()
+        11. copy()
+        12. reverse()
+        13. sort()
+        14. extend()
+
+----------------------------------------------------------------------------------------------------------------------------
+
+--------------------
+    01. append()
+--------------------
+
+=> Syntax: ListObj.append(value)
+=> This function is used for adding the value at the end of list object (Known as Appending).
+-----------------
+    Examples
+-----------------
+>>> lst1= ["Pune",411030,"Maharashtra",01.00,True]
+>>> print(lst1,type(lst1),id(lst1))--------------- ['Pune', 411030, 'Maharashtra', 1.0, True] <class 'list'> 3094830052672
+>>> lst1.append("PCMC")
+>>> print(lst1,type(lst1),id(lst1))--------------- ['Pune', 411030, 'Maharashtra', 1.0, True, 'PCMC'] <class 'list'> 3094830052672
+>>> lst1.append("97.99")
+>>> print(lst1,type(lst1),id(lst1))--------------- ['Pune', 411030, 'Maharashtra', 1.0, True, 'PCMC', '97.99'] <class 'list'> 3094830052672
+>>> lst1= []
+>>> print(lst1,type(lst1),id(lst1))--------------- [] <class 'list'> 3094830045312
+>>> lst1.append('DARSHAN')
+>>> lst1.append(425418)
+>>> lst1.append(True)
+>>> lst1.append(89.70)
+>>> print(lst1,type(lst1),id(lst1))--------------- ['DARSHAN', 425418, True, 89.7] <class 'list'> 3094830045312
+
+----------------------------------------------------------------------------------------------------------------------------
+
+--------------------
+    02. insert()
+--------------------
+
+=> Syntax: ListObj.insert(index,value)
+=> This function is used for inserting the value at specified index.
+
+-----------------
+    Examples
+-----------------
+
+>>> lst1= [10,'RS',52.99,"HYDERABAD"]
+>>> print(lst1,type(lst1),id(lst1))--------------- [10, 'RS', 52.99, 'HYDERABAD'] <class 'list'> 3094830047360
+>>> lst1.insert(0,True)
+>>> print(lst1,type(lst1),id(lst1))--------------- [True, 10, 'RS', 52.99, 'HYDERABAD'] <class 'list'> 3094830047360
+>>> lst1.insert(3,71-2j)
+>>> print(lst1,type(lst1),id(lst1))--------------- [True, 10, 'RS', (71-2j), 52.99, 'HYDERABAD'] <class 'list'> 3094830047360
+>>> lst1= [10,'RS',52.99,"HYDERABAD"]
+>>> print(lst1,type(lst1),id(lst1))--------------- [10, 'RS', 52.99, 'HYDERABAD'] <class 'list'> 3094830048576
+>>> lst1.insert(-1,54)
+>>> print(lst1,type(lst1),id(lst1))--------------- [10, 'RS', 52.99, 54, 'HYDERABAD'] <class 'list'> 3094830048576
+>>> lst1.insert(-3,False)
+>>> print(lst1,type(lst1),id(lst1))--------------- [10, 'RS', False, 52.99, 54, 'HYDERABAD'] <class 'list'> 3094830048576
+>>> lst1= [10,'RS',52.99,"HYDERABAD"]
+>>> print(lst1,type(lst1),id(lst1))--------------- [10, 'RS', 52.99, 'HYDERABAD'] <class 'list'> 3094830047808
+>>> lst1.insert(100,False)
+>>> print(lst1,type(lst1),id(lst1))--------------- [10, 'RS', 52.99, 'HYDERABAD', False] <class 'list'> 3094830047808
+>>> lst1.insert(-300,True)
+>>> print(lst1,type(lst1),id(lst1))--------------- [True, 10, 'RS', 52.99, 'HYDERABAD', False] <class 'list'> 3094830047808
+
+----------------------------------------------------------------------------------------------------------------------------
+
+--------------------
+    03. remove()
+--------------------
+
+=> Syntax: ListObj.remove(value)
+=> This function is used for removing the first occurence of the specified value.
+=> If the value does not exist then we get ValueError.
+
+-----------------
+    Examples
+-----------------
+
+>>> lst= [10,20,30,40,50,10,20,40,30,60]
+>>> print(lst,type(lst),id(lst))--------------- [10, 20, 30, 40, 50, 10, 20, 40, 30, 60] <class 'list'> 2002421956096
+>>> lst.remove(10)
+>>> print(lst,type(lst),id(lst))--------------- [20, 30, 40, 50, 10, 20, 40, 30, 60] <class 'list'> 2002421956096
+>>> lst.remove(20)
+>>> print(lst,type(lst),id(lst))--------------- [30, 40, 50, 10, 20, 40, 30, 60] <class 'list'> 2002421956096
+>>> lst.remove(30)
+>>> print(lst,type(lst),id(lst))--------------- [40, 50, 10, 20, 40, 30, 60] <class 'list'> 2002421956096
+>>> lst.remove(10)
+>>> print(lst,type(lst),id(lst))--------------- [40, 50, 20, 40, 30, 60] <class 'list'> 2002421956096
+>>> lst.remove(80)----------------------------- ValueError: list.remove(x): x not in list
+>>> [].remove(100)----------------------------- ValueError: list.remove(x): x not in list
+>>> list().remove(100)------------------------- ValueError: list.remove(x): x not in list
+
+----------------------------------------------------------------------------------------------------------------------------
+
+----------------------------------------
+    04. pop(index) -- Based on Index
+----------------------------------------
+
+=> Syntax: ListObj.pop(index)
+=> This function is used for removing the value based specified index.
+=> If the index does not exist then we get IndexError.
+
+-----------------
+    Examples
+-----------------
+
+>>> lst= [10,20,30,40,50,10,20,40,30,60]
+>>> print(lst,type(lst),id(lst))--------------- [10, 20, 30, 40, 50, 10, 20, 40, 30, 60] <class 'list'> 2002421946688
+>>> lst.pop(-1)-------------------------------- 60
+>>> print(lst,type(lst),id(lst))--------------- [10, 20, 30, 40, 50, 10, 20, 40, 30] <class 'list'> 2002421946688
+>>> lst.pop(1)--------------------------------- 20
+>>> print(lst,type(lst),id(lst))--------------- [10, 30, 40, 50, 10, 20, 40, 30] <class 'list'> 2002421946688
+>>> lst.pop(4)--------------------------------- 10
+>>> print(lst,type(lst),id(lst))--------------- [10, 30, 40, 50, 20, 40, 30] <class 'list'> 2002421946688
+>>> lst.pop(-15)------------------------------- IndexError: pop index out of range
+>>> lst.pop(-9)-------------------------------- IndexError: pop index out of range
+>>> lst.pop(19)-------------------------------- IndexError: pop index out of range
+>>> [].pop(0)---------------------------------- IndexError: pop from empty list
+>>> list().pop(1)------------------------------ IndexError: pop from empty list
+
+----------------------------------------------------------------------------------------------------------------------------
+
+----------------
+    05.pop()
+----------------
+
+=> Syntax: LisrObj.pop()
+=> This functin is used for removing the last value from list object.
+=> If we call this function on empty list object then we get IndexError.
+=> If we call this function on empty list object then we get IndexError.
+
+----------------
+    Examples
+----------------
+
+>>> lst= [10,20,30,40,50,10,20,40,30,60]
+>>> print(lst,type(lst),id(lst))--------------- [10, 20, 30, 40, 50, 10, 20, 40, 30, 60] <class 'list'> 2002421946688
+>>> lst.pop(-1)-------------------------------- 60
+>>> lst= [10,20,30,40,50,10,20,40,30,60]
+>>> print(lst,type(lst),id(lst))--------------- [10, 20, 30, 40, 50, 10, 20, 40, 30, 60] <class 'list'> 2002421953856
+>>> lst.pop()
+60
+>>> lst.pop()
+30
+>>> print(lst,type(lst),id(lst))--------------- [10, 20, 30, 40, 50, 10, 20, 40] <class 'list'> 2002421953856
+>>> lst.pop()
+40
+>>> print(lst,type(lst),id(lst))--------------- [10, 20, 30, 40, 50, 10, 20] <class 'list'> 2002421953856
+>>> [].pop()----------------------------------- IndexError: pop from empty list
+>>> list().pop()------------------------------- IndexError: pop from empty list
+
+----------------------------------------------------------------------------------------------------------------------------
+
+-------------------
+    06. clear()
+-------------------
+
+=> Syntax: ListObj.clear()
+=> This function removes all the values from the list object.
+=> If we call this on empty string we get None.
+
+----------------
+    Examples
+----------------
+
+>>> lst= [10,20,30,40,50,10,20,40,30,60]
+>>> print(lst,type(lst),id(lst))--------------- [10, 20, 30, 40, 50, 10, 20, 40, 30, 60] <class 'list'> 2002422016000
+>>> lst.clear()
+>>> print(lst,type(lst),id(lst))--------------- [] <class 'list'> 2002422016000
+>>> len(lst)----------------------------------- 0
+>>> lst= list("HYDERABAD")
+>>> print(lst,type(lst),id(lst))--------------- ['H', 'Y', 'D', 'E', 'R', 'A', 'B', 'A', 'D'] <class 'list'> 2002422014592
+>>> len(lst)----------------------------------- 9
+>>> lst.clear()
+>>> print(lst,type(lst),id(lst))--------------- [] <class 'list'> 2002422014592
+>>> len(lst)----------------------------------- 0
+>>> print([].clear())-------------------------- None
+>>> print(list().clear())---------------------- None
+
+----------------------------------------------------------------------------------------------------------------------------
+
+********************************
+    del Operator -- MOST IMP
+--------------------------------
+
+Syntax-1: del MutableObject[index]-------------> Removes single element from mutable object.
+Syntax-2: del  MutableObject[Begin:End:Step]---> Removes multiple elements from mutable object.
+Syntax-3: del MutableImmutable-----------------> Removes the complete data and its physical memory space.
+
+----------------
+    Examples
+----------------
+
+>>> lst= [10,20,30,40,50,10,20,40,30,60]
+>>> print(lst,type(lst),id(lst))--------------- [10, 20, 30, 40, 50, 10, 20, 40, 30, 60] <class 'list'> 2002422011520
+>>> del lst[-5]
+>>> print(lst,type(lst),id(lst))--------------- [10, 20, 30, 40, 50, 20, 40, 30, 60] <class 'list'> 2002422011520
+>>> del lst[5]
+>>> print(lst,type(lst),id(lst))--------------- [10, 20, 30, 40, 50, 40, 30, 60] <class 'list'> 2002422011520
+----------------
+>>> lst= [10,20,30,40,50,10,20,40,30,60]
+>>> print(lst,type(lst),id(lst))--------------- [10, 20, 30, 40, 50, 10, 20, 40, 30, 60] <class 'list'> 2002422012032
+>>> del lst [0::2]
+>>> print(lst,type(lst),id(lst))--------------- [20, 40, 10, 40, 60] <class 'list'> 2002422012032
+>>> del lst [0::2]
+>>> print(lst,type(lst),id(lst))--------------- [40, 40] <class 'list'> 2002422012032
+----------------
+>>> lst= [10,20,30,40,50,10,20,40,30,60]
+>>> print(lst,type(lst),id(lst))--------------- [10, 20, 30, 40, 50, 10, 20, 40, 30, 60] <class 'list'> 2002421806272
+>>> del lst
+>>> print(lst,type(lst),id(lst))--------------- NameError: name 'lst' is not defined. Did you mean: 'list'?
+>>> lst= list("HYDERABAD")
+>>> print(lst,type(lst),id(lst))--------------- ['H', 'Y', 'D', 'E', 'R', 'A', 'B', 'A', 'D'] <class 'list'> 2002422006784
+>>> del lst
+>>> print(lst,type(lst),id(lst))--------------- NameError: name 'lst' is not defined. Did you mean: 'list'?
+----------------
+>>> s= "PYTHON"
+>>> print (s,type(s))-------------------------- PYTHON <class 'str'>
+>>> del s[2]----------------------------------- TypeError: 'str' object doesn't support item deletion
+>>> del s[0::2]-------------------------------- TypeError: 'str' object does not support item deletion
+>>> del s
+>>> print (s,type(s))-------------------------- NameError: name 's' is not defined
+
+----------------------------------------------------------------------------------------------------------------------------
+
+--------------------
+    07. index()
+--------------------
+
+=> Syntax: ListObj.index(Value)
+=> This function is used for finding first ocuurence of specified value.
+=> If the value does not exist then we get ValueError.
+
+----------------
+    Examples
+----------------
+
+>>> lst= [10,20,30,40,50,10,20,40,30,60]
+>>> print(lst,type(lst),id(lst))--------------- [10, 20, 30, 40, 50, 10, 20, 40, 30, 60] <class 'list'> 2002422006592
+>>> lst.index(10)------------------------------ 0
+>>> lst.index(50)------------------------------ 4
+>>> lst.index(60)------------------------------ 9
+>>> lst.index(200)----------------------------- ValueError: 200 is not in list
+>>> [].index(18)------------------------------- ValueError: 18 is not in list
+>>> list().index(-97)-------------------------- ValueError: -97 is not in list
+
+----------------------------------------------------------------------------------------------------------------------------
+
+*******************
+    enumerate()
+-------------------
+
+=> Syntax: for Index,Value in enumerate(Iterable-Object):
+                print(Index,'--->',Value)
+=> This function gives indices and values of iterable-object.
+
+----------------
+    Examples                                                                 
+----------------
+
+>>> lst= [10,20,30,40,50,20,30,10,80]
+>>> print(lst,type(lst),id(lst))--------------- [10, 20, 30, 40, 50, 20, 30, 10, 80] <class 'list'> 2002422015296
+>>> for index,values in enumerate(lst):
+        print(index,"--->",values)------------- 0 ---> 10
+                                                1 ---> 20
+                                                2 ---> 30
+                                                3 ---> 40
+                                                4 ---> 50
+                                                5 ---> 20
+                                                6 ---> 30
+                                                7 ---> 10
+                                                8 ---> 80
+>>> for index in enumerate(lst):
+        print(index[0],"--->",index[1])-------- 0 ---> 10
+                                                1 ---> 20
+                                                2 ---> 30
+                                                3 ---> 40
+                                                4 ---> 50
+                                                5 ---> 20
+                                                6 ---> 30
+                                                7 ---> 10
+                                                8 ---> 80
+>>> for x in enumerate(lst):
+        print(x)------------------------------- (0, 10)
+                                                (1, 20)
+                                                (2, 30)
+                                                (3, 40)
+                                                (4, 50)
+                                                (5, 20)
+                                                (6, 30)
+                                                (7, 10)
+                                                (8, 80)
+----------------
+>>> s="MISSISSIPPI"
+>>> for index,val in enumerate(s):
+        print(index,"-->",val)----------------- 0 --> M
+                                                1 --> I
+                                                2 --> S
+                                                3 --> S
+                                                4 --> I
+                                                5 --> S
+                                                6 --> S
+                                                7 --> I
+                                                8 --> P
+                                                9 --> P
+                                                10 --> I                                           
+>>> for index,val in enumerate(s):
+	    if(val=="I"):
+	        print(index,"-->",val)------------- 1 --> I
+                                                4 --> I
+                                                7 --> I
+                                                10 --> I
+>>> for index,val in enumerate(s):
+		if(val=="S"):
+			print(index,"-->",val)------------- 2 --> S
+                                                3 --> S
+                                                5 --> S
+                                                6 --> S
+>>> a=1987
+>>> for x in enumerate(a):
+        print(x)------------------------------- TypeError: 'int' object is not iterable   
+
+----------------------------------------------------------------------------------------------------------------------------
+
+-------------------
+    08. count()
+-------------------
+
+=> Syntax: ListObj.count(value)
+=> This  function is used for finding exact count of specified value.
+
+----------------
+    Examples                     
+----------------
+
+>>> lst= [10,20,30,10,20,60,30,80,10,80,50,40,10]
+>>> print(lst,type(lst))----------------------- [10, 20, 30, 10, 20, 60, 30, 80, 10, 80, 50, 40, 10] <class 'list'>
+>>> lst.count(10)------------------------------ 4
+>>> lst.count(20)------------------------------ 2
+>>> lst.count(30)------------------------------ 2
+>>> lst.count(300)----------------------------- 0
+>>> list("MISSISSIPPI").count("S")------------- 4
+>>> list("MISSISSIPPI").count("I")------------- 4
+>>> list("MISSISSIPPI").count("P")------------- 2
+-------------------------------
+    Miscellaneous Examples
+-------------------------------
+>>> list("123121213").count(1)----------------- 0
+>>> list("123121213").count("12")-------------- 0
+>>> list("123121213")-------------------------- ['1', '2', '3', '1', '2', '1', '2', '1', '3']
+>>> list(["123121213"]).count(121)------------- 0
+>>> list(["123121213"]).count("12")------------ 0
+>>> list("ABCABCABCDEF").count("AB")----------- 0
+>>> list("ABCABCABCDEF").count("ABC")---------- 0
+
+----------------------------------------------------------------------------------------------------------------------------
+
+-------------------
+    09. copy()
+-------------------
+
+=>Syntax:   ListObj2=ListObj1.copy()
+=>This function is used for copying the content of one list object to another list object ( Implments Shallow Copy).
+
+--------------------------------
+    Examples -- Shallow copy
+--------------------------------
+
+>>> lst=[11,"DB",66.84,False]
+>>> print(lst,type(lst),id(lst))--------------- [11, 'DB', 66.84, False] <class 'list'> 2345324463808
+>>> lst1=lst.copy()  # implements shallow copy
+>>> print(lst1,type(lst1),id(lst1))------------ [11, 'DB', 66.84, False] <class 'list'> 2345324464768
+>>> lst.append(9+8j)
+>>> print(lst,type(lst),id(lst))--------------- [11, 'DB', 66.84, False, (9+8j)] <class 'list'> 2345324463808
+>>> print(lst1,type(lst1),id(lst1))------------ [11, 'DB', 66.84, False] <class 'list'> 2345324464768
+
+-------------------------------
+    Examples -- Deep copy
+-------------------------------
+
+>>> lst=[11,"DB",66.84,False]
+>>> print(lst,type(lst),id(lst))--------------- [11, 'DB', 66.84, False] <class 'list'> 2345324304320
+>>> lst1=lst
+>>> print(lst1,type(lst1),id(lst1))------------ [11, 'DB', 66.84, False] <class 'list'> 2345324304320
+>>> lst.append(9+8j)
+>>> print(lst,type(lst),id(lst))--------------- [11, 'DB', 66.84, False, (9+8j)] <class 'list'> 2345324304320
+>>> print(lst1,type(lst1),id(lst1))------------ [11, 'DB', 66.84, False, (9+8j)] <class 'list'> 2345324304320
+>>> lst.insert(2,True)
+>>> print(lst,type(lst),id(lst))--------------- [11, 'DB', True, 66.84, False, (9+8j)] <class 'list'> 2345324304320
+>>> print(lst1,type(lst1),id(lst1))------------ [11, 'DB', True, 66.84, False, (9+8j)] <class 'list'> 2345324304320
+
+----------------------------------------------------------------------------------------------------------------------------
+
+---------------------
+    10. reverse()
+---------------------
+
+=> Syntax: Listobj.reaverse()
+=> This function is used for reversing the elements of list. (Nothing but front goes to back and vice-versa)
+
+----------------
+    Examples
+----------------
+
+# This changes the origional string itself and does not returns anything
+>>> lst1= [1,2,3,4,5,6,7,8,9]
+>>> print(lst1,id(lst1))----------------------- [1, 2, 3, 4, 5, 6, 7, 8, 9] 1441687300736
+>>> lst1.reverse()
+>>> print(lst1,id(lst1))----------------------- [9, 8, 7, 6, 5, 4, 3, 2, 1] 1441687300736
+>>> lst1= [1,2,3,4,5,6,7,8,9]
+>>> lst2=lst1.reverse()
+>>> print(lst2,id(lst2))----------------------- None 140727234392560
+>>> print(lst1,id(lst1))----------------------- [9, 8, 7, 6, 5, 4, 3, 2, 1] 1441687301248
+# To reverse withoutchanging the origional string
+>>> lst1= [1,2,3,4,5,6,7,8,9]
+>>> print(lst1,id(lst1))----------------------- [1, 2, 3, 4, 5, 6, 7, 8, 9] 1441678596288
+>>> lst2= lst1[::-1]
+>>> print(lst2,id(lst2))----------------------- [9, 8, 7, 6, 5, 4, 3, 2, 1] 1441687300416
+>>> print(lst1,id(lst1))----------------------- [1, 2, 3, 4, 5, 6, 7, 8, 9] 1441678596288
+
+----------------------------------------------------------------------------------------------------------------------------
+
+-------------------------------
+    11. sort() -- IMPORTANT
+-------------------------------
+
+=> Syntax-1: ListObj.sort()------------------------> Gives Ascending Order
+=> Syntax-2: ListObj.sort(reverse=False)-----------> Gives Ascending Order
+=> Syntax-3: ListObj.sort(reverse=True)------------> Gives Descending Order
+
+----------------
+    Examples
+----------------
+
+>>> lst= [78,88,43,86,-5,33,19,14,71,21]
+>>> print(lst,id(lst))------------------------- [78, 88, 43, 86, -5, 33, 19, 14, 71, 21] 1441687312064
+>>> lst.sort()
+>>> print(lst,id(lst))------------------------- [-5, 14, 19, 21, 33, 43, 71, 78, 86, 88] 1441687312064
+
+>>> lst= [78,88,43,86,-5,33,19,14,71,21]
+>>> print(lst,id(lst))------------------------- [78, 88, 43, 86, -5, 33, 19, 14, 71, 21] 1441687312192
+>>> lst.sort(reverse=False)
+>>> print(lst,id(lst))------------------------- [-5, 14, 19, 21, 33, 43, 71, 78, 86, 88] 1441687312192
+
+>>> lst= [78,88,43,86,-5,33,19,14,71,21]
+>>> print(lst,id(lst))------------------------- [78, 88, 43, 86, -5, 33, 19, 14, 71, 21] 1441687310656
+>>> lst.sort(reverse=True)
+>>> print(lst,id(lst))------------------------- [88, 86, 78, 71, 43, 33, 21, 19, 14, -5] 1441687310656
+
+>>> lst= [78,88,43,86,-5,33,19,14,71,21]
+>>> print(lst,id(lst))------------------------- [78, 88, 43, 86, -5, 33, 19, 14, 71, 21] 1441687310016
+>>> lst.sort()
+>>> lst.reverse()
+>>> print(lst,id(lst))------------------------- [88, 86, 78, 71, 43, 33, 21, 19, 14, -5] 1441687310016
+
+>>> lst= ["Ccd","Eef","Llm","Aab","Bbc","Xxy","Qqp","Ssp"]
+>>> print(lst,id(lst))------------------------- ['Ccd', 'Eef', 'Llm', 'Aab', 'Bbc', 'Xxy', 'Qqp', 'Ssp'] 1441687309376
+>>> lst.sort()
+>>> print(lst,id(lst))------------------------- ['Aab', 'Bbc', 'Ccd', 'Eef', 'Llm', 'Qqp', 'Ssp', 'Xxy'] 1441687309376
+>>> lst.sort(reverse=True)
+>>> print(lst,id(lst))------------------------- ['Xxy', 'Ssp', 'Qqp', 'Llm', 'Eef', 'Ccd', 'Bbc', 'Aab'] 1441687309376
+
+>>> lst= [13,98,"Darshan",6-7j]
+>>> print(lst,id(lst))------------------------- [13, 98, 'Darshan', (6-7j)] 1441687317184
+>>> lst.sort()------------------------- TypeError: '<' not supported between instances of 'str' and 'int'
+
+----------------------------------------------------------------------------------------------------------------------------
+
+--------------------
+    12. extend()
+--------------------
+
+=> Syntax: ListObj1.extend(ListObj2)
+=> This function is used for merging the elements of ListObj2 with ListObj1.
+=> Syntax: ListObj1= ListObj2+ListObj3+..........ListObj-n 
+
+----------------
+    Examples
+----------------
+
+>>> lst1= [1,2,3,4]
+>>> lst2= [4,5,6,7]
+>>> print(lst1,id(lst1))------------------------- [1, 2, 3, 4] 1441687322048
+>>> print(lst2,id(lst2))------------------------- [4, 5, 6, 7] 1441687317952
+>>> lst1.extend(lst2)
+>>> print(lst1,id(lst1))------------------------- [1, 2, 3, 4, 4, 5, 6, 7] 1441687322048
+
+>>> lst1= [1,2,3,4]
+>>> lst2=["aa","bb","cc","dd"]
+>>> lst3= [True,False,1-7j,87.34]
+>>> print(lst1,id(lst1))------------------------- [1, 2, 3, 4] 1441687319936
+>>> print(lst2,id(lst2))------------------------- ['aa', 'bb', 'cc', 'dd'] 1441687272832
+>>> print(lst3,id(lst3))------------------------- [True, False, (1-7j), 87.34] 1441687272768
+lst1.extend(lst2,lst3)--------------------------- TypeError: list.extend() takes exactly one argument (2 given)
+
+# To solve this problem, we use following
+>>> lst1.extend(lst2) 
+>>> lst1.extend(lst3)
+>>> print(lst1,id(lst1))------------------------- [1, 2, 3, 4, 'aa', 'bb', 'cc', 'dd', True, False, (1-7j), 87.34] 1441687319936
+
+# Alternatively, we can use following
+>>> lst1= [1,2,3,4]
+>>> lst2=["aa","bb","cc","dd"]
+>>> lst3= [True,False,1-7j,87.34]
+>>> lst1= lst1+lst2+lst3
+>>> print(lst1,id(lst1))------------------------- [1, 2, 3, 4, 'aa', 'bb', 'cc', 'dd', True, False, (1-7j), 87.34] 1441687272768
+
+----------------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,54 @@
+                            =================================
+                                        2. bytes
+                            =================================
+
+=> Here bytes is one of the pre-defined class and treated as sequence category data type.
+=> The purpose of 'bytes' is that "to implment end-to-end encryption between two wnds to get security during data transmission".
+=> to implement end-to-end encryption between two ends with byte data type, we use the range of values (0,256).
+=> There is no symbolic notation for representing bytes data because programmers does not write byte data in pythob program and more over it is one of conversion process from normal data by using 0 to 256 values, so thet python programmer converts other type of values into bytes object type by using type casting function called bytes(). 
+=> An object of bytes maintains insertion order (Nothing but whatever the order we organize the data, in the same order the data will be displayed)
+=> On the object of bytes, we can perform both indexing and slicing operations.
+=> An object of bytes belongs to IMMUTABLE because 'bytes' object does not support item assignment.
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+---------------
+    Example
+---------------
+
+>>> lst= [145,256,77,213,91]
+>>> print(lst,type(lst))--------------- [145, 256, 77, 213, 91] <class 'list'>
+>>> a= bytes(lst)---------------------- ValueError: bytes must be in range(0, 256)
+>>> lst= [145,255,77,213,91]
+>>> print(lst,type(lst))--------------- [145, 255, 77, 213, 91] <class 'list'>
+>>> a= bytes(lst)
+>>> print(a,type(a))------------------- b'\x91\xffM\xd5' <class 'bytes'>
+>>> lst= [145,255,77,213,172,214]
+>>> print(lst,type(lst))--------------- [145, 255, 77, 213, 172, 214] <class 'list'>
+>>> a= bytes(lst)
+>>> print(a,type(a))------------------- b'\x91\xffM\xd5\xac\xd6' <class 'bytes'>
+>>> for swapnil in a:
+...     print (swapnil)---------------- 145
+                                        255
+                                        77
+                                        213
+                                        172
+                                        214
+>>> a[0]------------------------------- 145
+>>> a[-1]------------------------------ 214
+>>> a[0:3]----------------------------- b'\x91\xffM'
+>>> for swapnil in a[0:4]:
+...     print(swapnil)----------------- 145
+                                        255
+                                        77
+                                        213
+>>> a[2]= 177-------------------------- TypeError: 'bytes' object does not support item assignment
+                                        
+-----------------------------------------------------------------------------------------------------------------------------
+
+End-To-End Encryption:
+
+Encoding ---------> Cipher Text ---------> Decoding ---------> Plain Text ---------> 
+Plain Text Response ---------> Encode ---------> Cipher Text ---------> Decode ---------> Plain Text
+
+-----------------------------------------------------------------------------------------------------------------------------

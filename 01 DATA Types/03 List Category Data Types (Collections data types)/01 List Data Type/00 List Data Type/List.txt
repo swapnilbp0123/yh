@@ -1,0 +1,123 @@
+                        ========================
+                                1. List
+                        ========================
+----------------------------------------------------------------------------------------------------------------------------
+--------------
+    Index
+--------------
+=> Purpose of list:
+=> Notations of list:
+=> Syntax for storing the data in list object:
+=> memory management of list:
+        1. +Ve Index
+        2. -Ve Index
+=> Operations on list:
+        1. Indexing Operations
+        2. slicing Operations
+=> Types of lists object
+        1. Empty list
+        2. Non-Empty list
+=> Pre-Defined functions in list -- Most Imp
+=> Programming examples 
+=> Nested list or Inner list
+=> Pre-Defined functions in inner list
+=> Programming examples
+----------------------------------------------------------------------------------------------------------------------------
+----------------------
+  Properties of list
+----------------------
+=> Here 'list' is one of the pre-defined class and treated as list category data type.
+=> The purpose of list data type  is that "to store multiple values either of same type or different type or both the types in single object with unique or duplicates".
+=> To store the data in list, we use square brackets '[]' and the values are separated by comma ','.
+        Syntax: varname= [Val-1,Val-2,Val-3...Val-n]
+=> An object of list maintain insertion order.
+=> On the object of list, we can perform both indexing or slicing operations.
+=> An object of list belongs to MUTABLE category, because list object allows us to perform item assignment.
+=> by using list class, we can create two types of list objects, they are:
+        1. Empty list
+        2. Non-Empty list
+----------------------------------------------------------------------------------------------------------------------------
+-----------------------
+    1. Empty List
+-----------------------
+=> An empty list is one, which does not contains any element and whose length is 0.
+=> Syntax-1: varname= []
+=> Syntax-2: varname= list()
+----------------------------------------------------------------------------------------------------------------------------
+-------------------------
+    2. Non-Empty List
+-------------------------
+=> A empty list is one, which contains any elements and whose length is greater than 0.
+=> Syntax-1: varname= [Val-1,Val-2....Val-n]
+=> Syntax-2: varname= list(iterable-objects) # Iterable object is one which contain more than one elements. eg: list, str 
+=> Syntax-3: varname= list([iterable-objects])
+=> Syntax-4: varname= list([non-iterable object]) # Non-Iterable object is one, which contains one element only. eg: int, float, bool
+----------------
+    Examples
+----------------
+>>> lst1= []
+>>> print(lst1,type(lst1),id(lst1))--------------- [] <class 'list'> 3094788674240
+>>> len(lst1)------------------------------------- 0
+                                OR
+>>> lst1= list()
+>>> print(lst1,type(lst1),id(lst1))--------------- [] <class 'list'> 3094788671552
+>>> len(lst1)------------------------------------- 0
+----------------------------------------------------------------------------------------------------------------------------
+>>> lst1= [76,32,166,-26,651,-132]
+>>> print(lst1,type(lst1),id(lst1))--------------- [76, 32, 166, -26, 651, -132] <class 'list'> 3094788653952
+>>> lst1= ["Swapnil",45,78.33,True,15+9j]
+>>> print(lst1,type(lst1),id(lst1))--------------- ['Swapnil', 45, 78.33, True, (15+9j)] <class 'list'> 3094788663168
+----------------------------------------------------------------------------------------------------------------------------
+>>> s= "MISSISSIPPI"
+>>> print(s,type(s))------------------------------ MISSISSIPPI <class 'str'>
+>>> lst1= list(s)
+>>> print(lst1,type(lst1),id(lst1))--------------- ['M', 'I', 'S', 'S', 'I', 'S', 'S', 'I', 'P', 'P', 'I'] <class 'list'> 3094788679744
+>>> s= "HYDERABAD"
+>>> print(s,type(s))------------------------------ HYDERABAD <class 'str'>
+>>> lst1= list(s)
+>>> print(lst1,type(lst1),id(lst1))--------------- ['H', 'Y', 'D', 'E', 'R', 'A', 'B', 'A', 'D'] <class 'list'> 3094788679616
+----------------------------------------------------------------------------------------------------------------------------
+>>> s= "MISSISSIPPI"
+>>> print(s,type(s))------------------------------ MISSISSIPPI <class 'str'>
+>>> lst1= list([s])
+>>> print(lst1,type(lst1),id(lst1))--------------- ['MISSISSIPPI'] <class 'list'> 3094788681600
+----------------------------------------------------------------------------------------------------------------------------
+>>> s= 10
+>>> print(s,type(s))------------------------------ 10 <class 'int'>
+>>> lst1= list(s)--------------------------------- TypeError: 'int' object is not iterable
+>>> s= 10
+>>> print(s,type(s))------------------------------ 10 <class 'int'>
+>>> lst1= list([s])
+>>> print(lst1,type(lst1),id(lst1))--------------- [10] <class 'list'> 3094788683456
+>>> s= True
+>>> print(s,type(s))------------------------------ True <class 'bool'>
+>>> lst1= list([s])
+>>> print(lst1,type(lst1),id(lst1))--------------- [True] <class 'list'> 3094788685312
+>>> lst1= list([71.33])
+>>> print(lst1,type(lst1),id(lst1))--------------- [71.33] <class 'list'> 3094788685248
+----------------------------------------------------------------------------------------------------------------------------
+>>> lst1= ["Darshan",45,78.33,True,15+9j,98,53.44]
+>>> print(lst1,type(lst1),id(lst1))--------------- ['Darshan', 45, 78.33, True, (15+9j), 98, 53.44] <class 'list'> 3094788663936
+>>> lst1[0]--------------------------------------- 'Darshan'
+>>> lst1[-2]-------------------------------------- 98
+>>> lst1[0:4]------------------------------------- ['Darshan', 45, 78.33, True]
+>>> lst1[::2]------------------------------------- ['Darshan', 78.33, (15+9j), 53.44]
+>>> lst1[::-1]------------------------------------ [53.44, 98, (15+9j), True, 78.33, 45, 'Darshan']
+----------------------------------------------------------------------------------------------------------------------------
+>>> lst1= ["Darshan",45,78.33,True,15+9j,98,53.44]
+>>> print(lst1,type(lst1),id(lst1))--------------- ['Darshan', 45, 78.33, True, (15+9j), 98, 53.44] <class 'list'> 3094788674240
+>>> lst1[-1]=False
+>>> print(lst1,type(lst1),id(lst1))--------------- ['Darshan', 45, 78.33, True, (15+9j), 98, False] <class 'list'> 3094788674240 # INDEX BASED UPDATION
+>>> lst1= ["Darshan",45,78.33,True,15+9j,98,53.44]
+>>> print(lst1,type(lst1),id(lst1))--------------- ['Darshan', 45, 78.33, True, (15+9j), 98, 53.44] <class 'list'> 3094788673856
+>>> lst1[2]= "Black"
+>>> print(lst1,type(lst1),id(lst1))--------------- ['Darshan', 45, 'Black', True, (15+9j), 98, 53.44] <class 'list'> 3094788673856 # INDEX BASED UPDATION
+>>> lst1= ["Darshan",45,78.33,True,15+9j,98,53.44]
+>>> print(lst1,type(lst1),id(lst1))--------------- ['Darshan', 45, 78.33, True, (15+9j), 98, 53.44] <class 'list'> 3094788670976
+>>> lst1[0:3] = ["Kedar",False,711]
+>>> print(lst1,type(lst1),id(lst1))--------------- ['Kedar', False, 711, True, (15+9j), 98, 53.44] <class 'list'> 3094788670976 # SLICE BASED UPDATION
+>>> lst1= ["Darshan",45,78.33,True,15+9j,98,53.44]
+>>> print(lst1,type(lst1),id(lst1))--------------- ['Darshan', 45, 78.33, True, (15+9j), 98, 53.44] <class 'list'> 3094788676288
+>>> lst1[0::2] = ["Mandeep",9-16j,711,False]
+>>> print(lst1,type(lst1),id(lst1))--------------- ['Mandeep', 45, (9-16j), True, 711, 98, False] <class 'list'> 3094788676288 # SLICE BASED UPDATION
+----------------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,18 @@
+===============================================================
+					Comprehensions Concept--Most Imp
+			===============================================================
+=>The Purpose of Comprehensions Concept is that "To Define Precise Code OR Concise Code (Smaller Code)".
+=>We have 3 Types of Comprehensions. They are
+
+Syntax-1:		listobj=[ Expr1     for VarName in Iterable-Object   if Test Cond    ]
+
+Syntax-2:		listobj=[ Expr1     for VarName in Iterable-Object   ]
+
+
+Syntax-3:		setobj={Expr1     for VarName in Iterable-Object   if Test Cond  }
+Syntax-4:		setobj={Expr1     for VarName in Iterable-Object     }
+
+Syntax-5:		dictobj={Expr1:Expr2    for VarName in Iterable-Object   if Test Cond  }
+Syntax-6:		dictobj={Expr1:Expr2    for VarName in Iterable-Object   }
+
+=>Comprehensions Concept is applicable to Mutable object but not Immutable objects.

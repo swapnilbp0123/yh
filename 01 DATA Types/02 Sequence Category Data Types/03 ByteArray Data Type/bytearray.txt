@@ -1,0 +1,45 @@
+                ==========================================
+                            03. bytearray
+                ==========================================
+
+=> Here bytearray is one of the pre-defined and treated as sequence catagory data type.
+=> The purposr of 'bytearray' is that "to implement end-to-end encryption between two ends to get security during data transmission".
+=> to implment end-to-end encryption between two ends with bytearray data type, we use the range of values (0-256).
+=> There is no symbolic notation for representing bytearray data because prggrammers does not write bytearray data in python program and more over it is one of conversion process from normal data by using 0 to 265 values. So that python programmer converts other type of values into bytearray object type by using type casting function called bytearray().
+=> An object of bytearray maintains insertion order (nothing but whatever the order we organize the data, in the same order the data will be displayed)
+=> On the object of bytearray, we can perform both indexing and slicing operations.
+=> An object of bytearray belongs to MUTABLE type because 'bytearray' object supports item assignment.
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+Note: The Functionality of bytearray is exactly similar to bytes. but an object of bytes belongs to IMMUTABLE because bytes objects does not support item assignment where as an object bytearray belongs to MUTABLE because it allowsus to perform item assignment.
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+----------------
+    Examples
+----------------
+
+>>> lst= [155,231,172,249,256]
+>>> print(lst,type(lst))--------------- [155, 231, 172, 249, 256] <class 'list'>
+>>> a= bytearray(lst)------------------ ValueError: byte must be in range(0, 256)
+>>> lst= [155,231,-172,249,255]
+>>> print(lst,type(lst))--------------- [155, 231, -172, 249, 255] <class 'list'>
+>>> a= bytearray(lst)------------------ ValueError: byte must be in range(0, 256)
+>>> lst= [155,231,130,219,172,249,255]
+>>> print(lst,type(lst))--------------- [155, 231, 130, 219, 172, 249, 255] <class 'list'>
+>>> a= bytearray(lst)
+>>> print(a,type(a))------------------- bytearray(b'\x9b\xe7\x82\xdb\xac\xf9\xff') <class 'bytearray'>
+>>> for item in a:
+...     print (item)------------------- 155
+                                        231
+                                        130
+                                        219
+                                        172
+                                        249
+                                        255                          
+>>> a[2]------------------------------- 130
+>>> a[2]=190
+>>> a[2]------------------------------- 190
+
+NOTE: Here Item Assigment Is Allowed Because Byearray Is Of Mutable Type

@@ -1,0 +1,15 @@
+#BankMenu.py<---Module Name
+def menu():
+    print("-"*60)
+    print("\t\t\t\tBanking Information System")
+    print("-" * 60)
+    print("\t\t1.Add New Customer (Opening an Account)")
+    print("\t\t2.Delete Customer (Closing an Account)")
+    print("\t\t3.Withdraw (Updating the Balance)")
+    print("\t\t4.Deposit (Updating the Balance)")
+    print("\t\t5.View Customer Details")
+    print("\t\t6.View All Customers Details")
+    print("\t\t7.Search Customer Details")
+    print("\t\t8.Pin Update")
+    print("\t\t9.Exit")
+    print("-"*60)

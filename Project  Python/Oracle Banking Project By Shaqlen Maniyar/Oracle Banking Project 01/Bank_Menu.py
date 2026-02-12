@@ -1,0 +1,16 @@
+def Menu():
+
+    print("="*50)
+    print("\t\t* Welcome to Python Bank Menu *")
+    print("="*50)
+    print("\t1.Open New Account.")
+    print("\t2.PIN Generate.")
+    print("\t3.PIN Change.")
+    print("\t4.Deposit.")
+    print("\t5.Withdraw.")
+    print("\t6.Search for Customer.")
+    print("\t7.View Single Customer Details.")
+    print("\t8.view All Customer Details.")
+    print("\t9.Delete Customer Account.")
+    print("\t10.Exit.")
+    print("="*50)

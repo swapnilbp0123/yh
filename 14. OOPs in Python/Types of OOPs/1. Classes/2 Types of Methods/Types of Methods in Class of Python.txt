@@ -1,0 +1,46 @@
+=========================================================
+                            Types of Methods in Class of Python
+            =========================================================
+=>In a Class of Python, we can Define Two types of Methods . They are
+                1. Instance Methods
+                2. Class Level Methods
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+1. Instance Methods
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>The Purpose of Instance Methods is that "To Perform Specific Operations on Instance Data Members of Object" and hence Instance Methods are called Object Level Methods.
+=>Programatically, Every Instance Methods Must take First Possitional Formal Parameter is 'self'.
+=>Syntax:		def   InstanceMethodName(self, List of Formal Params if any):
+                        ------------------------------------------------------------
+                        Block of Statements Performs Specific Operations
+                        Specify  the Instance Data Members
+                        ------------------------------------------------------------
+=>All Instance Methods Can be accessed w.r.t the following the Syntax:
+            Syntax-1: ObjectName.InstanceMethodName()
+            Syntax-2:  self.InstanceMethodName()   ( To be used inside of Instance MethodName  only)
+********************************
+what is 'self'
+********************************
+=>Here 'self' is one of the implicit Object, which contains Address / Reference of Current Object.
+=>Here 'self' to be used as First Possitional Formal Parameter in Instance Method.
+=>Since 'self' is one of the First Possitional Formal Parameter in Instance Method hence we can access 'self' inside of Corresponding Instance Method Body Only But Not possible to access on other part of the Program.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+2. Class Level Methods
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>The Purpose of Class Level  Methods is that "To Perform Common Operations on Class Level Data Members " irrespective Number Objects of Same Class.
+=>Programatically, Class Level Methods Methods Must be Preceded with a Pre-defined Decorator @classmethod and It Must  take First Possitional Formal Parameter is 'cls'.
+=>Syntax:		@classmethod
+                def   classlevelmethodname(cls,List of Formal Params if any):
+                    ----------------------------------------------------------------------
+                    Block of Statements Performs Common Operations
+                    Specifies Class Level Data Members
+                    ---------------------------------------------------------------------
+=>All Class Level Methods Can be accessed w.r.t the following the Syntax:			
+        Syntax-1: ClassName.ClassLevelMethodName()
+        Syntax-2:  cls.ClassLevelMethodName()  (  To be used inside of Class Level  Method Name  only)
+********************************
+what is 'cls'
+********************************
+=>Here 'cls is one of the implicit Variable Name, which contains Current Class Name.
+=>Here 'cls' to be used as First Possitional Formal Parameter in Class Level Method.
+=>Since 'cls' is one of the First Possitional Formal Parameter in Class Level Method hence we can access 'cls' inside of Corresponding Class Level Method Body Only But Not possible to access on other part of the Program.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------

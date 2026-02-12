@@ -1,0 +1,149 @@
+                =================================
+                    Inner List or Nested list
+                =================================
+
+=> The process of defining one list inside of anoher list is called nested or inner list.
+=> Syntax: ListObj= [V1,V2,V3,[V11,V12,V13,...V1n].....[V21,V22,V23,...V2n],.....,Vn]
+=> Here V1, V2,.....Vn are called outer list element.
+=> Here V11, V12,.....V1n are called one iiner list elements.
+=> Here V21, V22,.....V2n are called other iiner list elements.
+=> On the inner list concept, we can perform both indexing and slicing operations.
+=> On the inner list object, we can apply all pre-defined functions of list.
+
+---------------------------------------------------------------------------------------------------------------------------
+
+----------------
+    Examples
+----------------
+
+>>> lst= ["Swapnil",571,["Python","DAA","AIML"],[75,68.66,41],"MIT+WPU", True,False]
+>>> print(lst,type(lst))--------------- ['Swapnil', 571, ['Python', 'DAA', 'AIML'], [75, 68.66, 41], 'MIT+WPU', True, False] <class 'list'>
+>>> for values in lst:
+        print(values, '--->', type(values), '--->', type(lst))
+--------------------------------------- Swapnil ---> <class 'str'> ---> <class 'list'>
+                                        571 ---> <class 'int'> ---> <class 'list'>
+                                        ['Python', 'DAA', 'AIML'] ---> <class 'list'> ---> <class 'list'>
+                                        [75, 68.66, 41] ---> <class 'list'> ---> <class 'list'>
+                                        MIT+WPU ---> <class 'str'> ---> <class 'list'>
+                                        True ---> <class 'bool'> ---> <class 'list'>
+                                        False ---> <class 'bool'> ---> <class 'list'>
+
+>>> lst= ["Darshan",571,["Python","DAA","AIML"],[75,68.66,41],"MIT+WPU"]
+>>> print(lst,type(lst),id(lst))------- ['Darshan', 571, ['Python', 'DAA', 'AIML'], [75, 68.66, 41], 'MIT+WPU'] <class 'list'> 2316947200832
+>>> lst[3].append(82)
+>>> print(lst,type(lst),id(lst))------- ['Darshan', 571, ['Python', 'DAA', 'AIML'], [75, 68.66, 41, 82], 'MIT+WPU'] <class 'list'> 2316947200832
+>>> lst[2].append("Big Data")
+>>> print(lst,type(lst),id(lst))------- ['Darshan', 571, ['Python', 'DAA', 'AIML', 'Big Data'], [75, 68.66, 41, 82], 'MIT+WPU'] <class 'list'> 2316947200832
+
+>>> lst= ["Darshan",571,["Python","DAA","AIML"],[75,68.66,41],"MIT-WPU"]
+>>> print(lst,type(lst),id(lst))------- ['Darshan', 571, ['Python', 'DAA', 'AIML'], [75, 68.66, 41], 'MIT-WPU'] <class 'list'> 2316947199232
+>>> lst[2].insert(1,"BDA")
+>>> print(lst,type(lst),id(lst))------- ['Darshan', 571, ['Python', 'BDA', 'DAA', 'AIML'], [75, 68.66, 41], 'MIT-WPU'] <class 'list'> 2316947199232
+>>> lst[3].insert(5,44.91)
+>>> print(lst,type(lst),id(lst))------- ['Darshan', 571, ['Python', 'BDA', 'DAA', 'AIML'], [75, 68.66, 41, 44.91], 'MIT-WPU'] <class 'list'> 2316947199232
+
+>>> lst= ["Darshan",571,["Python","DAA","AIML"],[75,68.66,41],"MIT-WPU"]
+>>> print(lst,type(lst),id(lst))------- ['Darshan', 571, ['Python', 'DAA', 'AIML'], [75, 68.66, 41], 'MIT-WPU'] <class 'list'> 2316947199232
+>>> lst[2].insert(1,"BDA")
+>>> print(lst,type(lst),id(lst))------- ['Darshan', 571, ['Python', 'BDA', 'DAA', 'AIML'], [75, 68.66, 41], 'MIT-WPU'] <class 'list'> 2316947199232
+>>> lst[3].insert(5,44.91)
+>>> print(lst,type(lst),id(lst))------- ['Darshan', 571, ['Python', 'BDA', 'DAA', 'AIML'], [75, 68.66, 41, 44.91], 'MIT-WPU'] <class 'list'> 2316947199232
+>>> lst[-3][::-2]---------------------- ['AIML', 'BDA']
+
+# we can merge 2 inner lists values and append to existing list
+>>> lst=["Darshan",[1,2,3],[4,5,6],True]
+>>> lst.insert(1,lst[1]+lst[2])
+>>> print(lst,type(lst),id(lst))------- ['Darshan', [1, 2, 3, 4, 5, 6], [1, 2, 3], [4, 5, 6], True] <class 'list'> 2316947197120
+>>> lst.pop(2)------------------------- [1, 2, 3]
+>>> lst.pop(3)------------------------- True
+>>> print(lst,type(lst),id(lst))------- ['Darshan', [1, 2, 3, 4, 5, 6], [4, 5, 6]] <class 'list'> 2316947197120
+
+# inner list arithmatic operations and item assignment using indexing
+>>> lst= [10, 'Rossum', [30, 35, 25, 38], [70, 58, 65, 60], [35, 38, 58, 60\], 'JNTU']
+>>> lst[-2][1]=lst[-2][1]+lst[-2][1]*(50/100)
+>>> print(lst)------------------------- [10, 'Rossum', [30, 35, 25, 38], [70, 58, 65, 60], [35, 57.0, 58, 60], 'JNTU']
+
+lst= [10, 'Rossum', [30, 35, 25, 38], [70, 58, 65, 60], [35, 38, 58, 60], 'JNTU']
+>>> lst[-3][-2]=lst[2][3]*33,lst[2][-4]*lst[0]
+>>> print(lst,type(lst),id(lst))------- [10, 'Rossum', [30, 35, 25, 38], [70, 58, (1254, 300), 60], [35, 38, 58, 60], 'JNTU'] <class 'list'> 2316947204672
+
+>>> lst= [10, 'Rossum', [30, 35, 25, 38], [70, 58, 65, 60], [35, 38, 58, 60\], 'JNTU']
+>>> lst= [10, 'Rossum', [30, 35, 25, 38], [70, 58, 65, 60], [35, 38, 58, 60\], 'JNTU']
+>>> print(lst,type(lst),id(lst))------- [10, 'Rossum', [30, 35, 25, 38], [70, 58, 65, 60], [35, 38, 58, 60], 'JNTU'] <class 'list'> 2316947204416
+>>> lst[-3].clear()
+>>> print(lst,type(lst),id(lst))------- [10, 'Rossum', [30, 35, 25, 38], [], [35, 38, 58, 60], 'JNTU'] <class 'list'> 2316947204416
+>>> del lst[-3]
+>>> print(lst,type(lst),id(lst))------- [10, 'Rossum', [30, 35, 25, 38], [35, 38, 58, 60], 'JNTU'] <class 'list'> 2316947204416
+
+>>> lst=[True,45,[96,56,32,19,72,9,27,18,28],"Darshan",9-4j]
+>>> print(lst,type(lst),id(lst))------- [True, 45, [96, 56, 32, 19, 72, 9, 27, 18, 28], 'Darshan', (9-4j)] <class 'list'> 2316947207680
+>>> del lst[2][::-2]
+>>> print(lst,type(lst),id(lst))------- [True, 45, [56, 19, 9, 18], 'Darshan', (9-4j)] <class 'list'> 2316947207680
+
+lst= [10, 'Rossum', [30, 35, 25, 38], [70, 58, 65, 60], [35, 38, 58, 60], 'JNTU']
+>>> print(lst,type(lst),id(lst))------- [10, 'Rossum', [30, 35, 25, 38], [70, 58, 65, 60], [35, 38, 58, 60], 'JNTU'] <class 'list'> 2368331373056
+>>> del lst[2:4]
+>>> print(lst,type(lst),id(lst))------- [10, 'Rossum', [35, 38, 58, 60], 'JNTU'] <class 'list'> 2368331373056
+>>> lst= [10, 'Rossum', [30, 35, 25, 38], [70, 58, 65, 60], [35, 38, 58, 60], 'JNTU']
+>>> print(lst,type(lst),id(lst))------- [10, 'Rossum', [30, 35, 25, 38], [70, 58, 65, 60], [35, 38, 58, 60], 'JNTU'] <class 'list'> 2368331533376
+>>> del lst[-2:-5:2]
+>>> print(lst,type(lst),id(lst))------- [10, 'Rossum', [30, 35, 25, 38], [70, 58, 65, 60], [35, 38, 58, 60], 'JNTU'] <class 'list'> 2368331533376
+>>> del lst[-2:-5:3]
+>>> print(lst,type(lst),id(lst))------- [10, 'Rossum', [30, 35, 25, 38], [70, 58, 65, 60], [35, 38, 58, 60], 'JNTU'] <class 'list'> 2368331533376
+>>> del lst[-2:-3]
+>>> print(lst,type(lst),id(lst))------- [10, 'Rossum', [30, 35, 25, 38], [70, 58, 65, 60], [35, 38, 58, 60], 'JNTU'] <class 'list'> 2368331533376
+
+******************************** WHY IS THIS HAPPENING ***************************************
+
+>>> lst= [10, 'Rossum', [30, 35, 25, 38], [70, 58, 65, 60], [35, 38, 58, 60], 'JNTU']
+>>> print(lst,type(lst),id(lst))------- [10, 'Rossum', [30, 35, 25, 38], [70, 58, 65, 60], [35, 38, 58, 60], 'JNTU'] <class 'list'> 1894980065792
+>>> lst[3].remove(65)
+>>> print(lst,type(lst),id(lst))------- [10, 'Rossum', [30, 35, 25, 38], [70, 58, 60], [35, 38, 58, 60], 'JNTU'] <class 'list'> 1894980065792
+>>> lst[4].index(60)------------------- 3
+
+>>> matrix= [[[10,20,30],[40,50,60],[70,80,90]],[[1,2,3],[4,5,6],[7,8,9]]]
+>>> for rows in matrix:
+...     for items in rows:
+...         print (items)
+...     print("---------")------------- [10, 20, 30]
+                                        [40, 50, 60]
+                                        [70, 80, 90]
+                                       --------------
+                                         [1, 2, 3]
+                                         [4, 5, 6]
+                                         [7, 8, 9]
+                                       --------------
+                                    
+>>> matrix= [[[10,20,30],[40,50,60],[70,80,90]],[[1,2,3],[4,5,6],[7,8,9]]]
+>>> matrix[1][2].reverse()
+>>> print(matrix)---------------------- [[[10, 20, 30], [40, 50, 60], [70, 80, 90]], [[1, 2, 3], [4, 5, 6], [9, 8, 7]]]
+                                        
+>>> matrix = [[[10, 20, 30],[40, 50, 60],[70, 80, 90]],[[1, 2, 3],[4, 5, 6],[7, 8, 9]]]
+>>> for rows in matrix:
+...      for items in rows:
+...          print(items)
+...      print("-------------")-------- [10, 20, 30]
+                                        [40, 50, 60]
+                                        [70, 80, 90]
+                                        -------------
+                                        [1, 2, 3]
+                                        [4, 5, 6]
+                                        [7, 8, 9]
+                                        -------------                                
+>>> for twos in matrix:
+...      for rows in twos:
+...          rows.sort(reverse=True)
+...      twos.sort(reverse=True)
+>>> for rows in matrix:
+...      for items in rows:
+...          print(items)
+...      print("-------------")-------- [90, 80, 70]
+                                        [60, 50, 40]
+                                        [30, 20, 10]
+                                        -------------
+                                        [9, 8, 7]
+                                        [6, 5, 4]
+                                        [3, 2, 1]
+                                        -------------
+
+---------------------------------------------------------------------------------------------------------------------------

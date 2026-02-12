@@ -1,0 +1,205 @@
+===========================================================
+					4. Logical  Operators (Comparion Operators)
+			===========================================================
+=>The Purpose of Logical  Operators is that "To Combine Two or More Relational Expressions".
+=>If Two OR More Relational Expressions Connected with Logical Operators then It is Called Logical Expression.
+=>The Result of Logical Expression can be either True OR False.
+=>The Logical Expression is Called Compound Test Condition and whose Result  can be either True OR False.
+=>In Python Programming, we have 3 Types of Logical Operators. They are Given in the following Table
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+SLNO			SYMBOL				MEANING
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+1.				and					Physical ANDing
+2.				or					Physical ORing
+3.				not					-----------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+1. 'and' Operator
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax:         RelExpr1   and   RelExpr2
+=>The functionality of 'and' Operator is shown Bellow.
+					-------------------------------------------------------------------------
+						RelExpr1	RelExpr2	RelExpr1 and RelExpr2
+					------------------------------------------------------------------------
+						True		False			False
+						False		True			False
+						False		False			False
+						True		True			True
+					------------------------------------------------------------------------
+-------------------------------
+Examples-1
+-------------------------------
+>>> True and False
+False
+>>> False and True
+False
+>>> False and False
+False
+>>> True and True
+True
+-------------------------------
+Examples-2
+-------------------------------
+>>> 10>20  and 30>20-----------------------------False------Short Circuit Evaluation
+>>> 10>30 and 30>20 and 20>10--------------False--------Short Circuit Evaluation
+>>> 10>2 and 20>3-------------------------------True---------Full Length Evaluation
+>>> 10>2 and 30>40 and 40>20--------------False---------Short Circuit Evaluation
+>>> 10>20 and 30>20 and 40>50------------False----------Short Circuit Evaluation
+*********************************************
+Short Circuit Evaluation in the case 'and' Operator
+*********************************************
+=>If Two OR More Relational Expressions Connected with 'and' Operator (Called Logical Expression) and If the Initial Relational Expression is False then PVM Will not Execute Rest of the sub sequent  Relational Expressions and the result of entire Logical Expression is Considered as False. This Process of Evaluation is Called Short Circuit Evalution.
+*********************************************
+---------------------------------------
+Examples-3  Special Points
+---------------------------------------
+>>> 100 and 0
+0
+>>> 100 and 200 and 300
+300
+>>> 0 and 200 and 300
+0
+>>> 100 and 0 and 300
+0
+>>> "JAVA" and "PYTHON"
+'PYTHON'
+>>> "$" and "#"
+'#'
+>>> 0b1111 and 0b0000
+0
+>>> "Python" and 0b1111 and "False"
+'False'
+>>> False and "Python" and 2-2
+False
+>>> 0 and 30 and 40 and 50
+0
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+2. 'or' Operator
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax:         RelExpr1   or   RelExpr2
+=>The functionality of 'or' Operator is shown Bellow.
+					-------------------------------------------------------------------------
+						RelExpr1	RelExpr2	RelExpr1 or RelExpr2
+					------------------------------------------------------------------------
+						True		False			True
+						False		True			True
+						False		False			False
+						True		True			True
+					------------------------------------------------------------------------
+-----------------------------
+Example-1
+-----------------------------
+>>> True or False
+True
+>>> False or True
+True
+>>> False or False
+False
+>>> True or True
+True
+-----------------------------
+Example-2
+-----------------------------
+>>> 10>2 or 20>30-----------------------True--------Short Circuit Evaluation
+>>> 10>20 or 30>20 or 40>30---------True-------Short Circuit Evaluation
+>>> 10>20 or 30>40---------------------False------Full Length Evaluation
+>>> 10>40 or 40>50 or 50>60---------False-----Full Length Evaluation
+*********************************************
+Short Circuit Evaluation in the case 'or' Operator
+*********************************************
+=>If Two OR More Relational Expressions Connected with 'or' Operator (Called Logical Expression) and If the Initial Relational Expression is True then PVM Will not Execute Rest of the sub sequent  Relational Expressions and the result of entire Logical Expression is Considered as True. This Process of Evaluation is Called Short Circuit Evalution.
+*********************************************
+---------------------------------------
+Example-3: Special Points
+---------------------------------------
+>>> 100 or 200
+100
+>>> 0 or 200
+200
+>>> -100 or -2000
+-100
+>>> 100-100 or 200-12
+188
+>>> "Python" or "DSA"
+'Python'
+>>> "$" or " "
+'$'
+------------------------------------------------------------------------
+Example-4: Special Points about 'and' and 'or'
+------------------------------------------------------------------------
+>>> 10 or 20 and 30
+10
+>>> 100 and 200 or 300 and 400
+200
+>>> "Python" or "c" and "java" or ".net"
+'Python'
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+3. 'not '  Operator
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax-1:		not RelExpr1
+=>Syntax-2:		not (RelExpr1 and RelExpr2)
+=>Syntax-3:		not (RelExpr1 or RelExpr2)
+=>The functionality of 'not' Operator expressed by using the following Truth Table:
+			-------------------------------------------------------------------
+				RelExpr1		not RelExpr1
+			-------------------------------------------------------------------
+				True			False
+				False			True
+			-------------------------------------------------------------------
+-----------------------------
+Examples-1
+-----------------------------
+>>> not True
+False
+>>> not False
+True
+>>>
+-----------------------------
+Examples-2
+-----------------------------
+>>> 10>2
+True
+>>> not 10>2
+False
+>>> 10>20
+False
+>>> not 10>20
+True
+>>>
+-----------------------------
+Examples-3
+-----------------------------
+>>> 10>2 and 20>3
+True
+>>> not(10>2 and 20>3)
+False
+>>>
+>>> 10>20 or 40>50
+False
+>>> not(10>20 or 40>50)
+True
+-----------------------------
+Examples-4--Special points
+-----------------------------
+>>> not 10
+False
+>>> not 0
+True
+>>> not 10-10
+True
+>>> not "Python"
+False
+>>> not 0b1010-0b1010
+True
+>>> not ""
+True
+---------------------------
+Examples-5--Special points
+-----------------------------
+>>> not 10 and 30 and 30 or 40
+40
+>>> 10 and 30 or 40 and not 100 or 45
+30
+>>> "F" and "T" or not "T" or "F" and "T" and not "S"
+'T'
+>>> not "and"----------------False
+==================================================x=======================================

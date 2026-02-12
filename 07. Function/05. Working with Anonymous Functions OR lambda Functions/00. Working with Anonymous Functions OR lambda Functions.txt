@@ -1,0 +1,32 @@
+================================================================
+				      Working with Anonymous Functions OR lambda Functions
+			================================================================
+=>The  Anonymous Functions are those which does not contain any name explicitly (unknown).
+=>The Purpose of  Anonymous Functions is that "To Perform Instant Operations".
+=>The Instant Operations are those which are used at that point of time only and No Longer Interested to use in other part of project / Application.
+=>To Define Anonymous Functions, we use a key word called 'lambda' and Anonymous Functions are called Lambda 1 Functions.
+=>The Anonymous Functions contains Single Executable Statement only (But Not Multiple Statements).
+=>The Anonymous Functions returns the result automatically OR Implicitly (No Need to use return statement)
+-------------------------------------------------------------------------------------------------
+Syntax for Defining  Anonymous Functions
+-------------------------------------------------------------------------------------------------
+			varname=lambda params-list: Expression
+-------------------------------------------------------------------------------------------------
+Explanation
+-------------------
+=>Here 'varname' Represents an object of <class ,'function'> and hence It is used as Anonymous Function call
+=>Here lambda is a Keyword used for Defining Anonymous Functions .
+=>Here params-list Represents List of formal Params to store the Inputs coming from function class.
+=>Here Expression Represents Single Executable Statement and whose result returns automatically.
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+			Question:   Define a Function for adding Two Numbers
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+By using Normal Function						By using Anonymous Function
+----------------------------------------------			----------------------------------------------------------------------------
+def  sumop(a,b):								addop=lambda a,b : a+b
+	return a+b					
+
+#Main Program								#main Program
+res=sumop(10,20)							res=addop(10,20) # Anonymous Function Call
+print("Sum=",res)							print("Sum=",res)
+==========================================x============================================

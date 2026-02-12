@@ -1,0 +1,32 @@
+#program for Storing Student Number,Name and Marks by using Classes and Objects
+#InstanceDataMemEx1.py
+class Student:pass
+
+#main program
+#create 2 objects of student Class
+print("--------------------------------------")
+s1=Student()
+s2=Student()
+print("Id of s1 Object=",id(s1))
+print("Id of s2 Object=",id(s2))
+print("--------------------------------------")
+#Place Data Members in s1--Instance Data Members--through an object
+s1.sno=100
+s1.name="Rossum"
+s1.marks=34.56
+#Place Data Members in s2--Instance Data Members--through an object
+s2.sno=200
+s2.name="Travis"
+s2.marks=64.56
+#Display the Instance Data Members of s1 Object
+print("First Student Data")
+print("\tStudent Number:{}".format(s1.sno))
+print("\tStudent Name:{}".format(s1.name))
+print("\tStudent Marks:{}".format(s1.marks))
+print("--------------------------------------")
+#Display the Instance Data Members of s2 Object
+print("Second Student Data")
+print("\tStudent Number:{}".format(s2.sno))
+print("\tStudent Name:{}".format(s2.name))
+print("\tStudent Marks:{}".format(s2.marks))
+print("--------------------------------------")

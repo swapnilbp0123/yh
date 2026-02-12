@@ -1,0 +1,23 @@
+==============================================================
+                    Introduction to Regular Expressions in Python--most
+            ===========================================================
+=>The Purpose of Regular Expressions concept is that "To Build Robust Applications by Performing Data Validations".
+=>The Regular Expressions is one of the Programming Language Indepedent Concept and Implemented in all Programming Language in the form of Libraries.
+=>In Python Programming Langauge. the Regular Expressions Concept is Available in the form of 're' Module.
+----------------------------------------------------------------------------------------------------
+Applications of Regular Expressions
+----------------------------------------------------------------------------------------------------
+=>The Regular Expressions are used in Development of Language  Compilers  and Interpreters.
+=>The Regular Expressions are used in Development of Universal Protocols Like http,,smtp,nmtp,pop...etc
+=>The Regular Expressions are Used Electronic Devices.
+=>The Regular Expressions are used Pattern Matching.
+---------------------------------------------------------------------------------------------------------------------------------------------------
+Definition of Regular Expressions
+---------------------------------------------------------------------------------------------------------------------------------------------------
+=>The Regular Expression is one the Search Pattern which is a combination of Alphabets, Digits and Special Symbols and It is Used for Matching OR Searching OR Finding in Given Data and Obtains Desired Result.
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+

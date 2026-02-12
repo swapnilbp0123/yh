@@ -1,0 +1,221 @@
+				===============================================================
+					Displaying the result of python program on the console
+											OR
+								print() --- Output statement
+				===============================================================
+
+=> To display the result of python program on the console, we use a pre-defined function called print().
+=> print() is one of the pre-defined function (output statement) used for displaying the result of python program on the console.
+=> We can use print() in 7 ways, they are:
+
+---------------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------
+	Syntax 1:	print(value)
+					OR
+				print (Value1,Value2,....,Value-n)
+-------------------------------------------------------
+
+=> This syntax displays the either single value or multiple values.
+
+----------------
+	Examples
+----------------
+
+>>> a= 10
+>>> print(a)------------------------------------ 10
+>>> a=100
+>>> b=200
+>>> c= a+b
+>>> print(a)------------------------------------ 100
+>>> print(b)------------------------------------ 200
+>>> print(c)------------------------------------ 300
+>>> print(a,b,c)-------------------------------- 100 200 300
+
+---------------------------------------------------------------------------------------------------------------------
+
+---------------------------------------------------------------
+	Syntax 2:	print(Msg1)
+					OR
+				print(Msg1,Msg2,....,Msg-n)
+					OR
+				print(Msg1+Msg2+....+Msg-n)
+					OR
+				print(str(Msg1)+str(Msg2)+....+str(Msg-n))
+---------------------------------------------------------------
+
+=> Here Msg1,Msg2,....,Msg-n represents list of messeges and they type is str.
+=> This syntax is used for displaying the mwssages.
+=> Here when we apply + operator between two messages then they are concatinated.
+
+----------------
+	Examples
+----------------
+
+>>> print("Hello World Python")----------------- Hello World Python
+>>> print("Hello",'World',"""Python""")--------- Hello World Python
+>>> print("Hello"+"World"+"Python")------------- HelloWorldPython
+>>> print("Hello"+" "+"World"+" "+"Python")----- Hello World Python
+
+>>> print("Python"+ str(3.13))------------------ Python3.13
+>>> print("Python",3.13)------------------------ Python 3.13
+>>> a= 3
+>>> b= 13
+>>> print("Python",str(a)+"."+str(b))----------- Python 3.13
+
+---------------------------------------------------------------------------------------------------------------------
+
+----------------------------------------------
+	Syntax 3:	print(Messages cum Values)
+						OR
+				print(Values cum Messages)
+----------------------------------------------
+
+=> This syntax displays messages cum values.
+
+----------------
+	Examples
+----------------
+
+>>> a= 10
+>>> print("Value of a = ",a)-------------------- Value of a =  10
+>>> print(a,"is the Value of a")---------------- 10 is the Value of a
+>>> print("Value of a = "+str(a))--------------- Value of a = 10
+>>> print(str(a)+" is the Value of a")---------- 10 is the Value of a
+>>> print(str(a)," is the Value of a")---------- 10 is the Value of a
+
+>>> a= 10
+>>> b=20
+>>> c= a+b
+>>> print("sum=",c)----------------------------- sum= 30
+>>> print("sum=",str(c))------------------------ sum= 30
+>>> print("sum="+str(c))------------------------ sum=30
+>>> print(c,"is the sum")----------------------- 30 is the sum
+>>> print(str(c),"is the sum")------------------ 30 is the sum
+
+>>> a= 10
+>>> b= 20
+>>> c= a+b
+>>> print("Sum of"+" "+str(a)+" "+"and"+" "+str(b)+" "+"is"+" "+str(c))--- Sum of 10 and 20 is 30
+>>> print("Sum(",a,",",b,")=",c)---------------- Sum( 10 , 20 )= 30
+
+---------------------------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------
+	Syntax 4:	print(Message cum values with format())
+								OR
+				print(Values cum message with format())
+-----------------------------------------------------------
+
+=> This syntax displays messages cum values with format()
+=> Here format() supply the values to place holders {} on the basis of first come first serve.
+
+----------------
+	Examples
+----------------
+
+>>> a=10
+>>> print("Value of a = {}".format(a))---------- Value of a = 10
+>>> a= 10
+>>> b= 20
+>>> c= a+b
+>>> print("Sum of {} and {} is {}".format(a,b,c))------------------------- Sum of 10 and 20 is 30
+>>> print("Sum ({},{}) = {}".format(a,b,c))------------------------------- Sum (10,20) = 30
+
+---------------------------------------------------------------------------------------------------------------------
+
+-------------------------------------------------------
+	Syntax 5: print(f"{Val1} {Val2} .... {Val-n}")
+-------------------------------------------------------
+
+=> This sntax deiplays messages cum values with letter 'f'.
+=> Here letter 'f' supply the values to places holders {Var1} {Val2},....,{Val-n}
+
+----------------
+	Examples
+----------------
+
+>>> a= 10
+>>> b= 20
+>>> c= a+b
+>>> print (f"Sum of {a} and {b} = {c}")----------------------------------- Sum of 10 and 20 = 30
+>>> print (f"Mul of {a} and {b} = {a*b}")--------------------------------- Mul of 10 and 20 = 200
+>>> print(f"Sum of {a} and {b} is {a+b} & Mul of {a} and {b} is {a*b}")--- Sum of 10 and 20 is 30 & Mul of 10 and 20 is 200
+
+---------------------------------------------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------
+	Syntax 6:	print(Message cum values with format specifier)
+								OR
+				print(values cum message with format specifier)
+--------------------------------------------------------------------------
+
+=> This syntax displays message cum values with format Specifiers.
+=> In python programming the following formats specifiers.
+		Here %d represents integer data.
+		Here %f represents float data.
+		here %s represents str data.
+=> If we don't have any format specifier for a value then that value must be converted into str data using type casting [str()] and use %s format specifier.
+
+----------------
+	Examples
+----------------
+
+>>> a= 10
+>>> b= 20
+>>> c= a+b
+>>> print ("Sum of %d and %d = %d" %(a,b,c))------------------------------ Sum of 10 and 20 = 30
+
+>>> a=1.8
+>>> b=7.5
+>>> c= a*b
+>>> print ("Sum(%f, %f) = %f" %(a,b,c))----------------------------------- Sum(1.800000, 7.500000) = 13.500000
+>>> print ("Sum(%0.2f, %0.2f) = %0.2f" %(a,b,c))-------------------------- Sum(1.80, 7.50) = 13.50
+>>> print ("Sum(%0.9f, %0.9f) = %0.9f" %(a,b,c))-------------------------- Sum(1.800000000, 7.500000000) = 13.500000000
+
+>>> a=1.27981
+>>> print("The value of a is %f" %(a))------------------------------------ The value of a is 1.279810
+>>> print("The value of a is %0.2f" %(a))--------------------------------- The value of a is 1.28
+>>> a=1.27481
+>>> print("The value of a is %f" %(a))------------------------------------ The value of a is 1.274810
+>>> print("The value of a is %0.2f" %(a))--------------------------------- The value of a is 1.27
+>>> a=1.27581
+>>> print("The value of a is %f" %(a))------------------------------------ The value of a is 1.275810
+>>> print("The value of a is %0.2f" %(a))--------------------------------- The value of a is 1.28
+
+>>> sno=10
+>>> sname="RS"
+>>> marks=34.56
+>>> print("My Roll Number is %d and Name is %s and Marks is %0.2f" %(sno,sname,marks))----- My Roll Number is 10 and Name is RS and Marks is 34.56
+>>> print("My Roll Number is %d and Name is '%s' and Marks is %0.2f" %(sno,sname,marks))--- My Roll Number is 10 and Name is 'RS' and Marks is 34.56
+
+>>> lst=[10,"Rossum",56.78,True]
+>>> print("Content of lst=",lst)------------------------------------------ Content of lst= [10, 'Rossum', 56.78, True]
+>>> print("Content of lst={}".format(lst))-------------------------------- Content of lst=[10, 'Rossum', 56.78, True]
+>>> print("Content of lst="+str(lst))------------------------------------- Content of lst=[10, 'Rossum', 56.78, True]
+
+>>> print("Content of lst=%d" %lst)--------------------------------------- TypeError: %d format: a real number is required, not list
+>>> print("Content of lst=%f" %lst)--------------------------------------- TypeError: must be real number, not list
+>>> print("Content of lst=%s" %str(lst))---------------------------------- Content of lst=[10, 'Rossum', 56.78, True]
+
+>>> d1={1:"PYTHON",2:"C",3:"C++",4:"Java"}
+>>> print("Content of d1=%s" %str(d1))---------Content of d1={1: 'PYTHON', 2: 'C', 3: 'C++', 4: 'Java'}
+
+---------------------------------------------------------------------------------------------------------------------
+
+------------------------------------------------------------
+	Syntax 7:	print(Value, end="Delimeter")
+------------------------------------------------------------
+
+=> end: end parameter is used in the print() function to specify what should be printed at the end of the output, instead of the default newline character (\n).
+
+----------------
+	Examples
+----------------
+
+for i in range(10,21,2):
+    print(i,end=" ")------------------------------------------------------ 10 12 14 16 18 20
+for i in range(10,21,2):
+    print(i,end="=>")----------------------------------------------------- #10=>12=>14=>16=>18=>20=>
+
+---------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,27 @@
+==============================================================
+                    Programmer-Defined Character Classes
+            ==============================================================
+=>The Programmer-Defined Character Classes are Developed by Python Programmer and It is used for Defining OR Designing the Search Pattern and It is used for Matching OR Finding OR Searching in Given Data for Obtaining Desired Result.
+=>Syntax:   "[Programmer-Defined Character Class]"
+=>We have 16 Programmer-Defined Character Classes. They are given in the following Table
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+SLNO		Programmer-Defined					Description
+            Character Class Name			
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+1.			[abc]						Searches for either 'a' or 'b' or 'c' Only
+2.			[^abc]						Searches for all except 'a' or 'b' or 'c'
+3.			[A-Z]						Searches for Upper Case Alphabets Only
+4.			[^A-Z]						Searches for all except Upper Case Alphabets.
+5.			[a-z]						Searches for Lower Case Alphabets Only
+6.			[^a-z]						Searches for all  except Lower Case Alphabets 
+7.			[0-9]						Searches for Digits Only	
+8.			[^0-9]						Searches for all except Digits 
+9.			[A-Za-z]						Searches for Alphabets (Lower + Upper) Only
+10.			[^A-Za-z]					Searches for all except Alphabets (Lower + Upper]
+11.			[A-Za-z0-9]					Searches for Alpha-numerics (Lower + Upper+Digits) Only
+12.			[^A-Za-z0-9]					Searches for Special Symbols ( except Alpha-numerics )
+13.			[A-Z0-9]						Searches for Upper Case Alphabets+Digits Only
+14.			[^A-Z0-9]					Searches for all except Upper Case Alphabets+Digits
+15.			[a-z0-9]						Searches for Lower Case Alphabets+Digits Only
+16.			[^a-z0-9]					Searches for all except Lower Case Alphabets+Digits
+----------------------------------------------------------------------------------------------------------------------------------------------------------------

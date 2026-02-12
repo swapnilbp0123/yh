@@ -1,0 +1,11 @@
+===================================================
+							 Types of Inheritances 
+					===================================================
+=>The Types of Inheritance is a Model / Pattern / Diagram, which Makes us to understand, How the Features are inherting from Base Class into Derived Class.
+=>In Python Programming, we have 5 Types of Inheritances
+				1. Single Inheritance
+				2. Multi Level Inheritance
+				3. Hierarchical Inheritance
+				4. Multiple Inheritance
+				5. Hybrid Inheritance
+================================================================================================

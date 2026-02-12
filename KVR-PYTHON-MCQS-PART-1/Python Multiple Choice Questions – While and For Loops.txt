@@ -1,0 +1,353 @@
+	=================================================================
+		Python Multiple Choice Questions – While and For Loops
+	=================================================================
+This set of Python Multiple Choice Questions & Answers (MCQs) focuses on “While and For Loops”.
+
+1. What will be the output of the following Python code?
+
+	x = ['ab', 'cd']
+	for i in x:
+	    i.upper()
+	print(x)
+
+	a) [‘ab’, ‘cd’]
+	b) [‘AB’, ‘CD’]
+	c) [None, None]
+	d) none of the mentioned
+
+2. What will be the output of the following Python code?
+
+	x = ['ab', 'cd']
+	for i in x:
+	    x.append(i.upper())
+	print(x)
+
+	a) [‘AB’, ‘CD’]
+	b) [‘ab’, ‘cd’, ‘AB’, ‘CD’]
+	c) [‘ab’, ‘cd’]
+	d) none of the mentioned
+
+
+3. What will be the output of the following Python code?
+
+		i = 1
+		while True:
+		    if i%3 == 0:
+			break
+		    print(i)
+		    i + = 1
+a) 1 2
+b) 1 2 3
+c) error
+d) none of the mentioned
+
+4. What will be the output of the following Python code?
+
+	i = 1
+	while True:
+	    if i%0O7 == 0:
+		break
+	    print(i)
+	    i += 1
+a) 1 2 3 4 5 6
+b) 1 2 3 4 5 6 7
+c) error
+d) none of the mentioned
+
+5. What will be the output of the following Python code?
+
+		i = 5
+		while True:
+		    if i%0O11 == 0:
+			break
+		    print(i)
+		    i += 1
+a) 5 6 7 8 9 10
+b) 5 6 7 8
+c) 5 6
+d) error
+
+6. What will be the output of the following Python code?
+
+	i = 5
+	while True:
+	    if i%0O9 == 0:
+		break
+	    print(i)
+	    i += 1
+a) 5 6 7 8
+b) 5 6 7 8 9
+c) 5 6 7 8 9 10 11 12 13 14 15 ….
+d) error
+
+7. What will be the output of the following Python code?
+
+	i = 1
+	while True:
+	    if i%2 == 0:
+		break
+	    print(i)
+	    i += 2
+a) 1
+b) 1 2
+c) 1 2 3 4 5 6 …
+d) 1 3 5 7 9 11 …
+
+8. What will be the output of the following Python code?
+
+	i = 2
+	while True:
+	    if i%3 == 0:
+		break
+	    print(i)
+	    i += 2
+a) 2 4 6 8 10 …
+b) 2 4
+c) 2 3
+d) error
+
+9. What will be the output of the following Python code?
+
+	i = 1
+	while False:
+	    if i%2 == 0:
+		break
+	    print(i)
+	    i += 2
+a) 1
+b) 1 3 5 7 …
+c) 1 2 3 4 …
+d) none of the mentioned
+
+10. What will be the output of the following Python code?
+
+	True = False
+	while True:
+	    print(True)
+	    break
+a) True
+b) False
+c) None
+d) none of the mentioned
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+1. What will be the output of the following Python code?
+
+	x = 'abcd'
+	for i in x:
+	    print(i)
+	    x.upper()
+a) a B C D
+b) a b c d
+c) A B C D
+d) error
+
+2. What will be the output of the following Python code?
+
+
+x = 'abcd'
+for i in x:
+    print(i.upper())
+a) a b c d
+b) A B C D
+c) a B C D
+d) error
+
+3. What will be the output of the following Python code?
+
+x = 'abcd'
+for i in range(x):
+    print(i)
+a) a b c d
+b) 0 1 2 3
+c) error
+d) none of the mentioned
+
+4. What will be the output of the following Python code?
+
+x = 'abcd'
+for i in range(len(x)):
+    print(i)
+a) a b c d
+b) 0 1 2 3
+c) error
+d) 1 2 3 4
+5. What will be the output of the following Python code?
+
+x = 'abcd'
+for i in range(len(x)):
+    print(i.upper())
+a) a b c d
+b) 0 1 2 3
+c) error
+d) 1 2 3 4
+
+6. What will be the output of the following Python code snippet?
+
+x = 'abcd'
+for i in range(len(x)):
+    i.upper()
+print (x)
+a) a b c d
+b) 0 1 2 3
+c) error
+d) none of the mentioned
+
+7. What will be the output of the following Python code snippet?
+
+x = 'abcd'
+for i in range(len(x)):
+    x[i].upper()
+print (x)
+a) abcd
+b) ABCD
+c) error
+d) none of the mentioned
+
+8. What will be the output of the following Python code snippet?
+
+x = 'abcd'
+for i in range(len(x)):
+    i[x].upper()
+print (x)
+a) abcd
+b) ABCD
+c) error
+d) none of the mentioned
+
+9. What will be the output of the following Python code snippet?
+
+x = 'abcd'
+for i in range(len(x)):
+    x = 'a'
+    print(x)
+a) a
+b) abcd abcd abcd
+c) a a a a
+d) none of the mentioned
+
+10. What will be the output of the following Python code snippet?
+
+x = 'abcd'
+for i in range(len(x)):
+    print(x)
+    x = 'a'
+a) a
+b) abcd abcd abcd abcd
+c) a a a a
+d) none of the mentioned
+===============================================================================
+1. What will be the output of the following Python code?
+
+for i in range(10):
+    if i == 5:
+        break
+    else:
+        print(i)
+else:
+    print("Here")
+a) 0 1 2 3 4 Here
+b) 0 1 2 3 4 5 Here
+c) 0 1 2 3 4
+d) 1 2 3 4 5
+
+2. What will be the output of the following Python code?
+
+
+for i in range(5):
+    if i == 5:
+        break
+    else:
+        print(i)
+else:
+    print("Here")
+a) 0 1 2 3 4 Here
+b) 0 1 2 3 4 5 Here
+c) 0 1 2 3 4
+d) 1 2 3 4 5
+
+3. What will be the output of the following Python code?
+
+
+x = (i for i in range(3))
+for i in x:
+    print(i)
+a) 0 1 2
+b) error
+c) 0 1 2 0 1 2
+d) none of the mentioned
+
+4. What will be the output of the following Python code?
+
+x = (i for i in range(3))
+for i in x:
+    print(i)
+for i in x:
+    print(i)
+a) 0 1 2
+b) error
+c) 0 1 2 0 1 2
+d) none of the mentioned
+
+5. What will be the output of the following Python code?
+
+string = "my name is x"
+for i in string:
+    print (i, end=", ")
+a) m, y, , n, a, m, e, , i, s, , x,
+b) m, y, , n, a, m, e, , i, s, , x
+c) my, name, is, x,
+d) error
+
+6. What will be the output of the following Python code?
+
+string = "my name is x"
+for i in string.split():
+    print (i, end=", ")
+a) m, y, , n, a, m, e, , i, s, , x,
+b) m, y, , n, a, m, e, , i, s, , x
+c) my, name, is, x,
+d) error
+
+7. What will be the output of the following Python code snippet?
+
+a = [0, 1, 2, 3]
+for a[-1] in a:
+    print(a[-1])
+a) 0 1 2 3
+b) 0 1 2 2
+c) 3 3 3 3
+d) error
+
+8. What will be the output of the following Python code snippet?
+
+a = [0, 1, 2, 3]
+for a[0] in a:
+    print(a[0])
+a) 0 1 2 3
+b) 0 1 2 2
+c) 3 3 3 3
+d) error
+
+9. What will be the output of the following Python code snippet?
+
+a = [0, 1, 2, 3]
+i = -2
+for i not in a:
+    print(i)
+    i += 1
+a) -2 -1
+b) 0
+c) error
+d) none of the mentioned
+
+10. What will be the output of the following Python code snippet?
+
+
+string = "my name is x"
+for i in ' '.join(string.split()):
+    print (i, end=", ")
+a) m, y, , n, a, m, e, , i, s, , x,
+b) m, y, , n, a, m, e, , i, s, , x
+c) my, name, is, x,
+d) error
+=====================================================================================

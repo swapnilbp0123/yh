@@ -1,0 +1,37 @@
+                                ===========================
+                                    Operations on Files
+                                ===========================
+
+=> On the files, we can perform two types of operations, they are:
+        1.  Write operation.
+        2.  Read operation.
+        
+----------------------------
+    1.  Write Operation:
+----------------------------
+
+=> The purpose of write operation is that "To transfer or save the object data of main memory as record in the file of secondary memory".
+=> Steps:
+        1.  Choose the file name.
+        2.  Open the file name in write mode.
+        3.  Perform cycle of write operations.
+=> While we are performing write operations, we get the following exeptions.
+        1.  IOError
+        2.  OSError
+        3.  FileExistError
+
+---------------------------
+    2.  Read Operation:
+---------------------------
+
+=> The purpose of read operation is that "To transfer or read the record from files of secondary memory into the objecT OF main memory".
+
+=>Steps
+		1.  Choose the file name in read mode.
+		2.  Open the file name in read mode.
+		3.  Perform cycle of read operations.
+=> While we are performing read operations, we get the following exceptions.
+        1.  FileNotFoundError
+        2.  EOFError
+
+------------------------------------------------------------------------------------------------------

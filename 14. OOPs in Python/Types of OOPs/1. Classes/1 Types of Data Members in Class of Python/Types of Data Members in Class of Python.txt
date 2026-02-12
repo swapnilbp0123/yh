@@ -1,0 +1,32 @@
+=========================================================
+                    Types of Data Members in Class of Python
+            =========================================================
+=>In a Class of Python, we can Define Two types of Data Members . They are
+
+                1. Instance Data Members
+                2. Class Level Data Members
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+1. Instance Data Members
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+=>The purpose of Instance Data Members is that "To Store Specific Values"
+=>Instance Data Members are those whose Memory space creates Each and Every Time  When an Object is Created and hence Instance Data Members are also called Object Level Data Members.
+=>Programtically, Every Instance Data Members can be Specified in 3 Places. They are
+                    i) Through an Object
+                    ii) Inside of Instance method
+                    iii) Inside of Constructor
+=>Programtically, Instance Data members can be accessed w.r.t the following Syntaxes
+        Syntax-1:    ObjectName.InstanceDataMember Name
+        Syntax-2:    self.InstanceDataMember Name (To be Used Inside of Instance Method Only)
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+2. Class Level Data Members
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+=>The Purpose of Class Level Data Members is that "To Store Common Values".
+=>Class Level Data Members are those whose Memory space creates Only Once irrespective  Number of Objects are Created.
+=>=>Programtically, Class level Data Members can be Specified in 3 Places. They are
+                i) Inside of Class Definition
+                ii) Inside of Main Program
+                iii) Inside of Class Level Method
+=>Programtically, Class Level Data members can be accessed w.r.t the following Syntaxes
+        Syntax-1:    Class Name.Class Level DataMember Name
+        Syntax-2:    cls.Class Level Data Member Name (To be Used Inside of Class Level  Method)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,18 @@
+===========================================================
+						Decorators  Concept  OR Inner OR Nested Functions
+			===========================================================
+=>The Decorator is one of the Function, which will provide additional Processing Capability to the Normal Function.
+=>Syntax:
+				def    function_name1(Formal parameter to the Normal Function): # Outer Function
+					-------------------------------------------
+					def   function_name2():  # Inner Functiion
+						-----------------------------------------
+						-----------------------------------------
+						Block of Statements Provides
+						Additional Processing capability to the
+						Normal Function
+						----------------------------------------
+						return the result of function_name-2
+					return function_name2
+=>Here 	function_name1 Represents 	Outer Function.		
+=>Here 	function_name2 Represents 	Inner Function.

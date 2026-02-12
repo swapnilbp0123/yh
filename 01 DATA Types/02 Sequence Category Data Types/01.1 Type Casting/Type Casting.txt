@@ -1,0 +1,500 @@
+							==========================================================
+								Type Casting Techniques - Most Important
+							==========================================================	
+
+=> The purpose of type casting techniques in python is that "to convert one possible type of value into another type of value".
+=> In other words, the process of converting one possible type of value into another type of value is called type casting.
+=>In python programming, we have 5 fundamental type casting techniques. They are:
+				1. int()
+				2. float()
+        3. bool()
+				4. complex()
+				5.str()
+
+--------------------------------------------------------------------------------------------------------------------------
+
+								=========================
+									  1. int()
+								=========================	
+
+=> Here, int() is used to converting one possible type of value into 'int' type value.
+=> Syntax: varname= int(float/bool/complex/str)
+
+---------------------------------------------------------------
+  Example 1: float type value into int type value -- POSSIBLE
+---------------------------------------------------------------
+
+>>> a= 28.74
+>>> print(a,type(a))--------------- 28.74 <class 'float'>
+>>> b= int(a)
+>>> print(b,type(b))--------------- 28 <class 'int'>
+>>> c= int(71.089)
+>>> print(c,type(c))--------------- 71 <class 'int'>
+			
+--------------------------------------------------------------------------------------------------------------------------	
+
+---------------------------------------------------------------
+  Example 2: bool type value into int type value -- POSSIBLE
+---------------------------------------------------------------
+
+>>> a= True
+>>> print(a,type(a))--------------- True <class 'bool'>
+>>> b= int(a)
+>>> print(b,type(b))--------------- 1 <class 'int'>
+>>> a= False
+>>> b= int(a)
+>>> print(b,type(b))--------------- 0 <class 'int'>
+
+--------------------------------------------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------
+  Example 3: complex type value into int type value -- NOT POSSIBLE
+---------------------------------------------------------------------
+
+>>> a= 9 + 0.7j
+>>> print(a,type(a))
+(9+0.7j) <class 'complex'>
+>>> b= int(a)--------------- TypeError: int() argument must be a string, a bytes-like object or a real number, not 'complex'
+
+--------------------------------------------------------------------------------------------------------------------------
+
+---------------------------------------------------
+  Example-4:  str type value into  int type value
+---------------------------------------------------
+
+--------------------------------------------------
+  Case 1: str int type into int type -- POSSIBLE
+--------------------------------------------------
+
+>>> a= "2025"
+>>> print(a,type(a))--------------- 2025 <class 'str'>
+>>> b= int(a)
+>>> print(b,type(b))--------------- 2025 <class 'int'>
+>>> a= "16"
+>>> print(a,type(a))--------------- 16 <class 'str'>
+>>> b= int(a)
+>>> print(b,type(b))--------------- 16 <class 'int'>
+
+--------------------------------------------------------
+  Case 2: str float type into int type -- NOT POSSIBLE
+--------------------------------------------------------
+
+>>> a= "87.765"
+>>> print(a,type(a))--------------- 87.765 <class 'str'>
+>>> b= int(a)---------------------- ValueError: invalid literal for int() with base 10: '87.765'
+
+NOTE : Its Possible when we do string slicing. (slice the string all before decimal point to convert)
+
+>>> a= "63.720"
+>>> print(a,type(a))--------------- 63.720 <class 'str'>
+>>> b= int(a[0:2])
+>>> print(b,type(b))--------------- 63 <class 'int'>
+>>> x= int("793.0008"[:-5])
+>>> print(x,type(x))--------------- 793 <class 'int'>
+
+-------------------------------------------------------
+  Case 3: str bool type into int type -- NOT POSSIBLE
+-------------------------------------------------------
+
+>>> a= "True"
+>>> print(a,type(a))--------------- True <class 'str'>
+>>> b= int(a)---------------------- ValueError: invalid literal for int() with base 10: 'True'
+>>> b= "False"
+>>> print (b,type(b))-------------- False <class 'str'>
+>>> a= int(b)---------------------- ValueError: invalid literal for int() with base 10: 'False'
+
+----------------------------------------------------------
+  Case 4: str complex type into int type -- NOT POSSIBLE
+----------------------------------------------------------
+
+>>> a="2+3j"
+>>> print(a,type(a))--------------- 2+3j <class 'str'>
+>>> b=int(a)----------------------- ValueError: invalid literal for int() with base 10: '2+3j'
+
+----------------------------------------------------------
+  Case 5: pure str type into int type -- NOT POSSIBLE
+----------------------------------------------------------
+
+>>> a= "HYDERABAD"
+>>> print(a,type(a))--------------- HYDERABAD <class 'str'>
+>>> b= int(a)---------------------- ValueError: invalid literal for int() with base 10: 'HYDERABAD'
+b= "63d6v73"
+>>> print(b,type(b))--------------- 63d6v73 <class 'str'>
+>>> a= int(b)---------------------- ValueError: invalid literal for int() with base 10: '63d6v73'
+
+--------------------------------------------------------------------------------------------------------------------------
+
+								=========================
+								      2. float()
+								=========================
+
+=> Here float() is used for converting one possible type of value into float type value.
+=> Syntax: varname= float(int/bool/complex/str)
+
+
+---------------------------------------------------------------
+  Example 1: int type value into float type value -- POSSIBLE
+---------------------------------------------------------------
+
+>>> a= 546
+>>> print(a,type(a))--------------- 546 <class 'int'>
+>>> a= 546
+>>> print(a,type(a))--------------- 546.0 <class 'float'>
+>>> b= 71
+>>> print(b,type(b))--------------- 71 <class 'int'>
+>>> a= float(b)
+>>> print(a,type(a))--------------- 71.0 <class 'float'>
+
+--------------------------------------------------------------------------------------------------------------------------	
+
+---------------------------------------------------------------
+  Example 2: bool type value into float type value -- POSSIBLE
+---------------------------------------------------------------
+
+>>> a= True
+>>> print(a,type(a))--------------- True <class 'bool'>
+>>> b= float(a)
+>>> print(b,type(b))--------------- 1.0 <class 'int'>
+>>> a= False
+>>> print(a,type(a))--------------- False <class 'bool'>
+>>> b= float(a)
+>>> print(b,type(b))--------------- 0.0 <class 'int'>
+
+--------------------------------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------
+  Example 3: complex type value into float type value -- NOT POSSIBLE
+-----------------------------------------------------------------------
+
+>>> a= 78 - 87j
+>>> print(a,type(a))--------------- (78-87j) <class 'complex'>
+>>> b= float(a)-------------------- TypeError: float() argument must be a string or a real number, not 'complex'
+
+--------------------------------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------
+  Example-4:  str type value into  float type value
+-----------------------------------------------------
+
+----------------------------------------------------
+  Case 1: str int type into float type -- POSSIBLE
+----------------------------------------------------
+
+>>> a= "76564"
+>>> print(a,type(a))--------------- 76564 <class 'str'>
+>>> b= float(a)
+>>> print(b,type(b))--------------- 76564.0 <class 'float'>
+>>> a= "12"
+>>> print(a,type(a))--------------- 12 <class 'str'>
+>>> b= float(a)
+>>> print(b,type(b))--------------- 12.0 <class 'float'>
+
+------------------------------------------------------
+  Case 2: str float type into float type -- POSSIBLE
+------------------------------------------------------
+
+>>> a= "6547.4242"
+>>> print(a,type(a))--------------- 6547.4242 <class 'str'>
+>>> b= float(a)
+>>> print(b,type(b))--------------- 6547.4242 <class 'float'>
+>>> a= "62.119"
+>>> print(a,type(a))--------------- 62.119 <class 'str'>
+>>> b= float(a)
+>>> print(b,type(b))--------------- 62.119 <class 'float'>
+
+---------------------------------------------------------
+  Case 3: str bool type into float type -- NOT POSSIBLE
+---------------------------------------------------------
+
+>>> a= "True"
+>>> print(a,type(a))--------------- True <class 'str'>
+>>> b= float(a)-------------------- ValueError: could not convert string to float: 'True'
+>>> a= "False"
+>>> print(a,type(a))--------------- False <class 'str'>
+>>> b= float(a)-------------------- ValueError: could not convert string to float: 'False'
+
+------------------------------------------------------------
+  Case 4: str complex type into float type -- NOT POSSIBLE
+------------------------------------------------------------
+
+>>> a= "6+87j"
+>>> print(a,type(a))--------------- 6+87j <class 'str'>
+>>> b= float(a)-------------------- ValueError: could not convert string to float: '6+87j'
+
+----------------------------------------------------------
+  Case 5: pure str type into float type -- NOT POSSIBLE
+----------------------------------------------------------
+
+>>> a="Darshan"
+>>> print(a,type(a))--------------- Darshan <class 'str'>
+>>> b= float(a)-------------------- ValueError: could not convert string to float: 'Darshan'
+
+--------------------------------------------------------------------------------------------------------------------------
+
+								=========================
+								        3. bool()
+								=========================
+
+=> Here bool() is used for converting one possible type of value into bool type.
+=> Syntax: varname= bool(int/float/complex/str)
+=> All 'NON-ZERO' values are considered as 'TRUE'.
+=> All 'ZERO' values are considered as 'FALSE'.
+=> In the case of 'STRINGS', all 'NON-ZERO' length values are considered as 'TRUE'.
+=> In the case of 'STRINGS', all 'ZERO' length values are considered as 'FALSE'.
+
+
+---------------------------------------------------------------
+  Example 1: int type value into bool type value -- POSSIBLE
+---------------------------------------------------------------
+
+>>> a= 19
+>>> print(a,type(a))--------------- 19 <class 'int'>
+>>> b= bool(a)
+>>> print(b,type(b))--------------- True <class 'bool'>
+>>> a= 0
+>>> print(a,type(a))--------------- 0 <class 'int'>
+>>> b= bool(a)
+>>> print(b,type(b))--------------- alse <class 'bool'>
+>>> a= -61
+>>> print(a,type(a))--------------- -61 <class 'int'>
+>>> b= bool(a)
+>>> print(b,type(b))--------------- True <class 'bool'>
+
+----------------------------------------------------------------
+  Example 2: float type value into bool type value -- POSSIBLE
+----------------------------------------------------------------
+
+>>> a= 12.32
+>>> print(a,type(a))--------------- 12.32 <class 'float'>
+>>> b= bool(a)
+>>> print(b,type(b))--------------- True <class 'bool'>
+>>> a= 0.0000000000000000
+>>> print(a,type(a))--------------- 0.0 <class 'float'>
+>>> b= bool(a)
+>>> print(b,type(b))--------------- False <class 'bool'>
+>>> a= 0.00000000000000000000000000000000000000000000001
+>>> print(a,type(a))--------------- 1e-47 <class 'float'>
+>>> b= bool(a)
+>>> print(b,type(b))--------------- True <class 'bool'>
+
+------------------------------------------------------------------
+  Example 3: complex type value into bool type value -- POSSIBLE
+------------------------------------------------------------------
+
+>>> a= 25+8j
+>>> print(a,type(a))--------------- (25+8j) <class 'complex'>
+>>> b= bool(a)
+>>> print(b,type(b))--------------- True <class 'bool'>
+>>> a= 0j
+>>> print(a,type(a))--------------- 0j <class 'complex'>
+>>> b= bool(a)
+>>> print(b,type(b))--------------- False <class 'bool'>
+
+---------------------------------------------------------------
+  Example 4: str type value into bool type value -- POSSIBLE
+---------------------------------------------------------------
+
+NOTE: All str type values can be converted into bool type. strings with 'ZERO' length are 'FALSE' and str with 'NON-ZERO' length are 'TRUE'. 
+
+----------------------------------------------------
+  Case 1: str int type into bool type -- POSSIBLE
+----------------------------------------------------
+
+>>> a="0"
+>>> print(a,type(a))--------------- 0 <class 'str'>
+>>> b=bool(a)
+>>> print(b,type(b))--------------- True <class 'bool'>
+>>> len(a)------------------------- 1
+>>> b=bool("123")
+>>> print(b,type(b))--------------- True <class 'bool'>
+
+------------------------------------------------------
+  Case 2: str float type into bool type -- POSSIBLE
+------------------------------------------------------
+
+>>> a="0.0"
+>>> print(a,type(a))--------------- 0.0 <class 'str'>
+>>> b=bool(a)
+>>> print(b,type(b))--------------- True <class 'bool'>
+>>> len(a)------------------------- 3
+>>> a="12.34"
+>>> print(a,type(a))--------------- 12.34 <class 'str'>
+>>> b=bool(a)
+>>> print(b,type(b))--------------- True <class 'bool'>
+
+---------------------------------------------------------
+  Case 3: str bool type into bool type -- POSSIBLE
+---------------------------------------------------------
+
+>>> a="False"
+>>> print(a,type(a))--------------- False <class 'str'>
+>>> b=bool(a)
+>>> print(b,type(b))--------------- True <class 'bool'>
+>>> b=bool("True")
+>>> print(b,type(b))--------------- True <class 'bool'>
+
+-------------------------------------------------------
+  Case 4: str complex type into bool type -- POSSIBLE
+-------------------------------------------------------
+
+>>> a="2+3j"
+>>> print(a,type(a))--------------- 2+3j <class 'str'>
+>>> b=bool(a)
+>>> print(b,type(b))--------------- True <class 'bool'>
+>>> b=bool("0+0j")
+>>> print(b,type(b))--------------- True <class 'bool'>
+
+-----------------------------------------------------
+  Case 5: pure str type into float type -- POSSIBLE
+-----------------------------------------------------
+
+>>> a="PYTHON"
+>>> print(a,type(a))--------------- PYTHON <class 'str'>
+>>> b=bool(a)
+>>> print(b,type(b))--------------- True <class 'bool'>
+>>> a=""
+>>> b=bool(a)
+>>> print(b,type(b))--------------- False <class 'bool'>
+>>> a="    "
+>>> print(a,type(a))--------------- '      '     <class 'str'>
+>>> len(a)------------------------- 4
+>>> b=bool(a)
+>>> print(b,type(b))--------------- True <class 'bool'>
+
+--------------------------------------------------------------------------------------------------------------------------
+
+								=========================
+								      4. complex()
+								=========================
+
+=> Here complex() is used for converting one possible type of value into complex type.
+=> Syntax: varname= complex(int/float/complex/str)
+
+---------------------------------------------------------------
+  Example 1: int type value into complex type value -- POSSIBLE
+---------------------------------------------------------------
+
+>>> a= 19
+>>> print(a,type(a))--------------- 19 <class 'int'>
+>>> b= complex(a)
+>>> print(b,type(b))--------------- (19+0j) <class 'complex'>
+
+----------------------------------------------------------------
+  Example 2: float type value into complex type value -- POSSIBLE
+----------------------------------------------------------------
+
+>>> a=1.2
+>>> print(a,type(a))--------------- 1.2 <class 'float'>
+>>> b=complex(a)
+>>> print(b,type(b))--------------- (1.2+0j) <class 'complex'>
+
+------------------------------------------------------------------
+  Example 3: complex type value into bool type value -- POSSIBLE
+------------------------------------------------------------------
+
+>>> a= True
+>>> print (a,type(a))--------------- True <class 'bool'>
+>>> b= complex(a)
+>>> print (b,type(b))--------------- (1+0j) <class 'complex'>
+>>> a= False
+>>> print (a,type(a))--------------- False <class 'bool'>
+>>> b= complex(a)
+>>> print (b,type(b))--------------- 0j <class 'complex'>
+
+-----------------------------------------------------------------
+  Example 4: str type value into complex type value -- POSSIBLE
+-----------------------------------------------------------------
+
+------------------------------------------------------
+  Case 1: str int type into complex type -- POSSIBLE
+------------------------------------------------------
+
+>>> a= "1987"
+>>> print (a,type(a))--------------- 1987 <class 'str'>
+>>> b= complex(a)
+>>> print (b,type(b))--------------- (1987+0j) <class 'complex'>
+
+--------------------------------------------------------
+  Case 2: str float type into complex type -- POSSIBLE
+--------------------------------------------------------
+
+>>> a="1.5"
+>>> print(a,type(a))--------------- 1.5 <class 'str'>
+>>> b=complex(a)
+>>> print(b,type(b))--------------- (1.5+0j) <class 'complex'>
+
+-----------------------------------------------------------
+  Case 3: str bool type into complex type -- NOT POSSIBLE
+-----------------------------------------------------------
+
+>>> a= "True"
+>>> print(a,type(a))--------------- True <class 'str'>
+>>> b= complex(a)------------------ ValueError: complex() arg is a malformed string
+
+-------------------------------------------------------
+  Case 4: str complex type into complex type -- POSSIBLE
+-------------------------------------------------------
+
+>>> a= "65-9j"
+>>> print (a,type(a))--------------- 65-9j <class 'str'>
+>>> b= complex(a)
+>>> print (b,type(b))--------------- (65-9j) <class 'complex'>
+
+-----------------------------------------------------
+  Case 5: pure str type into complex type -- NOT POSSIBLE
+-----------------------------------------------------
+
+>>> a="PYTHON"
+>>> print(a,type(a))--------------- PYTHON <class 'str'>
+>>> b=complex(a)------------------- ValueError: complex() arg is a malformed string
+
+--------------------------------------------------------------------------------------------------------------------------
+
+								=========================
+								      5. str()
+								=========================
+
+=> Here str() is used for converting all type of value into str type.
+=> Syntax: varname= str(int/float/complex/bool)
+
+---------------------------------------------------------------
+  Example 1: int type value into str type value -- POSSIBLE
+---------------------------------------------------------------
+
+>>> a=12
+>>> print(a,type(a))--------------- 12 <class 'int'>
+>>> b=str(a)
+>>> print(b,type(b))--------------- 12 <class 'str'>
+>>> b------------------------------ '12'
+
+----------------------------------------------------------------
+  Example 2: float type value into str type value -- POSSIBLE
+----------------------------------------------------------------
+
+>>> a=12.34
+>>> print(a,type(a))--------------- 12.34 <class 'float'>
+>>> b=str(a)
+>>> print(b,type(b))--------------- 12.34 <class 'str'>
+>>> b------------------------------ '12.34'
+
+------------------------------------------------------------------
+  Example 3: bool type value into str type value -- POSSIBLE
+------------------------------------------------------------------
+
+>>> a=True
+>>> print(a,type(a))--------------- True <class 'bool'>
+>>> b=str(a)
+>>> print(b,type(b))--------------- True <class 'str'>
+>>> b------------------------------ 'True'
+
+-----------------------------------------------------------------
+  Example 4: comlex type value into str type value -- POSSIBLE
+-----------------------------------------------------------------
+
+>>> a=2+3.5j
+>>> print(a,type(a))--------------- (2+3.5j) <class 'complex'>
+>>> b=str(a)
+>>> print(b,type(b))--------------- (2+3.5j) <class 'str'>
+>>> b------------------------------ '(2+3.5j)'
+
+--------------------------------------------------------------------------------------------------------------------------

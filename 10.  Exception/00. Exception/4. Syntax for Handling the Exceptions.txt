@@ -1,0 +1,46 @@
+========================================================================
+			Syntax Handling the Exceptions 
+					OR 
+			Keywords Required for Handling the Exceptions
+		========================================================================
+=>Handling the Exceptions are nothing But Converting the Technical Error Messages into User-Friendly Error Message.
+=>In Python Programming, for Handling the Exceptions, we have 5 key words. They are
+				
+				1. try
+				2. except
+				3. else
+				4. finally
+				5. raise
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+Syntax for Handing the Exceptions
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+		try:
+		     --------------------------------------
+		     Block Of Statements
+		     Generates Exceptions
+		     --------------------------------------
+	        except  exception-class-name-1:
+			---------------------------------------
+			Block of Statements Generates
+			User-Friendly Error Message
+			---------------------------------------
+		except  exception-class-name-2:
+			---------------------------------------
+			Block of Statements Generates
+			User-Friendly Error Message
+			---------------------------------------
+		--------------------------------------------------------------
+		except  exception-class-name-n:
+			---------------------------------------
+			Block of Statements Generates
+			User-Friendly Error Message
+			---------------------------------------
+		else:
+			-------------------------------------------------------
+			Block of Statements displys the Result
+			-------------------------------------------------------
+		finally:
+			---------------------------------------------------------
+			Block of statements executes compulsorily
+			----------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------------------------

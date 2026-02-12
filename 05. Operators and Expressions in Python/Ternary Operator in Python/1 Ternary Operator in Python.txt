@@ -1,0 +1,14 @@
+=========================================================
+					Ternary Operator in Python
+			=========================================================
+=>The Name of Ternary Operator is 'if..else' Operator.
+=>Syntax:     LHS varname= Expr1  if  Test Cond  else  Expr2		
+**********************
+Explanation
+**********************
+=>here 'if'  and 'else' are the Keywords 
+=>Here Test Condition can be either Relational OR Logical Expressiom and whose Result can be either True OR False.
+=>If the Test Conidtion is True then PVM Executes 'Expr1' and whose Result Placed in LHS Varname.
+=>If the Test Conidtion is False then PVM goes to else part and Executes 'Expr2' and whose Result Placed in LHS Varname.
+=>In ternary Operator of Python, PVM Executes either 'Expr1' OR 'Expr2' Depends on result of Test Cond and whose Placed in LHS Varname.
+-------------------------------------------------------------------------------------------------------------------------------------------------------

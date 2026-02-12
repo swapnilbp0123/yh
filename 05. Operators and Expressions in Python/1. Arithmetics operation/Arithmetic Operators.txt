@@ -1,0 +1,26 @@
+==================================================================
+							1. Arithmetic Operators
+			==================================================================
+=>The Purpose of Arithmetic Operators is that "To Perform Arithmetic Operations" such as Additions, Substraction, Multiplications....etc
+=>If two OR More Values Connected with Arithmetic Operators then It is called Arithmetic Expresions.
+=>In Python Programming, we have 7 Types of Arithmetic Operators. They are given in the following Table
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+SLNO			SYMBOL				MEANING				EXAMPLES   a=10  b=3
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+1.					+				Addition				print(a+b)------------>13
+
+2.					-				Substraction				print(a-b)------------>7
+
+3.					*				Multiplication			print(a*b)------------>30
+
+4.					/				Division					print(10/3)----------->3.3333333333333335
+									(Float Quotient)
+
+5.					//				Floor Division			print(10//3)--------->3
+									(Integer Quotient)
+
+6.					%				Modulo Division			print(10%3)--------->1
+									(Remainder)
+
+7.					**				Exponentiation			print(a**b)---------->1000	
+----------------------------------------------------------------------------------------------------------------------------------------------------------------

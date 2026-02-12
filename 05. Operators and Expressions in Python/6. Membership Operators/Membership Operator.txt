@@ -1,0 +1,119 @@
+====================================================================
+					6. Membership Operators--Most Imp
+			====================================================================
+=>The Purpose of Membership Operators is that "To Check the Existence of a Value in Iterable Object".
+=>An Iterable Object is One, which Contains More than One Element:
+				Ex: str,bytes,bytearray,range,list,tuple,set,frozenset,dict
+=>A Non-Iterable Object is One, which Contains One Element Only
+				Ex:  int, float, bool, complex, NoneType
+=>In Python Programming, we have 2 Types of Membership Operators. They are
+	
+					1. in Operator
+					2. not in Operator
+------------------------------------------------------------------------------------------------------------------------------------------------------
+1. in Operator
+------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax:      Value in Iterable-Object
+=>Here 'in' Operator returns True Provided 'Value' Present in Iterable Object
+=>Here 'in' Operator returns False Provided 'Value' not Present in Iterable Object
+------------------------------------------------------------------------------------------------------------------------------------------------------
+2. not in Operator
+------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Syntax:      Value not in Iterable-Object
+=>Here 'not in' Operator returns True Provided 'Value' not Present in Iterable Object
+=>Here 'not in' Operator returns False Provided 'Value'  Present in Iterable Object
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Examples
+------------------------------------------------------------------------------------------------------------------------------------------------------
+>>> s="PYTHON"
+>>> "P" in s
+True
+>>> "P" not in s
+False
+>>> "K" not in s
+True
+>>> "K" in s
+False
+>>> "PYT" in s
+True
+>>> "PYT" not in s
+False
+>>> "HON" not in s
+False
+>>> "HON" in s
+True
+---------------------------------
+>>> s="PYTHON"
+>>> "PTO" in s
+False
+>>> "PTO" not in s
+True
+>>> "PN" not in s
+True
+>>> "NOH" not in s
+True
+>>> "NOH" in s
+False
+>>> "PTO" in s[::2]
+True
+>>> "NOH" in s[::-1]
+True
+>>> "NOH"[::-1] not in s[::-1][::-1]
+False
+---------------------------------------------
+>>> lst=[10,"Rossum",34.56,2+3j]
+>>> "ssum" in lst
+False
+>>> "ssum" not in lst
+True
+>>> "ssum" not in lst[1]
+False
+>>> "ssum" in lst[1]
+True
+>>>
+>>> 2+3j in lst[-1]----------------------TypeError: argument of type 'complex' is not iterable
+>>> 2.0 in lst[-1].real------------------TypeError: argument of type 'float' is not iterable
+----------------------------------------------------
+>>> d1={10:"Apple",20:"Mango",30:"Kiwi",40:"Sberry"}
+>>> print(d1)
+{10: 'Apple', 20: 'Mango', 30: 'Kiwi', 40: 'Sberry'}
+>>> "Apple" in d1
+False
+>>> 10 in d1
+True
+>>> "Apple" in d1[10]
+True
+>>> "Apple" in d1.values()
+True
+>>> {10:"Apple"} in d1.items()
+False
+>>> {10:"Apple"} in d1-------------------TypeError: unhashable type: 'dict'
+>>> d1.items()-----------------------------dict_items([(10, 'Apple'), (20, 'Mango'), (30, 'Kiwi'), (40, 'Sberry')])
+>>> (10, 'Apple') in d1.items()---------True
+--------------------------------
+>>> lst=[10,20,30,40]
+>>> print(lst)
+[10, 20, 30, 40]
+>>> [20,30,40] in lst
+False
+>>> lst=[10,20,30,40,[20,30,40]]
+>>> [20,30,40] in lst
+True
+>>>
+>>> lst=[10,20,30,40]
+>>> lst in lst
+False
+>>> [] in [[]]
+True
+>>> set() in set(set())
+False
+>>>
+>>> "a" in list("aeiou")
+True
+>>> "a" in list("aeiou")[::-1]
+True
+---------------------------------------------
+>>> 1 in str(123456)--------------TypeError: 'in <string>' requires string as left operand, not int
+>>> 1 in 123456-------------------TypeError: argument of type 'int' is not iterable
+>>> "1" in "123456"-----------True
+------------------------------------------------------------------------------------------------------------------------------------------------------

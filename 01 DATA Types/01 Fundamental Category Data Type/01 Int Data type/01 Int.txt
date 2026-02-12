@@ -1,0 +1,123 @@
+				=======================================================
+							1. int
+				=======================================================
+=>Here 'int' is One of the Pre-Defined Class and Treated as Fundamental Data Type.
+=>The Purpose of 'int' data type is that "To Store Integer  Values OR Integral Values OR Whole Numbers (Values without Decimal Places)" such as sno,acno,htno,empno..etc
+--------------------------------------------
+Examples
+--------------------------------------------
+Python Instructions					Outputs
+--------------------------------------------	-------------------------------------
+>>> sno=345
+>>> print(sno)-------------------------------345
+>>> id(sno)----------------------------------2281453084080
+>>> type(sno)-----------------------------<class 'int'>
+>>> print(sno,type(sno),id(sno))-----345 <class 'int'> 2281453084080
+------------------------------------
+>>> #Code for adding of Two Integer Values
+>>> a=10
+>>> b=20
+>>> c=a+b
+>>> print(a,type(a),id(a))---------------------------10 <class 'int'> 140719828911304
+>>> print(b,type(b),id(b))---------------------------20 <class 'int'> 140719828911624
+>>> print(c,type(c),id(c))----------------------------30 <class 'int'> 140719828911944
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+=>By using 'int' Data Type, we can store Different type of Number System Values.
+=>In Any Programming Lang,We have 4 Types of Number Systems. They are
+					1. Decimal Number System
+					2. Binary Number System
+					3. Octal Number System
+					4. Hexa Decimal Number System
+------------------------------------------------------------------------------------------------------------------------------------
+1. Decimal Number System
+------------------------------------------------------------------------------------------------------------------------------------
+=>The Decimal Number System Understandable by Human Beings and used in Day-to-Day to Calcutations.
+=>The Decimal Number System contains the following
+		Digits:  0  1   2    3   4   5   6   7   8   9  ---Total--10
+		Base: 10
+=>All Base 10 literals are called Decimal Number System Values.
+----------------------------------------------------------------------------------------------------------------------------------
+2. Binary Number System
+------------------------------------------------------------------------------------------------------------------------------------
+=>The Binary Number System Values Understandable by OS and Processor During Program Execution Time.
+=>The Binary Number System contains the following
+		Digits:   0   1  ---------Tatal:2
+		Base:    2
+=>All Base 2 Literals are Called Binary Number System Values.
+=>In Python Programming, To store Binary Data, the Binary Data Must Be Preceded with a Letter '0b' OR '0B'.
+=>Syntax:  varname=0b Binary Data
+				OR
+=>Syntax:  varname=0B Binary Data
+=>Even though, we store Binary data, Automatically OR Implictly , Python Programming Execution Envoronment converts Binary Data into Decimal Number System bcoz Python is High Level Lang.
+-------------------------------
+Examples
+-------------------------------
+>>> a=0b1110
+>>> print(a,type(a))-------------------------------14 <class 'int'>
+>>> bin(14)------------------------------------------'0b1110'
+>>> a=0b11010
+>>> print(a,type(a))--------------------------------26 <class 'int'>
+>>> bin(26)-------------------------------------------'0b11010'
+>>> a=0B10000
+>>> print(a,type(a))--------------------------------16 <class 'int'>
+>>> bin(16)-------------------------------------------'0b10000'
+>>> print(0b100+0B011)--------------------------7
+>>> a=0b10102---------------------------------------SyntaxError: invalid digit '2' in binary literal
+------------------------------------------------------------------------------------------------------------------------------------
+3. Octal Number System
+------------------------------------------------------------------------------------------------------------------------------------
+=>The Octal Number System Values Understandable by Assembly Lang Programming (8086)  During Program Execution Time.
+=>The Octal Number System contains the following
+		Digits:   0   1   2   3  4  5   6   7 ---------Tatal:8
+		Base:    8
+=>All Base 8 Literals are Called Octal  Number System Values.
+=>In Python Programming, To store Octal Data, the Octal Data Must Be Preceded with a Letter '0o' OR '0O'.
+=>Syntax:  varname=0o Octal Data
+				OR
+=>Syntax:  varname=0O Octal Data
+=>Even though, we store Octal data, Automatically OR Implictly , Python Programming Execution Envoronment converts Octal Data into Decimal Number System bcoz Python is High Level Lang.
+-------------------------------------------
+Examples
+-------------------------------------------
+>>> a=0o17
+>>> print(a,type(a))-----------------------15 <class 'int'>
+>>> oct(15)----------------------------------'0o17'
+>>> a=0O123
+>>> print(a,type(a))----------------------83 <class 'int'>
+>>> oct(83)---------------------------------'0o123'
+>>> a=0o15
+>>> print(a,type(a))-----------------------13 <class 'int'>
+>>> oct(13)-----------------------------------'0o15'
+>>> a=0o128---------------------SyntaxError: invalid digit '8' in octal literal
+------------------------------------------------------------------------------------------------------------------------------------
+4. Hexa Decimal Number System
+------------------------------------------------------------------------------------------------------------------------------------
+=>The Hexa Decimal  Number System Values Used  in Development of OSes.
+=>The Hexa Decimal  Number System contains the following
+		Digits:   0   1   2   3  4  5   6   7    8    9  
+			      A or a(10) , B or b(11) , C or c(12) , D or d(13) , E or e(14), F or f(15)----->Total : 16
+		Base:    16
+=>All Base 16  Literals are Called Hexa Decimal  Number System Values.
+=>In Python Programming, To store Hexa Decimal Data, the Hexa Decimal  Data Must Be Preceded with a Letter '0x' OR '0X'.
+=>Syntax:  varname=0x Hexa Decimal Data
+				OR
+=>Syntax:  varname=0X Hexa Decimal Data
+=>Even though, we store Hexa Decimal Data, Automatically OR Implictly , Python Programming Execution Envoronment converts Hexa Decimal Data into Decimal Number System bcoz Python is High Level Lang.
+----------------------------
+Examples
+----------------------------
+>>> a=0xAC
+>>> print(a,type(a))----------------172 <class 'int'>
+>>> hex(172)------------------------'0xac'
+>>> a=0XBEE
+>>> print(a,type(a))--------------3054 <class 'int'>
+>>> hex(3054)---------------------'0xbee'
+>>> a=0XFace
+>>> print(a,type(a))-----------------64206 <class 'int'>
+>>> hex(64206)----------------------'0xface'
+>>> a=0XFacer--------------------------SyntaxError: invalid hexadecimal literal
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+NOTE:
+---------------
+>>> a=016--------------SyntaxError: leading zeros in decimal integer literals are not permitted
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------

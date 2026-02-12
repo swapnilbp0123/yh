@@ -1,0 +1,39 @@
+                    ==========================================
+                                3. Bool
+                    ==========================================
+
+=> Here 'Bool' is one of the pre-defined class name and trated as fundamental data type.
+=> The purpose of bool data type is that "to store True/False values known as Logical Values".
+=> In python programming, True and False are the keywords and treated as bool data type values.
+=> In python programming, the internal value of True is 1 amd False is considered 0.
+=> On bool values, we can perform any arithmatic operatioms known as BOolean Arithmetic.
+-----------------------------------------------------------------------------------------------
+----------------------
+    Examples
+----------------------
+>>> a= True
+>>> print(a'type(a))--------------------- True<class 'bool'>
+>>> b= Flase 
+>>> print(b,type(b))--------------------- False<class 'bool'>
+----------------------
+   Error Examples
+----------------------
+>>> a= true------------------------------ NameError: name 'true' is not defined.
+>>> b= false----------------------------- NameError: name 'true' is not defined.
+----------------------
+    Examples
+----------------------
+>>> print (True+False)------------------- 1
+>>> print (True-False)------------------- 1
+>>> print (True+4*2)--------------------- 9
+>>> print (True+1.2)--------------------- 2.2
+>>> print(0b1010-True)------------------- 9
+>>> print(0b1010-True-o.5)--------------- 8.5
+>>> print(False/True)-------------------- 0.0
+----------------------
+   Error Examples
+----------------------
+>>> print(False/False)------------------- ZeroDivisionError: division by zero
+>>> print(True/False)-------------------- ZeroDivisionError: division by zero
+
+-----------------------------------------------------------------------------------------------

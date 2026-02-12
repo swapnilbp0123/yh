@@ -1,0 +1,30 @@
+=================================================================
+				Working with Programmer OR User OR Custom Defined Exceptions
+		=================================================================
+=>Programmer OR User OR Custom Defined Exceptions are those which are developed by Python Programmers and they are available in Python Project and They are used by  Other Team Members of Same Project and They are always deals with Project Common Problems occuring in the project.
+=>Some of the Common Problems are
+			i) Attempting to enter Invalid User Name and Password 
+			ii) Attempting to enter Invalid PIN in ATM Applications
+			iii) Attempting to Withdraw More Amount than Existing Bal of Account
+			iv) Attempting to enter Invalid Names for People, Places , Product.......etc
+---------------------------------------------------------------------------------------------
+Steps for Developing Programmer-Defined Exceptions
+---------------------------------------------------------------------------------------------
+Step-1: Choose the Programmer-Defined Class.
+Step-2: The Programmer-Defined Class Name Must Inherit from either 'Exception' OR 'BaseException' class. So that The Programmer-Defined Class is Called Programmer-Defined exception sub class.
+Step-3: Save the Step-1 and Step-2 on Some File Name with an extension .py (FileName.py) and considered as Module 
+              Name.
+---------------------------------------------------------------------------------------------
+Examples:  Attempting to enter Invalid User Name and Password 
+			
+			class LoginError(Exception):pass
+
+Examples:  Attempting to enter Invalid PIN in ATM Applications
+
+			class PinError(BaseException):pass
+Examples:   Attempting to Withdraw More Amount than Existing Bal of Account
+
+			class InSuffFundError(Exception):pass
+
+=>Here LoginError,PinError,InSuffFundError are called Programmer-Defined exception sub classes.
+=====================================x====================================================

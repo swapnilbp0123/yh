@@ -1,0 +1,170 @@
+Programs
+-------------------------
+1. Write a Python Program for Implementing the Following
+	
+------------.|.------------
+---------.|..|..|.---------
+------.|..|..|..|..|.------
+---.|..|..|..|..|..|..|.---
+----------NARESHIT---------
+---.|..|..|..|..|..|..|.---
+------.|..|..|..|..|.------
+---------.|..|..|.---------
+------------.|.------------
+
+Program:
+---------------
+print("Enter width and length of Mat")
+n, m = map(int,input().split())
+for i in range(n//2):
+    j = int((2*i)+1)
+    print(('.|.'*j).center(m, '-'))
+print('NARESHIT'.center(m,'-'))
+for i in reversed(range(n//2)):
+    j = int((2*i)+1)
+    print(('.|.'*j).center(m, '-'))
+
+=======================================================================================
+2)  Write a Python class Employee with attributes like emp_id, emp_name, emp_salary, and emp_department and methods		like calculate_emp_salary, emp_assign_department, and print_employee_details.
+	Sample Employee Data:
+		"PHANI", "E7876", 50000, "ACCOUNTING"
+		"CHITTI", "E7499", 45000, "RESEARCH"
+		"ARVIND", "E7900", 50000, "SALES"
+		"RAJESH", "E7698", 55000, "OPERATIONS"
+=>Use 'assign_department' method to change the department of an employee.
+=>Use 'print_employee_details' method to print the details of an employee.
+=>Use 'calculate_emp_salary' method takes two arguments: salary and hours_worked, which is the number of hours worked by the employee. If the number of hours worked is more than 50, the method computes overtime and adds it to the salary. Overtime is calculated as following formula:
+=>overtime = hours_worked - 50
+=>Overtime amount = (overtime * (salary / 50))
+
+Program:
+------------------
+class Employee:
+    def __init__(self, name, emp_id, salary, department):
+        self.name = name
+        self.id = emp_id
+        self.salary = salary
+        self.department = department
+
+    def calculate_salary(self, salary, hours_worked):
+        overtime = 0
+        if hours_worked > 50:
+            overtime = hours_worked - 50
+        self.salary = self.salary + (overtime * (self.salary / 50))
+
+    def assign_department(self, emp_department):
+        self.department = emp_department
+
+    def print_employee_details(self):
+        print("\nName: ", self.name)
+        print("ID: ", self.id)
+        print("Salary: ", self.salary)
+        print("Department: ", self.department)
+        print("----------------------")
+
+
+employee1 = Employee("PHANI", "E7876", 50000, "ACCOUNTING")
+employee2 = Employee("CHITTI", "E7499", 45000, "RESEARCH")
+employee3 = Employee("ARVIND", "E7900", 50000, "SALES")
+employee4 = Employee("RAJESH", "E7698", 55000, "OPERATIONS")
+
+print("Original Employee Details:")
+employee1.print_employee_details()
+employee2.print_employee_details()
+employee3.print_employee_details()
+employee4.print_employee_details()
+
+# Change the departments of employee1 and employee4
+employee1.assign_department("OPERATIONS")
+employee4.assign_department("SALES")
+
+# Now calculate the overtime of the employees who are eligible:
+employee2.calculate_salary(45000, 52)
+employee4.calculate_salary(45000, 60)
+
+print("Updated Employee Details:")
+employee1.print_employee_details()
+employee2.print_employee_details()
+employee3.print_employee_details()
+employee4.print_employee_details()
+==================================================================================================
+3) Write a Python Program for  find the length of the longest substring without repeating characters.
+
+Example 1:
+Input: s = "abcabcbb"
+Output: 3----Explanation: The answer is "abc", with the length of 3.
+Example 2:
+Input: s = "bbbbb"
+Output: 1
+Explanation: The answer is "b", with the length of 1.
+Example 3:
+Input: s = "pwwkew"
+Output: 3---------Explanation: The answer is "wke", with the length of 3.
+
+Program
+----------------------
+ def optimalSolution(string):
+
+    size = len(string)
+    head = 0
+    tail = 0
+    # Substrings are not explicitly stored but is kept by this head and tail pointer
+    chars = dict()      # HashMap in Python
+
+    max_len = 1
+    s = 0       # Starting index of the resultant substring
+    e = 0       # Ending Index of the resultant substring
+    # Both inclusive
+
+    for tail in range(size):
+        if string[tail] in chars:
+            # Current tail character already present inside HashMap
+            if chars[string[tail]] >= head:
+                # All characters between head and tail is inside current substring
+                # If the character inside HashMap is after head index, then it is inside this current substring
+                # Hence, the current tail is a duplicate character, reduce the substring
+                head = chars[string[tail]] + 1
+
+        chars[string[tail]] = max(chars.get(string[tail], 0), tail)
+
+        if max_len < (tail - head + 1):
+            s = head
+            e = tail
+            max_len = e - s + 1
+
+    result_string = string[s : e+1]
+    return result_string
+
+#main program
+res=optimalSolution("abcabcbb")
+print(res)
+=================================================================================================
+4) Write a Python Program for Performing  right rotation on array by two positions 
+
+		Case 1: if the user inputs 4 as array (list) size and the array (list) elements as 1,2,3,4.
+
+				The output should be 3, 4, 1, 2.
+
+		Case 2: if the user inputs 5 as array (list) size and the array (list) elements as 9,8,7,6,5.
+
+				The output should be 6,5,9,8,7.
+
+Program
+-------------
+#taking the input from the user to fix the array size
+size=int(input("Enter the number of elements you want in array: "))
+arr=[]
+# adding elements to the array (list)
+for i in range(0,size):
+    elem=int(input("Please give value for index "+str(i)+": "))
+    arr.append(elem)
+for i in range(0,2):
+# storing last element of the array (list) in temp variable
+    temp=arr[size-1];
+    for j in range(size-1,-1,-1):
+        arr[j]=arr[j-1]
+# making the last element of the array, the first element
+    arr[0]=temp;
+print("Array after performing right rotation :")
+print(arr)
+===================================================================================================

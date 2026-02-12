@@ -1,0 +1,16 @@
+class InvalidDepAmtError(BaseException):pass
+class InvalidWitAmtError(BaseException):pass
+class InsufficientFundError(BaseException):pass
+class WrongPINError(BaseException):pass
+class AcNumberExistError(BaseException):pass
+class InvalidAccountNumberError(BaseException):pass
+class IsSpaceError(BaseException):pass
+class ZeroLengthError(BaseException):pass
+class InvalidInputError(BaseException):pass
+class LengthExceedError(BaseException):pass
+class WrongInitialBalanceError(BaseException):pass
+class PINLengthError(BaseException):pass
+class EasyPINError(BaseException):pass
+class AcNotExistError(BaseException):pass
+class ConsecutivePINError(BaseException):pass
+class InvalidPINError(BaseException):pass

@@ -1,0 +1,15 @@
+#Program for Demonstrating the Functionality of Arithmetic Operators
+#ArithmeticOpEx1.py
+a=float(input("Enter first number: "))
+b=float(input("Enter Second number: "))
+print("-"*50)
+print("\t\tResults of Arithmetic Operators")
+print("-"*50)
+print("\t\tSum({},{})={}".format(a,b,a+b))
+print("\t\tSub({},{})={}".format(a,b,a-b))
+print("\t\tMul({},{})={}".format(a,b,a*b))
+print("\t\tDiv({},{})={}".format(a,b,a/b))
+print("\t\tFloorDiv({},{})={}".format(a,b,a//b))
+print("\t\tModDiv({},{})={}".format(a,b,a%b))
+print("\t\tPow({},{})={}".format(a,b,a**b))
+print("-"*50)

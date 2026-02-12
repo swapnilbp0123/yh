@@ -1,0 +1,31 @@
+				        ===========================================
+								Reading the Data from Files
+				        ===========================================
+
+=> To read the data from file, we have two pre-defined functions present in file pointer object, they are:
+                    1.  read()
+                    2.  readlines()
+
+------------------------------------------------------------------------------------------------------
+
+------------------
+    1.  read()
+------------------
+
+=> Syntax:  varname = FliePointerObj.read()
+=> This function is used for reading entire data of the file and placed that data in LHS variable and whose type is str.
+
+------------------------------------------------------------------------------------------------------
+
+-----------------------
+    2.  readlines()
+-----------------------
+
+=> Syntax:  VarName = FilePointerObj.readLines()
+=> This function is used for reading entire data of the file and placed that data in LHS variable and whose type is list.
+
+------------------------------------------------------------------------------------------------------
+
+NOTE: Here read() and readlines() are reading the data from file in the form of value by value and it is one of the time consuming process.
+
+-------------------------------------------------------------------------------------------------------

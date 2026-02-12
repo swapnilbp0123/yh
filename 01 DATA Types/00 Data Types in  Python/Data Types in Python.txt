@@ -1,0 +1,41 @@
+						===============================================
+								Data Types in Python---Most Imp
+						===============================================
+
+=> The purpose of Data types is that "To allocate sufficient amount of Memory Space in Main Memory(RAM) for storing the Inputs/ Literals".
+=> =In Python Programming, we have 14 data types and Classified into 6 Categories. They are
+				--------------------------------------------------------
+				I. Fundamental Category Data Types
+				--------------------------------------------------------
+						1. int
+						2. float
+						3. bool
+						4. complex
+				--------------------------------------------------------
+				II. Sequence  Category Data Types
+				--------------------------------------------------------
+						1. str
+						2. bytes
+						3. bytearray
+						4. range
+				--------------------------------------------------------
+				III. List Category Data Types (Collections data types)
+				--------------------------------------------------------
+						1. list
+						2. tuple
+				--------------------------------------------------------
+				IV. Set Category Data Types (Collections data types)
+				--------------------------------------------------------
+						1. set
+						2. frozenset
+				--------------------------------------------------------
+				V. Dict Category Data Type (Collections data type)
+				--------------------------------------------------------
+						1. dict 
+				--------------------------------------------------------
+				VI. NoneType Category Data Type
+				--------------------------------------------------------
+						1. NonType
+				--------------------------------------------------------
+
+=====================================================================================================================================================

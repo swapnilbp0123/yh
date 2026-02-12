@@ -1,0 +1,282 @@
+						=================================================================
+								Features of Python Programming Lang
+						=================================================================
+
+=>The Features of the Programming Lang are nothing But the Services OR Facilities Provided by Language Developers in the Languages and those Features are used by Language Programmers for Developing Real Time applications.
+=>The  Python Programming Lang Provides 11 Features. They are
+
+					1. Simple 
+					2. Platform Independent
+					3. Dynamically Typed
+					4. Interpreted
+					5. Freeware and Open Source
+					6. High Level
+					7. Robust(Strong)
+					8. Extensible
+					9. Embedded
+					10. Functional and Object Oriented
+					11. Supports Third Party  API(Application Programming Interface) / Modules 
+
+						=========================================================================
+						Supports Third Party Modules Such as numpy, pandas, scipy, scikit, keras, 
+			       	                matplotlib, nlp..etc
+						=========================================================================
+
+
+=>Most of theTime Python Programming  Supports Third Party Modules Such as numpy, pandas, scipy, scikit, keras,  matplotlib, nlp..etc are providing Easiness to Python programmer in the case of Complex Maths Calculations(Numpy), Businness Analysis and Analytics (Pandas)...............etc
+
+================================================================================================================================================================================
+
+
+							===========================================================
+										1. Simple 
+							===========================================================
+
+=>The Python is One of the SIMPLE Programming Lang  bcoz of THREE Important Tech Factors. They are
+****************************************
+Factor-1
+****************************************
+=>Python Programming Provides 'Rich Set of MODULES'. 
+=>So that Python Programmers can 'Re-Use' The Pre-defined Code from MODULES. 
+****************************************
+Factor-2: 
+****************************************
+=>Python Programming Provides In Built Garbage Collection Process by Garbage Collector.
+=>So that Garbage Collector Collects Un-Used Memory space and Improves the Performance of Python based Applications.
+-----------------------------------------------
+Definition of Garbage Collector
+-----------------------------------------------
+=>A Garbage Collector is one of the Python Background Program, which is running along with regular Python Program and whose Role is that To collect Un-used memory space and Improves the Performance of Python Based Applications.
+=>Hence Garbage Collector takes care automatic memory management in Python
+****************************************
+Factor-3
+****************************************
+=>Python Programming Provides User-Friendly Syntaxes. 
+=>So that python Programmer Can develop the Source Code without Errors.
+
+================================================================================================================================================================================
+
+
+							=========================================================
+									2. Platform Independent--Most Imp
+							=========================================================
+
+---------------------------------------
+What is Platform:
+---------------------------------------
+=>A Pplatform is Nothing but Type of OS Being Used for Running OR Executing the Program / Project / Application.
+---------------------------------------------
+What is OS ( Operating System)
+---------------------------------------------
+=>OS is one of System Software which acts as Interface between Program and Computer Hardware(RAM, CPU, HDD,..etc)
+						OR
+=>OS is one of System Software which acts as Resource Allocation manager During Program Execution and also acts as Re-Deallocation manager after program execution.
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+=>In IT, we have types of Programming Languages. They are
+
+				1. Platform  Dependent Languages.
+				2. Platform  Independent Languages.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+1. Platform Dependent Languages.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Since C, C++lang Data type Takes Different Memory spaces on Different OSes hence C,C++ Lang related Applications does not support Cross-Platform Compilation and execution is not Possible and hence These Lang are called  Plotform Depedent Lang.
+=>Hence In Platform Dependent Lang, Data Types differes from One OS to Another OS and and These Lang are PLATFORM DEPENDENT.
+Examples:  C, C++ 
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+2. Platform Independent Languages.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+=>In Platform Independent Lang, The Memory Space taken by Data Types  remains Same on All Types OSes.
+=>In Effective Platform Independent Lang, all types of Values will store in the form of OBJECTs and they can store 
+   Un-Limited amount of data
+=>Hence java Object contains Size Restricted and Memory space Restricted where Python Objects contains Un-limited 
+   Size and unlimited values can store.
+NOTE: IN PYTHON ALL VALUES ARE STORED IN THE OF OBJECTS.
+Examples:  Java, PYTHON
+
+================================================================================================================================================================================
+
+
+							==================================================
+									3. Dynamically Typed 
+							==================================================
+
+=>In IT, we have Two Types of Programming Languages. They are
+
+			1. Static Typed Programming Languages
+			2. Dynamically Typed Programming Languages
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+1. Static Typed Programming Languages
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+=>In Static Typed Programming Languages, It is Mandatory to Declare the Variables for Storing the Data with the Help of Data Types Otherwise we get Compile Time Error.
+-------------------------
+Program in Java
+--------------------------
+int a,b,c; // Variable Declaration--Mandatory
+a=10;
+b=20;
+c=a+b
+System.out.println(a+" "+b+" "+c)
+-----------------------------------------------------
+The Limitations of Static Typed Programming Languages are
+			1. The Programmer May not be knowing Extact Data type of the Value.
+			2. It Never allows us to store other Types of Values once It is Static typed.
+
+Examples:  C,C++, Java, C#.net 
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+2. Dynamically Typed Programming Languages
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+=>In Dynamically Typed Programming Languages, There is no need to define Variable Declaration.
+=>In Otherwords, In Dynamically Typed Programming Languages, Python Programming Lang Execution Environment 
+   automatically OR Implicitly will assign the Data type depends on type of values assigned to the Variable name.
+=>The Advantages of Dynamically Typed Programming Languages are
+	1. The Programmer Need not Know the Data type of Value.
+	2. It allows us to assign any Type of value dynamically, and automatically whose Type Changed   dynamically.
+-------------------------
+Examples:  PYTHON, Java Script
+---------------------
+Code
+---------------------
+>>> x=10
+>>> y=20
+>>> z=x+y
+>>> print(x,type(x))------------------10 <class 'int'>
+>>> print(y,type(y))------------------20 <class 'int'>
+>>> print(z,type(z))-----------------30 <class 'int'>
+
+================================================================================================================================================================================
+
+
+							===============================================
+								4. Interpreted Programming
+							===============================================
+
+=>When we develop any python program, we must give some file name with an extension .py (File Name.py).
+=>When we execute python program, two process taken place internally
+		a) Compilation Process
+		b) Execution Process.
+=>In COMPILATION PROCESS, The python Source Code submitted to Python Interpreter( Compiler ) and It reads the source Code Line by Line, Check for errors by verifying syntaxes and if no errors found then Python Interpreter ( Compiler) Converts into Intermediate Code called BYTE CODE with an extension .pyc (FileName.pyc). If erros found in source code  then we get error displyed on the console.
+=>In EXECUTION PROCESS, The PVM reads the Python Intermediate Code(Byte Code) Line by Line and Converted into Machine Understable Code (Executable or binary Code) and It is read by OS and Processer and finally Gives Result.
+=>Hence In Python Program execution, Compilation Process and Execution Process is taking place Line by Line conversion and  It is one of the Interpretation Based Programming Language.
+--------------------------------------------------------------------
+Definition of PVM ( Python Virtual Machine )
+--------------------------------------------------------------------
+=>PVM is one program in Python Software and whose role is to read LINE by LINE of Byte Code and Converted into Machine Understable Code (Executable or binary Code) .
+
+================================================================================================================================================================================
+
+
+						=================================================================
+								5. Freeware and Open Source
+						=================================================================
+------------------
+1.Freeware:
+------------------
+=>If we down load of any Software Freely from official Source then that software is Called Freeware.
+=>We can down load Python Software from www.python.org freely then Python Software is Freeware.
+------------------
+2.Open Source
+------------------
+=>If any Software Ready for Customization from Official Sources then Software comes under Open Source.
+=>The Official Name of Python Software is 'CPYTHON'.
+=>Some of the Software Vendors came foward and  Customized 'CPYTHON' for Developing some of their in-house tools such as Performnace Evaluation, Quality Assuranance of Projects, Project Releasing Schdules..etc and the cutsomized Versions of 'CPYTHON' are called 'Python Distributions'.
+=>Some 'Python Distributions' are
+		
+		1. Jpython OR Jython  --------------------->Used for Running Java Based Applications.
+		2. Iron Python OR Ipython--------------->Used for Running C#.net Based Applications.
+		3. Micro Python----------------------------->used for Developing and Running Micro Controller Applications
+		4. Anaconda Python----------------------->Used for Develping and Running  Big Data OR Hadoop Based Applications.
+		5. StackLess Python------------------------>Used for developing and Running Based Application
+		..................etc
+
+================================================================================================================================================================================
+
+
+							=======================================
+								6. High Level Programming 
+							=======================================
+
+=>In this context, we have two types of languages. They are
+
+			1. Low Level Programming Languages
+			2. High Level Programming Languages
+-----------------------------------------------------------------
+1. Low Level Programming Languages:
+-----------------------------------------------------------------
+=>In Low Programming Languages, data is always stored in the form of low level values such as Binary data, Octal Data and Hexa Decimal data. These Number Systems are not directly understandable by end-users .
+
+Example :    a=0b1010101010----Binary Data
+		     b=0xBEE--------------Hexa Decimal Data
+		     c=0o23-----------------Octal Data
+-----------------------------------------------------------------
+2. High Level Programming Languages
+-----------------------------------------------------------------
+=>In these languages, Internally, Even the programmer specifies the data in the form of Low Level Format such as Binary data, Octal Data and Hexa Decimal data, automatically Python Programming Language Execution Environment Converts into High Level data such as Decimal Number System, which is understandable by end-users .  Hence Python is one of the  High Level Programming Language.
+------------------
+Examples:
+----------------
+>>> a=0b101010111110000
+>>> b=0b10101111000
+>>> print(a)-----------------------22000
+>>> print(b)----------------------1400
+>>> a=0xBEE
+>>> print(a)-----------------------3054
+>>> a=0o17
+>>> print(a)---------------15
+>>> bin(22000)-----------------'0b101010111110000'
+>>> hex(3054)----------------'0xbee'
+
+================================================================================================================================================================================
+
+
+							====================================================
+									7. Robust (Strong)
+							====================================================
+
+=>Python is one of the Robust (Strong) Programming Lang bcoz of 'Exception Handling'.
+-----------------------------------
+=>What is Exception
+-----------------------------------
+=>Every Runtime Error is called   Exception
+=>By Default Exceptions generates Technical Error Messages, which are Understandably By Programmers but not by End-Users.
+=>Industry always Recommends to Convert Technical Error Messages into User-Friendly Error Messages  by using Exception Handling.
+--------------------------------------------
+=>What is Exception Handling
+--------------------------------------------
+=>The Process of Converting Technical Error Messages into User-Friendly Error Messages is Called Exception Handling.
+--------------------------------------------
+
+================================================================================================================================================================================
+
+
+							====================================================
+									7. Robust (Strong)
+							====================================================
+
+=>Python is one of the Robust (Strong) Programming Lang bcoz of 'Exception Handling'.
+-----------------------------------
+=>What is Exception
+-----------------------------------
+=>Every Runtime Error is called   Exception
+=>By Default Exceptions generates Technical Error Messages, which are Understandably By Programmers but not by End-Users.
+=>Industry always Recommends to Convert Technical Error Messages into User-Friendly Error Messages  by using Exception Handling.
+--------------------------------------------
+=>What is Exception Handling
+--------------------------------------------
+=>The Process of Converting Technical Error Messages into User-Friendly Error Messages is Called Exception Handling.
+--------------------------------------------
+
+================================================================================================================================================================================
+
+
+							===========================================
+									 8. Extensible 
+				 					    Embedded
+							==========================================
+
+Extensible:-   Python Programming Provides Its Module Services to Other language Programmers for easy to use by 
+                       writing Less Code with More Meaning.Since Python Programming Provides Its Services to Other languages and hence Python is One of The Extensible Programming Lang.
+
+Embedded: Python Programming will use Other language  Services / Libraries also. In Otherwords, we can call Other 
+                    language code inside of Python Program and Hence Python Programing Lang is Embedded Programming Lang.
+
+================================================================================================================================================================================

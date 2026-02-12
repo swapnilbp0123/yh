@@ -1,0 +1,98 @@
+--------------------------------------------------------------
+					Special Points in dict
+			--------------------------------------------------------------
+NOTE1: Conversting  tuples of list into dict
+		>>> lst=[(10,"RS"),(20,"TR"),(30,"JH")]
+		>>> print(lst,type(lst))
+		[(10, 'RS'), (20, 'TR'), (30, 'JH')] <class 'list'>
+		>>>
+		>>>
+		>>> d1=dict(lst)
+		>>> print(d1,type(d1))
+		{10: 'RS', 20: 'TR', 30: 'JH'} <class 'dict'>
+		>>> for k,v in d1.items():
+		...     print(k,"-->",v)
+		...
+		10 --> RS
+		20 --> TR
+		30 --> JH
+---------------------------------------------------------------------
+NOTE-2: Conversting  list of list into dict
+	>>> lst=[[10,"RS"],[20,"TR"],[30,"JH"]]
+	>>> print(lst,type(lst))
+	[[10, 'RS'], [20, 'TR'], [30, 'JH']] <class 'list'>
+	>>> d1=dict(lst)
+	>>> print(d1,type(d1))
+	{10: 'RS', 20: 'TR', 30: 'JH'} <class 'dict'>
+	>>> for k,v in d1.items():
+	...     print(k,"-->",v)
+	...
+	10 --> RS
+	20 --> TR
+	30 --> JH
+----------------------------------------------------------------
+NOTE-3: Conversting  list of tuple into dict
+----------------------------------------------------------------
+>>> tplt=([10,"RS"],[20,"TR"],[30,"JH"])
+>>> print(tplt,type(tplt))
+([10, 'RS'], [20, 'TR'], [30, 'JH']) <class 'tuple'>
+>>> d1=dict(lst)
+>>> print(d1,type(d1))
+{10: 'RS', 20: 'TR', 30: 'JH'} <class 'dict'>
+>>> for k,v in d1.items():
+...     print(k,"-->",v)
+...
+10 --> RS
+20 --> TR
+30 --> JH
+----------------------------------------------------------------
+NOTE-4: Conversting  tuple of tuple into dict
+----------------------------------------------------------------
+>>> tplt=((10,"RS"),(20,"TR"),[30,"JH"])
+>>> print(tplt,type(tplt))
+((10, 'RS'), (20, 'TR'), [30, 'JH']) <class 'tuple'>
+>>> d1=dict(tplt)
+>>> print(d1,type(d1))
+{10: 'RS', 20: 'TR', 30: 'JH'} <class 'dict'>
+>>> for k,v in d1.items():
+...     print(k,"-->",v)
+...
+10 --> RS
+20 --> TR
+30 --> JH
+----------------------------------------------------------------------------
+NOTE-5: Get Dict Object by Zipping Multiple list objects OR tuple objects by using zip()
+>>> lst1=[10,20,30,40]
+>>> lst2=["RS","TR","DR","JH"]
+>>> z=zip(lst1,lst2)
+>>> print(type(z))-------------------<class 'zip'>
+>>> d=dict(z)
+>>> print(d,type(d))
+{10: 'RS', 20: 'TR', 30: 'DR', 40: 'JH'} <class 'dict'>
+>>> for k,v in d.items():
+...     print(k,"-->",v)
+...
+		10 --> RS
+		20 --> TR
+		30 --> DR
+		40 --> JH
+-------------------------------------------------------------------------
+>>> lst2=["GRS","TRE","DRE","JHT"]
+>>> print(lst2,type(lst2))---------------['GRS', 'TRE', 'DRE', 'JHT'] <class 'list'>
+>>> d=dict(lst2)---------------------------ValueError: dictionary update sequence element #0 has length 3; 2 is required
+-------------------------------------------------------------------------
+>>> lst=["a1","a2","a3","a4"]
+>>> print(lst)
+['a1', 'a2', 'a3', 'a4']
+>>> d=dict(lst)
+>>> print(d,type(d))
+{'a': '4'} <class 'dict'>
+>>> lst=["a1","b2","c3","d4"]
+>>> d=dict(lst)
+>>> print(d,type(d))
+{'a': '1', 'b': '2', 'c': '3', 'd': '4'} <class 'dict'>
+>>> lst=["11","22","33","34"]
+>>> d=dict(lst)
+>>> print(d,type(d))
+{'1': '1', '2': '2', '3': '4'} <class 'dict'>
+================================================x======================================

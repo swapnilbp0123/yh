@@ -1,0 +1,32 @@
+                            ================================
+                                Types of Files in Python
+                            ================================
+
+=> In any programming language, we have two types of files, they are:
+		1. Text Files
+		2. Binary Files
+------------------------------------------------------------------------------------------------------
+
+---------------------
+    1.  Text File
+---------------------
+
+=> A text file is one, which always contains alphabets, digits and special symbols.
+=> Text files are denoted by a letter "t". (by deafult)
+=> By deafult python programming language treats every file as text file.
+
+Examples:   .py, .java, .cpp, .c, .txt, .xlsx, .doc .....etc
+
+----------------------
+    2. Binary File
+----------------------
+
+=> A binary file is one, which contains the data in the form of binary format (Pixels).
+=> Binary files are denoted by a letter "b".
+
+Examples
+
+		=> Images (.png, .jpeg, .jpg, .gif .....etc)
+		=> Audio and Video Files (.mvi, .avi, .mp3 .....etc)
+		=> PDF File with Images
+=====================================================================================

@@ -1,0 +1,113 @@
+					=======================================================================
+						Getting Started with Python Programming Language Elements
+					=======================================================================
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Index
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>What Is Program
+=>Types of Literals
+=>Importance of Identifers OR variables
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+					What Is Program
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>A Program is a Collection of OPTIMIZED Instructions Meant for Performing Certain Operation / Task.
+=>OPTIMIZED Instructions are nothing but The Program Must Takes Less Time Complexity and Less Space complexity.
+=>The Amount of Time Taken the Processor (CPU ) for Executing the Program is Called Time Complexity and for Best Programs Time Complexity Must be always Less.
+=>The Amount of Main Memory Space taken by Program in Main Memory (RAM) for Executing is Called Space complexity and for Best Programs Space Complexity Must be always Less.
+=>In Python Programing, All Python Program must be given Some File Name with an extension .py (FileName.py)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+					Types of Literals
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>Fundamentally, we have 5 types of Literals OR Values.They are
+				1. Integer Literals
+				2. String Literals
+				3. Float Literals
+				4. Boolean Literals
+				5. Collection Literals
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+				Importance of Identifers OR variables
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>In Any Programming Language, Literals Must be Stored in Main Memory by allocating Sufficient  Amount of Memory space with the Help Of Data Types.
+=>We know that All types of Literals are stored in main memory by having memory space.
+=>To Process values which are present in memory space , Programmers must give DISTINCT NAMES to the created memory spaces. These DISTINCT NAMES makes us to identify the values present in memory space and hence they are called IDENTIFIERS.
+=>The IDENTIFIER Values are Changing/Varying during Program Execution and hence IDENTIFIERS are also called  VARIABLES.
+=>Hence All types of LITERALS are stored in the form of VARIABLES in Main Memory and all Variables are called OBJECTS.
+-------------------------------
+Definition of Variable
+-------------------------------
+=>A Variable is an Identifier whose Value can be changed during Program Execution.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+					Rules for Using the Variables  OR Identifiers
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+=>To Use the  the Variables  OR Identifiers in Python Program, we have 5 Rules 
+------------------------
+Rule-1
+------------------------
+		The Variable Name is a Combination of Alphabets, Digits and Special Symbol Called Under Score ( _ ).
+------------------------
+Rule-2
+------------------------
+		The First Letter of Variable Name Must Starts Either with Alphabet OR Special Symbol Under Score ( _ ).
+---------------
+Examples
+---------------	
+				1sal=34------Invalid
+				sal$=56------Invalid
+				-sal=45------Invalid
+				sal=34-------Valid
+				_sal=67-----Valid
+				_1=45----Valid
+				__=56----vallid
+				1_=45---InValid
+------------------------
+Rule-3
+------------------------
+		Within the Variable Name, No special Symbols are allowed except under score ( _ ).
+---------------------------
+Examples
+---------------------------
+		emp sal=56-----------Invalid
+		emp-sal=56----------Invalid
+		emp$sal=56---------Invalid
+		emp_sal=56---------Valid
+		_emp_sal=45-------Valid
+		emp_sal#python=56----Valid (Display 56 as ans)
+------------------------
+Rule-4
+------------------------
+			No Keywords to be used  as Variable Names
+	(Keyword is one of the Reserved Word and It  gives Special Meaning to the Lang Compilers/Interpreters)
+	[All Keywords are Reserved Words But all Reserved Words are not key words]
+	[Reserved Words are not Recommended to take as Variable Name: Ex: int, float,bool...are Class Names]
+Examples
+------------------------
+				False=56-------Invalid
+				if=45-----------Invalid
+				False_=56----Valid
+				false=56----Valid
+				while=67---Invalid
+------------------------
+Rule-5			
+------------------------
+		All Variable Names in Python are Case Sensitive.
+Examples
+-------------------
+			>>> age=99
+			>>> AGE=98
+			>>> Age=97
+			>>> aGe=96
+			>>> print(age,AGE,Age,aGe)-----------			99 98 97 96
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+NOTE:  CODE for Getting the Keywords in Python
+
+>>> import keyword as k
+>>> print(k.kwlist)
+['False', 'None', 'True', 'and', 'as', 'assert', 'async', 'await', 'break', 'class', 'continue', 'def', 'del', 'elif', 'else', 'except', 'finally', 'for', 'from', 'global', 'if', 'import', 'in', 'is', 'lambda', 'nonlocal', 'not', 'or', 'pass', 'raise', 'return', 'try', 'while', 'with', 'yield']
+>>> len(k.kwlist)--------------------35
+>>> print(k.softkwlist)----------['_', 'case', 'match', 'type']
+>>> len(k.softkwlist)------------4
+
+================================================================================================================================================================================
